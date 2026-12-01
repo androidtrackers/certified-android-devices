@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-11-29
+Last sync is 2026-12-01
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -1426,6 +1426,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Aiwa|AWPP101AW|AWPP101AW|AWPP101AW|
 |Aiwa|AWPP86AW|AWPP86AW|AWPP86AW|
 |Aiwa|AWT10H|AWT10H|AWT10H|
+|Aiwa|AWTH1001|TABLETAWTH1001|AWTH1001|
 |Aiwa|AW_TAB10_14|AW_TAB10_14|AW_TAB10_14|
 |Aiwa|Aiwa|KSTB6043|KSTB6043|
 |Aiwa|Aiwa|hongkong|4K SMART TV|
@@ -1448,10 +1449,12 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Aiwa|JA4-TBA1008|JA4-TBA1008|JA4-TBA1008|
 |Aiwa|JA4-TBA1009|JA4-TBA1009|JA4-TBA1009|
 |Aiwa|JA4-TBA1101|JA4-TBA1101|JA4-TBA1101|
+|Aiwa|JA5-TBA0804|JA5-TBA0804|JA5-TBA0804|
 |Aiwa|JA5-TBA1011|JA5-TBA1011|JA5-TBA1011|
 |Aiwa|JA5-TBA1012|JA5-TBA1012|JA5-TBA1012|
 |Aiwa|JA5-TBA1102|JA5-TBA1102|JA5-TBA1102|
 |Aiwa|JA5-TBA1201|JA5-TBA1201|JA5-TBA1201|
+|Aiwa|JA6-TBA0701|JA6-TBA0701|JA6-TBA0701|
 |Aiwa|JA6-TBA1103|JA6-TBA1103|JA6-TBA1103|
 |Aiwa|JA6-TBA1202|JA6-TBA1202|JA6-TBA1202|
 |Aiwa|R3|R3|R3|
@@ -2118,6 +2121,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Apolosign|EP1095_T|EP1095_T|EP1095_T|
 |Apolosign|EP1095_T_EEA|EP1095_T_EEA|EP1095_T_EEA|
 |Apolosign|EP1495T|EP1495T|EP1495T|
+|Apolosign|K103B|K103B|K103B|
 |Apolosign|K103_A|K103_A|K103A|
 |Apolosign|K103_A|K103_A|K103_A|
 |Apolosign|K103_B|K103_B|K103_B|
@@ -3309,6 +3313,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Azeyou|AT1031U|AT1031U|AT1031U|
 |Azeyou|AT1101|AT1101|AT1101|
 |Azeyou|AT1202J|AT1202J|AT1202J|
+|Azeyou|AT1203|AT1203|AT1203|
 |Azeyou|AT701E|AT701E|AT701E|
 |Azeyou|AT701U|AT701U|AT701U|
 |Azeyou|AT801|AT801|AT801|
@@ -4846,6 +4851,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Blackview|ZENO 10|ZENO_10|ZENO 10|
 |Blackview|ZENO 100|ZENO_100|ZENO 100|
 |Blackview|ZENO 2|ZENO_2|ZENO 2|
+|Blackview|ZENO 3|ZENO_3|ZENO 3|
 |Blackview|ZENO 5|ZENO_5|ZENO 5|
 |Blackview|ZENO 6 Pro|ZENO_6_Pro|ZENO 6 Pro|
 |Blaupunkt|A-STREAM|GMP|A-STREAM|
@@ -4994,6 +5000,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Blu|BOLD N1|N0030WW|BOLD N1|
 |Blu|BOLD N2|N0050UU|BOLD N2|
 |Blu|BOLD N3|N0070|BOLD N3|
+|Blu|BOLD N4|N0090|BOLD N4|
 |Blu|BOLD_K12|K0230|BOLD K12|
 |Blu|BOLD_K22|K0250|BOLD K22|
 |Blu|C1|C190|C1|
@@ -7610,6 +7617,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Cubot|KINGKONG 9|KINGKONG_9|KINGKONG 9|
 |Cubot|KINGKONG ACE 2|KINGKONG_ACE_2|KINGKONG ACE 2|
 |Cubot|KINGKONG ACE 3|KINGKONG_ACE_3|KINGKONG ACE 3|
+|Cubot|KINGKONG AX|KINGKONG_AX|KINGKONG_AX|
 |Cubot|KINGKONG CS|KING_KONG_CS|KING KONG CS|
 |Cubot|KINGKONG Dura|KINGKONG_Dura|KINGKONG Dura|
 |Cubot|KINGKONG E1|KINGKONG_E1|KINGKONG E1|
@@ -7626,6 +7634,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Cubot|KINGKONG STAR|KINGKONG_STAR|KINGKONG STAR|
 |Cubot|KINGKONG STAR 2|KINGKONG_STAR_2|KINGKONG STAR 2|
 |Cubot|KINGKONG X|KINGKONG_X|KINGKONG X|
+|Cubot|KINGKONG X PRO|KINGKONG_X_PRO|KINGKONG X PRO|
 |Cubot|KINGKONG_MINI|KINGKONG_MINI|KINGKONG_MINI|
 |Cubot|KINGKONG_POWER_5|KINGKONG_POWER_5|KINGKONG POWER 5|
 |Cubot|KING_KONG_3|KING_KONG_3|KING_KONG_3|
@@ -8400,6 +8409,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |DeepHub|DeepHub Pro|mensa_an64|ST470|
 |DeepHub|DeepHub Ultimate|rk3588_t|MC480-U|
 |DeepHub|Interactive_display|mensa_an64|ST430|
+|DeepHub|OPS_PC_MODULE|OPS_PC_MODULE|SA12|
 |Delephas|Chang Co.|Ltd|seocho|
 |Dell||Dell_Grappa|Dell Aero|
 |Dell||Dell_Grappa|Mini_3iG|
@@ -9661,6 +9671,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |ELO Touch|15in-I-Series-4-Value|15in-I-Series-4-Value|15in-I-Series-4-Value|
 |ELO Touch|15in-I-Series-5|15in-I-Series-5|15in-I-Series-5|
 |ELO Touch|15in-I-Series-5-USB-C|15in-I-Series-5-USB-C|15in-I-Series-5-USB-C|
+|ELO Touch|15in-I-Series-5-Value|15in-I-Series-5-Value|15in-I-Series-5-Value|
 |ELO Touch|22in-I-Series 4-Value|22in-I-Series-4-Value|22in-I-Series-4-Value|
 |ELO Touch|22in-I-Series-4|22in-I-Series-4|22in-I-Series-4|
 |ELO Touch|22in-I-Series-5|22in-I-Series-5|22in-I-Series-5|
@@ -10634,6 +10645,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |FEONAL|K711_EEA|K711_EEA|K711_EEA|
 |FFFSMARTLIFE|F3T10A3|F3T10A3|F3T10A3|
 |FFFSMARTLIFE|F3T10B1|F3T10B1|F3T10B1|
+|FFFSMARTLIFE|F3T10WCE4|F3T10WCE4|F3T10-WCE4|
 |FFFSMARTLIFE|F3T10WD4|F3T10WD4|F3T10WD4|
 |FFFSMARTLIFE|F3T11-WG4|F3T11-WG4|F3T11-WG4|
 |FFFSMARTLIFE|F3T7B1|F3T7B1|F3T7B1|
@@ -11843,6 +11855,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Geniora|GEN1|GEN1|GEN1|
 |Geo (GeoTechVision)|GEO10|GEO10|GEO10X|
 |GeoMax|GeoMax Zenius08|Zenius08|GMT-08QA-2301|
+|GeoPhone|geo_S5|geo_S5|Geo S5|
 |GeoPhone|geo_S8|geo_S8|Geo S8|
 |GeoPhone|geo_s7|geo_S7|Geo S7|
 |GeoPhone|geo_s9|geo_S9|Geo S9|
@@ -12794,6 +12807,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |HMD|HMD T21|AGTH|HMD T21|
 |HMD|HMD Vibe|SHK|N159V|
 |HMD|HMD Vibe2 5G|KKT|HMD Vibe2 5G|
+|HMD|HMD Vibe2 Pro 5G|MLD|HMD Vibe2 Pro 5G|
 |HMD|HMD XR21|SNT|HMD XR21|
 |HMD|M-KOPA X2|LGD|M-KOPA X2|
 |HMD|M-KOPA X20|LGR|M-KOPA X20|
@@ -15583,6 +15597,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Hotwav|A17 Pro Max|A17_ProMax|A17 Pro Max|
 |Hotwav|A17 Pro Max|A17_Pro_Max|A17 Pro Max|
 |Hotwav|A18 Pro|A18Pro|A18 Pro|
+|Hotwav|A18 Pro Max|A18_Pro_Max|A18 Pro Max|
 |Hotwav|A1_Plus|A1_Plus|A1 Plus|
 |Hotwav|A25 Ultra|A25_Ultra|A25 Ultra|
 |Hotwav|A25 Ultra|A25_Ultra|A26 Ultra|
@@ -17704,6 +17719,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |INNOCN|32S1U_Pro|32S1U_Pro|32S1U_Pro|
 |INNOCN|32S2U_Pro|32S2U_Pro|32S2U Pro|
 |INNOCN|S1|YUL|S1|
+|INNOVA|INNOVA|elliniko|INNOVA 4K SMART TV|
 |INNOVA|INNOVA|elliniko|INNOVA GOOGLE TV 4K|
 |INNOVA|INNOVA|jagalchi|INNOVA GOOGLE TV|
 |INNOVA|INNOVA 2K Android TV|lasalle|INNOVA 2K Android TV|
@@ -17897,6 +17913,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |ISONIC|CT-Splus|IFP-3576|IFP-3576|
 |ITAB|ITAB_X40L_Plus|ITAB_X40L_Plus|ITAB_X40L_Plus|
 |ITAB|X40L|X40L|X40L|
+|ITOS|IC-10XT|IC-10XT|IC-10XT|
 |ITOS|IC-51|IC_51|IC_51|
 |ITOS|IC-58|IC_58|IC_58|
 |ITOS|IC-59|IC_59|IC_59|
@@ -25676,6 +25693,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Memorex|MTAB_PRO_2600|MTAB_PRO_2600|MTAB_PRO_2600|
 |MengalTab|ANZATECH|Mengaltab_Echague_anzatech|ANZATECH|
 |Mengdash|M_Q58|M_Q58|M_Q58|
+|Mengdash|M_Q58Pro|M_Q58Pro|M_Q58Pro|
 |Mengdash|M_Q58_EEA|M_Q58_EEA|M_Q58EEA|
 |Mengdash|M_Q59|M_Q59|M_Q59|
 |Mengdash|M_Q59Pro|M_Q59Pro|M_Q59Pro|
@@ -26435,6 +26453,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Mobiwire|BUZZ_2|BUZZ_2|BUZZ_2|
 |Mobiwire|Benin|H6681_Pro|Moov Smart Pro|
 |Mobiwire|CHAT|CHAT|CHAT|
+|Mobiwire|Calvary|Calvary|Calvary|
 |Mobiwire|Celtiis Smart 1|H5032U|Smart 1|
 |Mobiwire|Chenoa|Chenoa|Chenoa|
 |Mobiwire|Cygnus|Cygnus45|Cygnus|
@@ -26513,6 +26532,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Mobiwire|Smart P24|Smart_P24|Smart_P24|
 |Mobiwire|Smart V25|Smart_V25|Smart V25|
 |Mobiwire|SmartT23|Smart_T23|SmartT23|
+|Mobiwire|TL5032|H5032U|TL5032|
 |Mobiwire|Tala|Tala|Tala|
 |Mobiwire|Telenor SmartPlus|Telenor_SmartPlus|Telenor_SmartPlus|
 |Mobiwire|Telstra Lite Plus|Telstra_Lite_Plus|Telstra Lite Plus|
@@ -27654,6 +27674,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Multilaser|Brazil|martin|Multilaser Android TV|
 |Multilaser|Brazil|sepolia|Multi smart TV|
 |Multilaser|DI01_M7_WIFI|DI01_M7_WIFI|DI01_M7_WIFI|
+|Multilaser|DI01_M7_WIFI|DI01_M7_WIFI|DI1C_M7_WIFI|
+|Multilaser|DI01_M7_WIFI|DI01_M7_WIFI|M7_WIFI|
 |Multilaser|Discovery|Discovery|Discovery|
 |Multilaser|F Max 2|Multilaser_F_Max_2|Multilaser_F_Max_2|
 |Multilaser|G 3|Multilaser_G_3|Multilaser_G_3|
@@ -29202,6 +29224,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |ONERugged|M10XE|M10XE|M10XE|
 |ONERugged|M185QE|M185QE|M185QE|
 |ONERugged|M195T|M195T|M195T|
+|ONERugged|M195TE|M195TE|M195TE|
 |ONERugged|M19TE|M19TE|M19TE|
 |ONERugged|M80X|M80X|M80X|
 |ONERugged|M80XE|M80XE|M80XE|
@@ -29620,6 +29643,9 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |OnePlus|OnePlus Pad|OP615AL1|OPD2407|
 |OnePlus|OnePlus Pad 4|OP657AL1|OPD2514|
 |OnePlus|OnePlus Pad Go|OP5DA6L1|OPD2304|
+|OnePlus|OnePlus Pad Go 2r|OP695CL1|OPD2607|
+|OnePlus|OnePlus Pad Go 2r|OP695CL1|OPD2608|
+|OnePlus|OnePlus Pad Go 2r Lite Edition|OP695CL1|OPD2621|
 |OnePlus|OnePlus Pad Lite|OP6194L1|OPD2480|
 |OnePlus|OnePlus Pad Lite|OP6195L1|OPD2481|
 |OnePlus|OnePlus Turbo 6|OP60F0L1|PLU110|
@@ -30269,6 +30295,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Oppo|Pad 5|OP6573L1|OPD2502|
 |Oppo|Pad 5|OP6573L1|OPD2503|
 |Oppo|Pad 5 Pro|OP6546L1|OPD2511|
+|Oppo|Pad 5 Pro|OP6579L1|OPD2512|
 |Oppo|Pad 6 F Lite Edition|OP692CL1|OPD2615|
 |Oppo|Pad 6 F/Pad 6 F Matte Display Edition|OP692CL1|OPD2604|
 |Oppo|Pad 6 F/Pad 6 F Matte Display Edition|OP692CL1|OPD2605|
@@ -35021,6 +35048,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Rockcel|Quartzo_4G|Quartzo_4G|Quartzo_4G|
 |Roenllce|L10-T12|L10-T12|L10|
 |Roenllce|L10-T12-EEA|L10-T12-EEA|L10|
+|Rogue mobile Inc|R55S|R55S|R55S|
 |Rogue mobile Inc|R67S|R67S|R67S|
 |Rogue mobile Inc|R67SA|R67SA|R67S|
 |Rogue mobile Inc|R67T|R67T|R67T|
@@ -35238,6 +35266,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |SEBBE|S23_US_B|S23_US_B|S23_US_B|
 |SEBBE|S23_U_EEA|S23_U_EEA|S23_U_EEA|
 |SEBBE|S23_U_US|S23_U_US|S23_U_US|
+|SEBBE|SE8|SE8|SE8|
 |SED Wireless|GPH-650R|SPH_650R|GPH-650R|
 |SEGO|EPIC_Vision|EPIC_Vision|EPIC Vision|
 |SEGO|EPICa|EPICa|EPICa|
@@ -42407,6 +42436,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |TAGITAL|K88|K88|K88|
 |TAGITAL|T7K_PLUS|T7K-PLUS|T7K_PLUS|
 |TAIFA|TL1B_68|TL1B_68|TL1B_68|
+|TAMBOARD|IFPD|oversea_v|TB_GQ86LDP|
 |TAMBOARD|TB_GH|TB_GH|TB_GH|
 |TAMBOARD|TB_Series|oversea_v|TB_Series|
 |TAPC|TM1062|TM1062|TM1062|
@@ -45283,6 +45313,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Tecno|TECNO MEGAPAD  SE|TECNO-T1102|TECNO T1102|
 |Tecno|TECNO MEGAPAD  SE|TECNO-T1102W|TECNO T1102W|
 |Tecno|TECNO MEGAPAD 2|TECNO-T1103|TECNO T1103|
+|Tecno|TECNO MEGAPAD 2|TECNO-T1103B|TECNO T1103B|
 |Tecno|TECNO MEGAPAD SE 2|TECNO-T1002|TECNO T1002|
 |Tecno|TECNO MEGAPAD SE 2|TECNO-T1002W|TECNO T1002W|
 |Tecno|TECNO MegaPad 11|TECNO-T1101|TECNO T1101|
@@ -46813,6 +46844,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Unihertz|Titan Slim|Titan_Slim|Titan Slim|
 |Unihertz|Titan pocket|Titan_pocket|Titan pocket|
 |UnionTek|S65|S65|S65|
+|UnionTek|S65|S652|S65|
 |UnionTek|S65L|S651|S65L|
 |UnionTek|S65L|S65L|S65L|
 |UnionTek|T80|T800|T80|
@@ -47049,6 +47081,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |VID(CN)|GQ5015RH1|GQ5015RH1_VID|GQ5015RH1|
 |VID(CN)|GQ5016TF1|GQ5016TF1_VID|GQ5016TF1|
 |VID(CN)|GQ5017BF2|GQ5017BF2_VID|GQ5017BF2|
+|VID(CN)|GQ5020BH1|GQ5020BH1_VID|GQ5020BH1|
+|VID(CN)|GQ5020TH1|GQ5020TH1_VID|GQ5020TH1|
 |VID(CN)|GQ5021AH2|GQ5021AH2_VID|GQ5021AH2|
 |VID(CN)|GQ5021RH1|GQ5021RH1_VID|GQ5021RH1|
 |VID(CN)|GQ8000BF2|GQ8000BF2|GQ8000BF2|
@@ -47091,6 +47125,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |VILLAON|VILLAON Aeon One 5G|VILLAON-V671N|VILLAON V671N|
 |VILLAON|VILLAON F30|VILLAON-V671N|VILLAON V671N|
 |VILLAON|VILLAON Hyper 100|VILLAON-V6752L|VILLAON V6752L|
+|VILLAON|VILLAON Hyper 200|VILLAON-V6753L|VILLAON V6753L|
 |VILLAON|VILLAON V30|V30|VILLAON V30|
 |VILLAON|VILLAON V30|VILLAON-V30|VILLAON V30|
 |VILLAON|VILLAON V45s|VILLAON-V652L|VILLAON V652L|
@@ -47816,6 +47851,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Visiontech|PVT-8-A50-R1|PVT-8-A50-R1|PVT-8-A50-R1|
 |Visiontouch|Inspire|VisionTouchInspire|Vision Touch Inspire|
 |Visiontouch|Life|VisionTouchLife|VisionTouchLife|
+|Vison|VS1688_EEA|VS1688|VS1688|
 |Visual Land|10QH_Plus|Prestige_10QH_Plus|Prestige_10QH_Plus|
 |Visual Land|Elite10QH|Elite10QH|Elite10QH|
 |Visual Land|Elite10QHPro|Elite10QHPro|Elite10QHPro|
@@ -49221,6 +49257,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Whitedeer|K7|K7|K7|
 |Whitedeer|K7_EEA|K7|K7|
 |Whitedeer|KT1028|KT1028|KT1028|
+|Whitedeer|KT1028A|KT1028|KT1028|
 |Whitedeer|KT1028A_EEA|KT1028|KT1028|
 |Whitedeer|KT1028_EEA|KT1028|KT1028|
 |Whitedeer|X13LG|X13L|X13L|
@@ -50472,6 +50509,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |YesTeL|X8_EEA|X8_EEA|X8|
 |YesTeL|X9_EEA|X9_EEA|X9_EEA|
 |YesTeL|X9_US|X9_US|X9_US|
+|YesTeL|Y9|Y9|Y9|
 |Yettel|MediaBox|MediaBox_B866V2|MediaBox|
 |Yettel|STB BG|STB_BG_B866V2H01|STB BG|
 |Yezz|4E|4E|4E|
@@ -53731,6 +53769,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |kozen|D8|D8|D8|
 |kozen|P18|P18|P18|
 |kozen|T5|T05|T5|
+|kynecta|kynecta_A10|kynecta_A10|kynecta_A10|
 |leaderhub|Leaderhub|HM|HM|
 |leaderhub|Mini_Tab8|Mini_Tab8|Mini_Tab8|
 |leaderhub|S18PRO-H_EEA|S18PRO-H_EEA|S18PRO-H|
@@ -53894,6 +53933,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |raemond|M70_EEA_A|M70_EEA_A|M70|
 |raemond|M70_ROW_A|M70_ROW_A|M70|
 |raemond|M70_US_A|M70_US_A|M70|
+|raemond|M90_EEA_B|M90_EEA_B|M90|
 |raemond|M90_MAX_EEA|M90_MAX_EEA|M90 MAX|
 |raemond|M90_MAX_EEA|M90_MAX_EEA|M90_MAX|
 |raemond|M90_MAX_ROW|M90_MAX_ROW|M90 MAX|

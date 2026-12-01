@@ -7490,6 +7490,11 @@
    "model": "AWT10H"
   },
   {
+   "device": "TABLETAWTH1001",
+   "name": "AWTH1001",
+   "model": "AWTH1001"
+  },
+  {
    "device": "AW_TAB10_14",
    "name": "AW_TAB10_14",
    "model": "AW_TAB10_14"
@@ -7600,6 +7605,11 @@
    "model": "JA4-TBA1101"
   },
   {
+   "device": "JA5-TBA0804",
+   "name": "JA5-TBA0804",
+   "model": "JA5-TBA0804"
+  },
+  {
    "device": "JA5-TBA1011",
    "name": "JA5-TBA1011",
    "model": "JA5-TBA1011"
@@ -7618,6 +7628,11 @@
    "device": "JA5-TBA1201",
    "name": "JA5-TBA1201",
    "model": "JA5-TBA1201"
+  },
+  {
+   "device": "JA6-TBA0701",
+   "name": "JA6-TBA0701",
+   "model": "JA6-TBA0701"
   },
   {
    "device": "JA6-TBA1103",
@@ -11048,6 +11063,11 @@
    "device": "EP1495T",
    "name": "EP1495T",
    "model": "EP1495T"
+  },
+  {
+   "device": "K103B",
+   "name": "K103B",
+   "model": "K103B"
   },
   {
    "device": "K103_A",
@@ -17131,6 +17151,11 @@
    "device": "AT1202J",
    "name": "AT1202J",
    "model": "AT1202J"
+  },
+  {
+   "device": "AT1203",
+   "name": "AT1203",
+   "model": "AT1203"
   },
   {
    "device": "AT701E",
@@ -25068,6 +25093,11 @@
    "model": "ZENO 2"
   },
   {
+   "device": "ZENO_3",
+   "name": "ZENO 3",
+   "model": "ZENO 3"
+  },
+  {
    "device": "ZENO_5",
    "name": "ZENO 5",
    "model": "ZENO 5"
@@ -25812,6 +25842,11 @@
    "device": "N0070",
    "name": "BOLD N3",
    "model": "BOLD N3"
+  },
+  {
+   "device": "N0090",
+   "name": "BOLD N4",
+   "model": "BOLD N4"
   },
   {
    "device": "K0230",
@@ -39412,6 +39447,11 @@
    "model": "KINGKONG ACE 3"
   },
   {
+   "device": "KINGKONG_AX",
+   "name": "KINGKONG AX",
+   "model": "KINGKONG_AX"
+  },
+  {
    "device": "KING_KONG_CS",
    "name": "KINGKONG CS",
    "model": "KING KONG CS"
@@ -39490,6 +39530,11 @@
    "device": "KINGKONG_X",
    "name": "KINGKONG X",
    "model": "KINGKONG X"
+  },
+  {
+   "device": "KINGKONG_X_PRO",
+   "name": "KINGKONG X PRO",
+   "model": "KINGKONG X PRO"
   },
   {
    "device": "KINGKONG_MINI",
@@ -43536,6 +43581,11 @@
    "device": "mensa_an64",
    "name": "Interactive_display",
    "model": "ST430"
+  },
+  {
+   "device": "OPS_PC_MODULE",
+   "name": "OPS_PC_MODULE",
+   "model": "SA12"
   }
  ],
  "Delephas": [
@@ -50081,6 +50131,11 @@
    "model": "15in-I-Series-5-USB-C"
   },
   {
+   "device": "15in-I-Series-5-Value",
+   "name": "15in-I-Series-5-Value",
+   "model": "15in-I-Series-5-Value"
+  },
+  {
    "device": "22in-I-Series-4-Value",
    "name": "22in-I-Series 4-Value",
    "model": "22in-I-Series-4-Value"
@@ -55234,6 +55289,11 @@
    "device": "F3T10B1",
    "name": "F3T10B1",
    "model": "F3T10B1"
+  },
+  {
+   "device": "F3T10WCE4",
+   "name": "F3T10WCE4",
+   "model": "F3T10-WCE4"
   },
   {
    "device": "F3T10WD4",
@@ -61603,6 +61663,11 @@
  ],
  "GeoPhone": [
   {
+   "device": "geo_S5",
+   "name": "geo_S5",
+   "model": "Geo S5"
+  },
+  {
    "device": "geo_S8",
    "name": "geo_S8",
    "model": "Geo S8"
@@ -66560,6 +66625,11 @@
    "device": "KKT",
    "name": "HMD Vibe2 5G",
    "model": "HMD Vibe2 5G"
+  },
+  {
+   "device": "MLD",
+   "name": "HMD Vibe2 Pro 5G",
+   "model": "HMD Vibe2 Pro 5G"
   },
   {
    "device": "SNT",
@@ -80705,6 +80775,11 @@
    "model": "A18 Pro"
   },
   {
+   "device": "A18_Pro_Max",
+   "name": "A18 Pro Max",
+   "model": "A18 Pro Max"
+  },
+  {
    "device": "A1_Plus",
    "name": "A1_Plus",
    "model": "A1 Plus"
@@ -91406,6 +91481,11 @@
   {
    "device": "elliniko",
    "name": "INNOVA",
+   "model": "INNOVA 4K SMART TV"
+  },
+  {
+   "device": "elliniko",
+   "name": "INNOVA",
    "model": "INNOVA GOOGLE TV 4K"
   },
   {
@@ -92418,6 +92498,11 @@
   }
  ],
  "ITOS": [
+  {
+   "device": "IC-10XT",
+   "name": "IC-10XT",
+   "model": "IC-10XT"
+  },
   {
    "device": "IC_51",
    "name": "IC-51",
@@ -132360,6 +132445,11 @@
    "model": "M_Q58"
   },
   {
+   "device": "M_Q58Pro",
+   "name": "M_Q58Pro",
+   "model": "M_Q58Pro"
+  },
+  {
    "device": "M_Q58_EEA",
    "name": "M_Q58_EEA",
    "model": "M_Q58EEA"
@@ -136255,6 +136345,11 @@
    "model": "CHAT"
   },
   {
+   "device": "Calvary",
+   "name": "Calvary",
+   "model": "Calvary"
+  },
+  {
    "device": "H5032U",
    "name": "Celtiis Smart 1",
    "model": "Smart 1"
@@ -136643,6 +136738,11 @@
    "device": "Smart_T23",
    "name": "SmartT23",
    "model": "SmartT23"
+  },
+  {
+   "device": "H5032U",
+   "name": "TL5032",
+   "model": "TL5032"
   },
   {
    "device": "Tala",
@@ -142442,6 +142542,16 @@
    "device": "DI01_M7_WIFI",
    "name": "DI01_M7_WIFI",
    "model": "DI01_M7_WIFI"
+  },
+  {
+   "device": "DI01_M7_WIFI",
+   "name": "DI01_M7_WIFI",
+   "model": "DI1C_M7_WIFI"
+  },
+  {
+   "device": "DI01_M7_WIFI",
+   "name": "DI01_M7_WIFI",
+   "model": "M7_WIFI"
   },
   {
    "device": "Discovery",
@@ -150542,6 +150652,11 @@
    "model": "M195T"
   },
   {
+   "device": "M195TE",
+   "name": "M195TE",
+   "model": "M195TE"
+  },
+  {
    "device": "M19TE",
    "name": "M19TE",
    "model": "M19TE"
@@ -152722,6 +152837,21 @@
    "device": "OP5DA6L1",
    "name": "OnePlus Pad Go",
    "model": "OPD2304"
+  },
+  {
+   "device": "OP695CL1",
+   "name": "OnePlus Pad Go 2r",
+   "model": "OPD2607"
+  },
+  {
+   "device": "OP695CL1",
+   "name": "OnePlus Pad Go 2r",
+   "model": "OPD2608"
+  },
+  {
+   "device": "OP695CL1",
+   "name": "OnePlus Pad Go 2r Lite Edition",
+   "model": "OPD2621"
   },
   {
    "device": "OP6194L1",
@@ -155987,6 +156117,11 @@
    "device": "OP6546L1",
    "name": "Pad 5 Pro",
    "model": "OPD2511"
+  },
+  {
+   "device": "OP6579L1",
+   "name": "Pad 5 Pro",
+   "model": "OPD2512"
   },
   {
    "device": "OP692CL1",
@@ -180381,6 +180516,11 @@
  ],
  "Rogue mobile Inc": [
   {
+   "device": "R55S",
+   "name": "R55S",
+   "model": "R55S"
+  },
+  {
    "device": "R67S",
    "name": "R67S",
    "model": "R67S"
@@ -181548,6 +181688,11 @@
    "device": "S23_U_US",
    "name": "S23_U_US",
    "model": "S23_U_US"
+  },
+  {
+   "device": "SE8",
+   "name": "SE8",
+   "model": "SE8"
   }
  ],
  "SED Wireless": [
@@ -218019,6 +218164,11 @@
  ],
  "TAMBOARD": [
   {
+   "device": "oversea_v",
+   "name": "IFPD",
+   "model": "TB_GQ86LDP"
+  },
+  {
    "device": "TB_GH",
    "name": "TB_GH",
    "model": "TB_GH"
@@ -232651,6 +232801,11 @@
    "model": "TECNO T1103"
   },
   {
+   "device": "TECNO-T1103B",
+   "name": "TECNO MEGAPAD 2",
+   "model": "TECNO T1103B"
+  },
+  {
    "device": "TECNO-T1002",
    "name": "TECNO MEGAPAD SE 2",
    "model": "TECNO T1002"
@@ -240623,6 +240778,11 @@
    "model": "S65"
   },
   {
+   "device": "S652",
+   "name": "S65",
+   "model": "S65"
+  },
+  {
    "device": "S651",
    "name": "S65L",
    "model": "S65L"
@@ -241889,6 +242049,16 @@
    "model": "GQ5017BF2"
   },
   {
+   "device": "GQ5020BH1_VID",
+   "name": "GQ5020BH1",
+   "model": "GQ5020BH1"
+  },
+  {
+   "device": "GQ5020TH1_VID",
+   "name": "GQ5020TH1",
+   "model": "GQ5020TH1"
+  },
+  {
    "device": "GQ5021AH2_VID",
    "name": "GQ5021AH2",
    "model": "GQ5021AH2"
@@ -242105,6 +242275,11 @@
    "device": "VILLAON-V6752L",
    "name": "VILLAON Hyper 100",
    "model": "VILLAON V6752L"
+  },
+  {
+   "device": "VILLAON-V6753L",
+   "name": "VILLAON Hyper 200",
+   "model": "VILLAON V6753L"
   },
   {
    "device": "V30",
@@ -245880,6 +246055,13 @@
    "device": "VisionTouchLife",
    "name": "Life",
    "model": "VisionTouchLife"
+  }
+ ],
+ "Vison": [
+  {
+   "device": "VS1688",
+   "name": "VS1688_EEA",
+   "model": "VS1688"
   }
  ],
  "Visual Land": [
@@ -253080,6 +253262,11 @@
   },
   {
    "device": "KT1028",
+   "name": "KT1028A",
+   "model": "KT1028"
+  },
+  {
+   "device": "KT1028",
    "name": "KT1028A_EEA",
    "model": "KT1028"
   },
@@ -259564,6 +259751,11 @@
    "device": "X9_US",
    "name": "X9_US",
    "model": "X9_US"
+  },
+  {
+   "device": "Y9",
+   "name": "Y9",
+   "model": "Y9"
   }
  ],
  "Yettel": [
@@ -276275,6 +276467,13 @@
    "model": "T5"
   }
  ],
+ "kynecta": [
+  {
+   "device": "kynecta_A10",
+   "name": "kynecta_A10",
+   "model": "kynecta_A10"
+  }
+ ],
  "leaderhub": [
   {
    "device": "HM",
@@ -277150,6 +277349,11 @@
    "device": "M70_US_A",
    "name": "M70_US_A",
    "model": "M70"
+  },
+  {
+   "device": "M90_EEA_B",
+   "name": "M90_EEA_B",
+   "model": "M90"
   },
   {
    "device": "M90_MAX_EEA",
