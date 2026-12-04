@@ -657,6 +657,13 @@
    "model": "IN265"
   }
  ],
+ "CONNECT_U7": [
+  {
+   "brand": "7TECH",
+   "name": "M01",
+   "model": "CONNECT U7"
+  }
+ ],
  "DRENA": [
   {
    "brand": "7mobile",
@@ -5234,6 +5241,13 @@
    "model": "AGM_H6"
   }
  ],
+ "AGM_H6_PRO": [
+  {
+   "brand": "AGM Mobile",
+   "name": "AGM_H6_PRO",
+   "model": "AGM_H6_PRO"
+  }
+ ],
  "AGM_H_MAX": [
   {
    "brand": "AGM Mobile",
@@ -5253,6 +5267,18 @@
    "brand": "AGM Mobile",
    "name": "AGM_Note_N1",
    "model": "AGM_Note_N1"
+  }
+ ],
+ "AGM_P3_COMPACT": [
+  {
+   "brand": "AGM Mobile",
+   "name": "AGM_P3_COMPACT_EEA",
+   "model": "AGM_P3_COMPACT"
+  },
+  {
+   "brand": "AGM Mobile",
+   "name": "AGM_PAD_mini",
+   "model": "AGM_P3_COMPACT"
   }
  ],
  "AGM_PAD_P1": [
@@ -5325,6 +5351,20 @@
    "model": "AGM_X6"
   }
  ],
+ "AGM_X7": [
+  {
+   "brand": "AGM Mobile",
+   "name": "AGM_X7",
+   "model": "AGM_X7"
+  }
+ ],
+ "Andro_Pocket": [
+  {
+   "brand": "AGM Mobile",
+   "name": "Andro_Pocket",
+   "model": "Andro_Pocket"
+  }
+ ],
  "Android_Rugged": [
   {
    "brand": "AGM Mobile",
@@ -5349,6 +5389,13 @@
    "brand": "AGM Mobile",
    "name": "Android_Tough",
    "model": "Android_Tough"
+  }
+ ],
+ "H_MAX_PRO": [
+  {
+   "brand": "AGM Mobile",
+   "name": "H_MAX_PRO",
+   "model": "H_MAX_PRO"
   }
  ],
  "TAIG717A": [
@@ -5528,6 +5575,13 @@
    "model": "AIXT2604"
   }
  ],
+ "APE401": [
+  {
+   "brand": "AIPLUS",
+   "name": "Ai+ Pulse 2 FE",
+   "model": "APE401"
+  }
+ ],
  "AIPLUS_NovaTab_5G": [
   {
    "brand": "AIPLUS",
@@ -5540,6 +5594,13 @@
    "brand": "AIPLUS",
    "name": "Ai+PulseTab",
    "model": "AIXT2601"
+  }
+ ],
+ "APM501": [
+  {
+   "brand": "AIPLUS",
+   "name": "Nova 2 Power",
+   "model": "APM501"
   }
  ],
  "AISPLAYBOX": [
@@ -5575,6 +5636,13 @@
    "brand": "AKOR",
    "name": "TG996",
    "model": "TG996"
+  }
+ ],
+ "Bela_1": [
+  {
+   "brand": "AKUVOX",
+   "name": "Bela_1",
+   "model": "Bela_1"
   }
  ],
  "S567": [
@@ -6654,6 +6722,20 @@
    "brand": "realme",
    "name": "Smart TV",
    "model": "AI PONT"
+  }
+ ],
+ "ATR08AT": [
+  {
+   "brand": "ALLDOTECH",
+   "name": "ATR08AT",
+   "model": "ATR08AT"
+  }
+ ],
+ "ATR10AT": [
+  {
+   "brand": "ALLDOTECH",
+   "name": "ATR10AT",
+   "model": "ATR10AT"
   }
  ],
  "PrimeTwo": [
@@ -7886,6 +7968,13 @@
    "brand": "ANTEMPER",
    "name": "D136_EEA",
    "model": "D136_EEA"
+  }
+ ],
+ "M903-EEA": [
+  {
+   "brand": "ANTIOXID",
+   "name": "M903-EEA",
+   "model": "M903-EEA"
   }
  ],
  "AnPad_U2": [
@@ -14647,6 +14736,13 @@
    "model": "A16-11MN"
   }
  ],
+ "A17": [
+  {
+   "brand": "Acer",
+   "name": "A17",
+   "model": "A17"
+  }
+ ],
  "zara": [
   {
    "brand": "Acer",
@@ -14727,6 +14823,13 @@
    "brand": "Acer",
    "name": "A5PLUS",
    "model": "A5 PLUS"
+  }
+ ],
+ "A6_PLUS": [
+  {
+   "brand": "Acer",
+   "name": "A6 PLUS",
+   "model": "A6 PLUS"
   }
  ],
  "A70": [
@@ -20787,6 +20890,13 @@
    "model": "PIC7GS13"
   }
  ],
+ "PIC7GS16": [
+  {
+   "brand": "Advantage Air",
+   "name": "PIC7GS16",
+   "model": "PIC7GS16"
+  }
+ ],
  "PIC7GS8": [
   {
    "brand": "Advantage Air",
@@ -25475,6 +25585,13 @@
    "model": "iPlay80miniUltra"
   }
  ],
+ "T1163": [
+  {
+   "brand": "Alldocube",
+   "name": "iPlay 80E",
+   "model": "iPlay80E"
+  }
+ ],
  "T802": [
   {
    "brand": "Alldocube",
@@ -25973,6 +26090,11 @@
   {
    "brand": "Altice",
    "name": "AlTICE S11",
+   "model": "S11"
+  },
+  {
+   "brand": "FOSSiBOT",
+   "name": "S11",
    "model": "S11"
   },
   {
@@ -39756,6 +39878,20 @@
    "model": "HiSmartTV A4"
   }
  ],
+ "BIGWALNUT_B5": [
+  {
+   "brand": "BIGWALNUT",
+   "name": "BIGWALNUT_B5",
+   "model": "BIGWALNUT_B5"
+  }
+ ],
+ "BIGWALNUT_B7": [
+  {
+   "brand": "BIGWALNUT",
+   "name": "BIGWALNUT_B7",
+   "model": "BIGWALNUT_B7"
+  }
+ ],
  "BILIMLI2025": [
   {
    "brand": "BILIMLI",
@@ -40081,6 +40217,13 @@
    "brand": "BLOW",
    "name": "PlatinumTAB11_4G",
    "model": "PlatinumTAB11_4G"
+  }
+ ],
+ "PlatinumTAB11_4G_V2": [
+  {
+   "brand": "BLOW",
+   "name": "PlatinumTAB11_4G_V2",
+   "model": "PlatinumTAB11_4G_V2"
   }
  ],
  "PlatinumTAB8_4G": [
@@ -40500,6 +40643,13 @@
    "brand": "BMAX",
    "name": "I9_Plus_WLAN_EEA",
    "model": "I9_Plus"
+  }
+ ],
+ "I9_Plus_WiFi": [
+  {
+   "brand": "BMAX",
+   "name": "I9_Plus_WiFi",
+   "model": "I9_Plus_WiFi"
   }
  ],
  "I9_Plus_WireFree": [
@@ -45973,6 +46123,20 @@
    "brand": "BilimBook",
    "name": "BilimBook_mini",
    "model": "BilimBook mini"
+  }
+ ],
+ "Billion_B11": [
+  {
+   "brand": "Billion",
+   "name": "A11FHDEBHHDB",
+   "model": "A11FHDEBHHDB"
+  }
+ ],
+ "Billion_B11P": [
+  {
+   "brand": "Billion",
+   "name": "A11FHDEBHHDP",
+   "model": "A11FHDEBHHDP"
   }
  ],
  "rimoB": [
@@ -54262,6 +54426,13 @@
    "model": "T4 Pro"
   }
  ],
+ "T50Pro": [
+  {
+   "brand": "BraveTechs",
+   "name": "BraveT50Pro",
+   "model": "BraveT50Pro"
+  }
+ ],
  "T3_Pro": [
   {
    "brand": "BraveTechs",
@@ -55778,6 +55949,13 @@
    "model": "CTABEVOP12"
   }
  ],
+ "CTABEVOS14": [
+  {
+   "brand": "CEPTER",
+   "name": "CTABEVOS14",
+   "model": "CTABEVOS14"
+  }
+ ],
  "CTABLOTUS11KB": [
   {
    "brand": "CEPTER",
@@ -56372,6 +56550,13 @@
    "model": "CX10"
   }
  ],
+ "CX60": [
+  {
+   "brand": "CILICO",
+   "name": "CX60",
+   "model": "CX60"
+  }
+ ],
  "F750": [
   {
    "brand": "CILICO",
@@ -56455,6 +56640,13 @@
    "brand": "CIMRL",
    "name": "tab10",
    "model": "tab10"
+  }
+ ],
+ "CMS-55": [
+  {
+   "brand": "CINCO",
+   "name": "CMS-55",
+   "model": "CMS-55"
   }
  ],
  "CP1": [
@@ -57416,11 +57608,6 @@
    "brand": "CORN",
    "name": "R10",
    "model": "R10"
-  },
-  {
-   "brand": "redfox",
-   "name": "Wizpad_Valuer_R10S",
-   "model": "Wizpad Valuer R10S"
   }
  ],
  "R10E": [
@@ -57739,6 +57926,11 @@
   {
    "brand": "CVTE",
    "name": "general_3576_camera",
+   "model": "bytello_edla"
+  },
+  {
+   "brand": "CVTE",
+   "name": "general_3576_gf_camera",
    "model": "bytello_edla"
   },
   {
@@ -67418,6 +67610,13 @@
    "model": "Idea ULTRA"
   }
  ],
+ "K17E": [
+  {
+   "brand": "Coolpad",
+   "name": "K17",
+   "model": "K17"
+  }
+ ],
  "K23": [
   {
    "brand": "Coolpad",
@@ -69945,6 +70144,11 @@
   },
   {
    "brand": "Doogee",
+   "name": "X100",
+   "model": "X100"
+  },
+  {
+   "brand": "Hotwav",
    "name": "X100",
    "model": "X100"
   },
@@ -74940,6 +75144,18 @@
    "model": "OPS_A012_D"
   }
  ],
+ "Smart-Interactive-Whiteboard": [
+  {
+   "brand": "DeepHub",
+   "name": "DeepHub Ultimate",
+   "model": "ultimate"
+  },
+  {
+   "brand": "DeepHub",
+   "name": "S3_470",
+   "model": "Classic"
+  }
+ ],
  "OPS_PC_MODULE": [
   {
    "brand": "DeepHub",
@@ -76862,6 +77078,13 @@
    "model": "Pad12_pro"
   }
  ],
+ "Pad12_ultra": [
+  {
+   "brand": "DigitEdge",
+   "name": "Pad12_ultra",
+   "model": "Pad12_ultra"
+  }
+ ],
  "Pad12pro": [
   {
    "brand": "DigitEdge",
@@ -78735,6 +78958,20 @@
    "model": "TS-M105G-1"
   }
  ],
+ "TS-M107D": [
+  {
+   "brand": "Dixon",
+   "name": "TS-M107D",
+   "model": "TS-M107D"
+  }
+ ],
+ "TS-M108D": [
+  {
+   "brand": "Dixon",
+   "name": "TS-M108D",
+   "model": "TS-M108D"
+  }
+ ],
  "TS-M704F-1": [
   {
    "brand": "Dixon",
@@ -79076,6 +79313,20 @@
    "model": "Blade20 X"
   }
  ],
+ "F3CE": [
+  {
+   "brand": "Doogee",
+   "name": "Blade30",
+   "model": "Blade30"
+  }
+ ],
+ "F3C": [
+  {
+   "brand": "Doogee",
+   "name": "Blade30 Pro",
+   "model": "Blade30 Pro"
+  }
+ ],
  "ZN138": [
   {
    "brand": "Doogee",
@@ -79260,6 +79511,13 @@
    "brand": "Doogee",
    "name": "Fire 7 Pro",
    "model": "Fire 7 Pro"
+  }
+ ],
+ "G2T-C2": [
+  {
+   "brand": "Doogee",
+   "name": "Fire 7 Ultra",
+   "model": "Fire 7 Ultra"
   }
  ],
  "1930T": [
@@ -79635,6 +79893,13 @@
    "brand": "Doogee",
    "name": "Note57 Plus",
    "model": "Note57 Plus"
+  }
+ ],
+ "1928CL-B": [
+  {
+   "brand": "Doogee",
+   "name": "Note57 Pro",
+   "model": "Note57 Pro"
   }
  ],
  "1929H": [
@@ -83868,6 +84133,13 @@
    "model": "GDENTMY7317"
   }
  ],
+ "17_PRO_MAX": [
+  {
+   "brand": "ENV(EC)",
+   "name": "17 PRO MAX",
+   "model": "17 PRO MAX"
+  }
+ ],
  "A18": [
   {
    "brand": "ENV(EC)",
@@ -83878,6 +84150,20 @@
    "brand": "aigo",
    "name": "A18",
    "model": "A18"
+  }
+ ],
+ "ENV_18_Ultra": [
+  {
+   "brand": "ENV(EC)",
+   "name": "ENV 18 Ultra",
+   "model": "ENV 18 Ultra"
+  }
+ ],
+ "ENV_17_PRO": [
+  {
+   "brand": "ENV(EC)",
+   "name": "ENV_17_PRO",
+   "model": "ENV 17 PRO"
   }
  ],
  "ENV_Kidz_10": [
@@ -88223,6 +88509,11 @@
    "model": "M20"
   },
   {
+   "brand": "OROD",
+   "name": "M20",
+   "model": "M20"
+  },
+  {
    "brand": "Smart",
    "name": "M20",
    "model": "M20"
@@ -90088,6 +90379,11 @@
    "model": "S9"
   },
   {
+   "brand": "FOSSiBOT",
+   "name": "S9",
+   "model": "S9"
+  },
+  {
    "brand": "Leagoo",
    "name": "S9",
    "model": "S9"
@@ -90253,6 +90549,13 @@
    "brand": "FOSSiBOT",
    "name": "C17 SE",
    "model": "C17 SE"
+  }
+ ],
+ "C17_Lite": [
+  {
+   "brand": "FOSSiBOT",
+   "name": "C17_Lite_EEA",
+   "model": "C17 Lite"
   }
  ],
  "C17_X": [
@@ -90471,6 +90774,13 @@
    "brand": "FOSSiBOT",
    "name": "F118_EEA",
    "model": "F118"
+  }
+ ],
+ "F121_Pro": [
+  {
+   "brand": "FOSSiBOT",
+   "name": "F121 Pro",
+   "model": "F121 Pro"
   }
  ],
  "F123": [
@@ -95409,6 +95719,13 @@
    "model": "G9"
   }
  ],
+ "G9_3": [
+  {
+   "brand": "G-Tab",
+   "name": "G9",
+   "model": "G9"
+  }
+ ],
  "GTAB_P8": [
   {
    "brand": "G-Tab",
@@ -95670,6 +95987,13 @@
    "brand": "PAWBO",
    "name": "T13",
    "model": "T13"
+  }
+ ],
+ "T13S": [
+  {
+   "brand": "G-Tab",
+   "name": "T13S",
+   "model": "T13S"
   }
  ],
  "T13_PRO": [
@@ -96027,6 +96351,27 @@
    "brand": "Kenxinda",
    "name": "Y30",
    "model": "Y30"
+  }
+ ],
+ "GigaX_Y31": [
+  {
+   "brand": "GDL(BD)",
+   "name": "GigaX Y31",
+   "model": "GigaX Y31"
+  }
+ ],
+ "Y32": [
+  {
+   "brand": "GDL(BD)",
+   "name": "GigaX Y32",
+   "model": "GigaX Y32"
+  }
+ ],
+ "GigaX_Y51": [
+  {
+   "brand": "GDL(BD)",
+   "name": "GigaX Y51",
+   "model": "GigaX Y51"
   }
  ],
  "GigaX_F19": [
@@ -97812,6 +98157,13 @@
    "brand": "GeneralLuxe",
    "name": "GLF27",
    "model": "GLF27"
+  }
+ ],
+ "GLF47": [
+  {
+   "brand": "GeneralLuxe",
+   "name": "GLF47",
+   "model": "GLF47"
   }
  ],
  "blue_eye": [
@@ -103000,6 +103352,13 @@
    "brand": "HAEXC",
    "name": "SP104Ex",
    "model": "SP104Ex"
+  }
+ ],
+ "SP207Ex": [
+  {
+   "brand": "HAEXC",
+   "name": "SP207Ex",
+   "model": "SP207Ex"
   }
  ],
  "HJD-TM54-1612H": [
@@ -109310,6 +109669,34 @@
    "model": "Wildfire E8 Plus"
   }
  ],
+ "Wildfire_E9": [
+  {
+   "brand": "HTC",
+   "name": "Wildfire E9",
+   "model": "Wildfire E9"
+  }
+ ],
+ "Wildfire_E9_Elite": [
+  {
+   "brand": "HTC",
+   "name": "Wildfire E9 Elite",
+   "model": "Wildfire E9 Elite"
+  }
+ ],
+ "Wildfire_E9_Elite_5G": [
+  {
+   "brand": "HTC",
+   "name": "Wildfire E9 Elite 5G",
+   "model": "Wildfire E9 Elite 5G"
+  }
+ ],
+ "Wildfire_E9_Life": [
+  {
+   "brand": "HTC",
+   "name": "Wildfire E9 Life",
+   "model": "Wildfire E9 Life"
+  }
+ ],
  "Wildfire_E9_Plus": [
   {
    "brand": "HTC",
@@ -109455,6 +109842,13 @@
    "brand": "HUAVI",
    "name": "Eastaeon - Mediatek",
    "model": "KHATAR H-10 mini"
+  }
+ ],
+ "GOLD_80_PRO": [
+  {
+   "brand": "HUAVI",
+   "name": "GOLD 80 PRO",
+   "model": "GOLD 80 PRO"
   }
  ],
  "KHATARH20PRO": [
@@ -111590,6 +111984,13 @@
    "model": "helio 22"
   }
  ],
+ "helio_24": [
+  {
+   "brand": "Helio",
+   "name": "helio 24",
+   "model": "helio 24"
+  }
+ ],
  "helio_40": [
   {
    "brand": "Helio",
@@ -111721,6 +112122,13 @@
    "brand": "HexaByte",
    "name": "HB_X7",
    "model": "HB_X7"
+  }
+ ],
+ "HBook_Note": [
+  {
+   "brand": "Hezire",
+   "name": "HBook Note",
+   "model": "HBook Note"
   }
  ],
  "HBook-Prime": [
@@ -119114,6 +119522,47 @@
    "model": "YAG-W19"
   }
  ],
+ "HNMLD-M": [
+  {
+   "brand": "Honor",
+   "name": "HONOR Play20A",
+   "model": "MLD-LX3"
+  },
+  {
+   "brand": "Honor",
+   "name": "HONOR X5e s",
+   "model": "MLD-LX2"
+  },
+  {
+   "brand": "Honor",
+   "name": "Melody",
+   "model": "MLD-LX2"
+  },
+  {
+   "brand": "Honor",
+   "name": "Melody",
+   "model": "MLD-LX3"
+  }
+ ],
+ "HNMEL-S": [
+  {
+   "brand": "Honor",
+   "name": "HONOR Play20C",
+   "model": "MEL-LX2"
+  },
+  {
+   "brand": "Honor",
+   "name": "HONOR Play20C",
+   "model": "MEL-LX3"
+  }
+ ],
+ "HNMEL-S1": [
+  {
+   "brand": "Honor",
+   "name": "HONOR Play20C",
+   "model": "MEL-LX2X"
+  }
+ ],
  "HNGFY-M": [
   {
    "brand": "Honor",
@@ -119237,23 +119686,6 @@
    "brand": "Honor",
    "name": "HONOR X5d Plus",
    "model": "NAA-LX2P"
-  }
- ],
- "HNMLD-M": [
-  {
-   "brand": "Honor",
-   "name": "HONOR X5e s",
-   "model": "MLD-LX2"
-  },
-  {
-   "brand": "Honor",
-   "name": "Melody",
-   "model": "MLD-LX2"
-  },
-  {
-   "brand": "Honor",
-   "name": "Melody",
-   "model": "MLD-LX3"
   }
  ],
  "HNVNE-M": [
@@ -119446,6 +119878,13 @@
    "brand": "Honor",
    "name": "HONOR X8e s",
    "model": "MRK-LX3"
+  }
+ ],
+ "HNMEY-S": [
+  {
+   "brand": "Honor",
+   "name": "HONOR X7f s",
+   "model": "MEY-LX2"
   }
  ],
  "HNTFY-Q": [
@@ -121053,11 +121492,32 @@
    "model": "X100 Mecha"
   }
  ],
+ "X100_Punk": [
+  {
+   "brand": "Hotwav",
+   "name": "X100 Punk",
+   "model": "X100 Punk"
+  }
+ ],
  "X100_SE": [
   {
    "brand": "Hotwav",
    "name": "X100 SE",
    "model": "X100 SE"
+  }
+ ],
+ "X200_Pro": [
+  {
+   "brand": "Hotwav",
+   "name": "X200 Pro",
+   "model": "X200 Pro"
+  }
+ ],
+ "X26_GT": [
+  {
+   "brand": "Hotwav",
+   "name": "X26 GT",
+   "model": "X26 GT"
   }
  ],
  "X26_Ultra": [
@@ -132139,6 +132599,30 @@
    "model": "TPSeries_1"
   }
  ],
+ "2605": [
+  {
+   "brand": "IIIF150",
+   "name": "2605",
+   "model": "2605"
+  }
+ ],
+ "A7_Pro": [
+  {
+   "brand": "IIIF150",
+   "name": "A7_Pro",
+   "model": "A7 Pro"
+  },
+  {
+   "brand": "Umidigi",
+   "name": "A7 Pro",
+   "model": "A7 Pro"
+  },
+  {
+   "brand": "Umidigi",
+   "name": "A7 Pro EEA",
+   "model": "A7 Pro"
+  }
+ ],
  "2707": [
   {
    "brand": "IIIF150",
@@ -133315,6 +133799,13 @@
    "brand": "IRA (explore more)",
    "name": "T1021M",
    "model": "T1021M"
+  }
+ ],
+ "T1029": [
+  {
+   "brand": "IRA (explore more)",
+   "name": "T1029",
+   "model": "IRA_T1029"
   }
  ],
  "T1030A": [
@@ -135861,11 +136352,30 @@
    "model": "Infinix X6525D"
   }
  ],
+ "Infinix-X6840C": [
+  {
+   "brand": "Infinix",
+   "name": "Infinix SMART 20",
+   "model": "Infinix X6840"
+  }
+ ],
  "Infinix-X6843": [
   {
    "brand": "Infinix",
    "name": "Infinix SMART 20e",
    "model": "Infinix X6843"
+  }
+ ],
+ "Infinix-X6843B": [
+  {
+   "brand": "Infinix",
+   "name": "Infinix SMART 20e",
+   "model": "Infinix X6843B"
+  },
+  {
+   "brand": "Infinix",
+   "name": "SMART 20e",
+   "model": "Infinix X6843B"
   }
  ],
  "Infinix-X680D": [
@@ -136454,13 +136964,6 @@
    "brand": "Infinix",
    "name": "SMART 20",
    "model": "Infinix X6840B"
-  }
- ],
- "Infinix-X6843B": [
-  {
-   "brand": "Infinix",
-   "name": "SMART 20e",
-   "model": "Infinix X6843B"
   }
  ],
  "Infinix-X657C": [
@@ -138647,6 +139150,13 @@
    "brand": "Tech 4u",
    "name": "Aqua",
    "model": "Aqua"
+  }
+ ],
+ "Ebony": [
+  {
+   "brand": "Inventus",
+   "name": "SD1",
+   "model": "SD1"
   }
  ],
  "EP172BZ": [
@@ -141437,6 +141947,13 @@
    "model": "itel A681L"
   }
  ],
+ "itel-A6612L": [
+  {
+   "brand": "Itel",
+   "name": "itel A300C",
+   "model": "itel A6612L"
+  }
+ ],
  "itel-A6613L": [
   {
    "brand": "Itel",
@@ -141767,6 +142284,13 @@
    "brand": "Itel",
    "name": "itel CITY 300 5G",
    "model": "itel C672N"
+  }
+ ],
+ "itel-A681N": [
+  {
+   "brand": "Itel",
+   "name": "itel City 300i 5G",
+   "model": "itel A681N"
   }
  ],
  "Itel-W7001": [
@@ -144827,6 +145351,13 @@
    "model": "8HZ1A"
   }
  ],
+ "8HZ1B": [
+  {
+   "brand": "KENSHI",
+   "name": "8HZ1B",
+   "model": "8HZ1B"
+  }
+ ],
  "Armor_C1_Max": [
   {
    "brand": "KENSHI",
@@ -147112,6 +147643,13 @@
    "brand": "Karbonn",
    "name": "Titanium_S9_Plus",
    "model": "Titanium_S9_Plus"
+  }
+ ],
+ "ZenZ_Pro": [
+  {
+   "brand": "Karbonn",
+   "name": "ZenZ Pro",
+   "model": "ZenZ Pro"
   }
  ],
  "KG555_Pro": [
@@ -163757,6 +164295,23 @@
    "model": "Le Pan TC1010"
   }
  ],
+ "L7": [
+  {
+   "brand": "LeBest",
+   "name": "L7",
+   "model": "L7"
+  },
+  {
+   "brand": "TCST",
+   "name": "L7",
+   "model": "L7"
+  },
+  {
+   "brand": "We (BD)",
+   "name": "L7",
+   "model": "L7"
+  }
+ ],
  "L22025": [
   {
    "brand": "LeBest",
@@ -176373,6 +176928,13 @@
    "model": "RT1308B"
   }
  ],
+ "RT1310B": [
+  {
+   "brand": "MapleSystems",
+   "name": "RT1310B",
+   "model": "RT1310B"
+  }
+ ],
  "DV6067H": [
   {
    "brand": "MarQ",
@@ -177308,6 +177870,13 @@
    "brand": "Maxwest",
    "name": "ASTRO 6T",
    "model": "MX-A6T"
+  }
+ ],
+ "MX-A10MM": [
+  {
+   "brand": "Maxwest",
+   "name": "ASTRO A10",
+   "model": "ASTRO A10"
   }
  ],
  "MX-A55WW": [
@@ -182845,6 +183414,13 @@
    "brand": "Mintt",
    "name": "P27PLUS",
    "model": "P27+"
+  }
+ ],
+ "Rival_4": [
+  {
+   "brand": "Mintt",
+   "name": "Rival 4",
+   "model": "Rival 4"
   }
  ],
  "CoolMintt_Rival_2": [
@@ -192161,6 +192737,13 @@
    "model": "PH604"
   }
  ],
+ "BRO_S": [
+  {
+   "brand": "Msource",
+   "name": "BRO S",
+   "model": "BRO S"
+  }
+ ],
  "L200": [
   {
    "brand": "Mswipe",
@@ -192354,6 +192937,13 @@
    "model": "M10_4G_T3"
   }
  ],
+ "ML_SO1N_M10_4G_T3": [
+  {
+   "brand": "Multilaser",
+   "name": "M10 4G",
+   "model": "M10_4G_T3"
+  }
+ ],
  "ML_SO2G_M10_4G_T1": [
   {
    "brand": "Multilaser",
@@ -192459,6 +193049,20 @@
    "model": "M10_4G_TERESOPOLIS"
   }
  ],
+ "ML_SO0AE_M10_WIFI": [
+  {
+   "brand": "Multilaser",
+   "name": "M10 WIFI",
+   "model": "M10_WIFI"
+  }
+ ],
+ "ML_SO0AH_M10_WIFI": [
+  {
+   "brand": "Multilaser",
+   "name": "M10 WIFI",
+   "model": "M10_WIFI"
+  }
+ ],
  "ML_SO0U_M10_WIFI": [
   {
    "brand": "Multilaser",
@@ -192560,6 +193164,13 @@
    "brand": "Multilaser",
    "name": "M12_4G",
    "model": "M12_4G"
+  }
+ ],
+ "ML_BO06_M12_WIFI": [
+  {
+   "brand": "Multilaser",
+   "name": "M12_WIFI",
+   "model": "M12_WIFI"
   }
  ],
  "ML-WI1B-M7-3G": [
@@ -192708,6 +193319,13 @@
   }
  ],
  "ML_SO0S_M7_WIFI": [
+  {
+   "brand": "Multilaser",
+   "name": "M7 WIFI",
+   "model": "M7_WIFI"
+  }
+ ],
+ "ML_SO0X_M7_WIFI": [
   {
    "brand": "Multilaser",
    "name": "M7 WIFI",
@@ -201782,11 +202400,47 @@
    "model": "WT3 Pro"
   }
  ],
+ "M30": [
+  {
+   "brand": "OROD",
+   "name": "M30",
+   "model": "M30"
+  },
+  {
+   "brand": "Pritom",
+   "name": "M30",
+   "model": "M30"
+  },
+  {
+   "brand": "Smart",
+   "name": "M30",
+   "model": "M30"
+  },
+  {
+   "brand": "ZOLON",
+   "name": "M30",
+   "model": "M30"
+  }
+ ],
+ "M40_Pro": [
+  {
+   "brand": "OROD",
+   "name": "M40 Pro",
+   "model": "M40 Pro"
+  }
+ ],
  "BOLT_2": [
   {
    "brand": "OSCAL",
    "name": "BOLT 2",
    "model": "BOLT 2"
+  }
+ ],
+ "BOLT_Mini": [
+  {
+   "brand": "OSCAL",
+   "name": "BOLT Mini",
+   "model": "BOLT Mini"
   }
  ],
  "C20_Pro": [
@@ -201850,6 +202504,13 @@
    "brand": "OSCAL",
    "name": "FLAT 3C Mini",
    "model": "FLAT 3C Mini"
+  }
+ ],
+ "FLOW_2": [
+  {
+   "brand": "OSCAL",
+   "name": "FLOW 2",
+   "model": "FLOW 2"
   }
  ],
  "KIDO_2": [
@@ -209543,6 +210204,13 @@
    "model": "H-35"
   }
  ],
+ "SXXHRK": [
+  {
+   "brand": "Optoma",
+   "name": "3XX4RK",
+   "model": "SXXHRK"
+  }
+ ],
  "SXXSRK": [
   {
    "brand": "Optoma",
@@ -210746,6 +211414,18 @@
    "model": "C17 Plus"
   }
  ],
+ "OUKITEL_C17_S": [
+  {
+   "brand": "Oukitel",
+   "name": "C17_S_EEA",
+   "model": "OUKITEL_C17 S"
+  },
+  {
+   "brand": "Oukitel",
+   "name": "C17_S_ROW",
+   "model": "OUKITEL_C17 S"
+  }
+ ],
  "C17": [
   {
    "brand": "Oukitel",
@@ -210770,6 +211450,13 @@
    "brand": "Oukitel",
    "name": "C18 Pro",
    "model": "C18_Pro"
+  }
+ ],
+ "C18_Plus_Max": [
+  {
+   "brand": "Oukitel",
+   "name": "C18_Pro_Max_EEA",
+   "model": "C18 Pro Max"
   }
  ],
  "C19": [
@@ -210862,6 +211549,18 @@
    "brand": "Oukitel",
    "name": "C27_Pro_EEA",
    "model": "C27 Pro"
+  }
+ ],
+ "OUKITEL_C2": [
+  {
+   "brand": "Oukitel",
+   "name": "C2_go_EEA",
+   "model": "OUKITEL C2"
+  },
+  {
+   "brand": "Oukitel",
+   "name": "OUKITEL_C2_EEA",
+   "model": "OUKITEL C2"
   }
  ],
  "C30_EEA": [
@@ -211547,13 +212246,6 @@
    "model": "OUKITEL C1 Pro"
   }
  ],
- "OUKITEL_C2": [
-  {
-   "brand": "Oukitel",
-   "name": "OUKITEL_C2_EEA",
-   "model": "OUKITEL C2"
-  }
- ],
  "YJC235": [
   {
    "brand": "Oukitel",
@@ -211671,6 +212363,20 @@
    "brand": "Oukitel",
    "name": "P07_NFC_EEA",
    "model": "RT7 TITAN 5G"
+  }
+ ],
+ "P2_Plus_5G": [
+  {
+   "brand": "Oukitel",
+   "name": "P2_Plus_5G_EEA",
+   "model": "P2 Plus 5G"
+  }
+ ],
+ "P2_Plus": [
+  {
+   "brand": "Oukitel",
+   "name": "P2_Plus_EEA",
+   "model": "P2 Plus"
   }
  ],
  "RT1": [
@@ -212500,6 +213206,13 @@
    "model": "WP6"
   }
  ],
+ "WP60_4G": [
+  {
+   "brand": "Oukitel",
+   "name": "WP60_4G_EEA",
+   "model": "WP60 4G"
+  }
+ ],
  "WP60": [
   {
    "brand": "Oukitel",
@@ -212597,6 +213310,13 @@
    "brand": "Oukitel",
    "name": "WP7",
    "model": "WP7"
+  }
+ ],
+ "WP70": [
+  {
+   "brand": "Oukitel",
+   "name": "WP70_EEA",
+   "model": "WP70"
   }
  ],
  "WP8_Pro": [
@@ -215958,6 +216678,13 @@
    "model": "Zen 6T"
   }
  ],
+ "Proton_Zen_6T_Plus": [
+  {
+   "brand": "PROTON",
+   "name": "Zen 6T+",
+   "model": "Zen 6T+"
+  }
+ ],
  "PS101": [
   {
    "brand": "PS",
@@ -218849,6 +219576,13 @@
    "model": "AILiveBoard-Core"
   }
  ],
+ "AILiveBoard-Pro": [
+  {
+   "brand": "PeopleLink",
+   "name": "AILiveBoard-Pro",
+   "model": "Pro Series"
+  }
+ ],
  "Smart-Ex03": [
   {
    "brand": "Pepperl+Fuchs",
@@ -219178,6 +219912,13 @@
    "model": "AND1E"
   }
  ],
+ "G520": [
+  {
+   "brand": "Philips",
+   "name": "BDL5055E",
+   "model": "BDL5055E"
+  }
+ ],
  "E1027": [
   {
    "brand": "Philips",
@@ -219249,6 +219990,13 @@
    "brand": "Philips",
    "name": "TLE722G",
    "model": "TLE722G"
+  }
+ ],
+ "PHILIPS-S6321": [
+  {
+   "brand": "Philips",
+   "name": "PHILIPS Essence 40",
+   "model": "PHILIPS S6321"
   }
  ],
  "PHILIPS-S6210": [
@@ -219768,6 +220516,13 @@
    "brand": "Philips",
    "name": "S7210",
    "model": "S7210"
+  }
+ ],
+ "S7211": [
+  {
+   "brand": "Philips",
+   "name": "S7211",
+   "model": "S7211"
   }
  ],
  "S7220": [
@@ -227177,23 +227932,6 @@
    "model": "M20"
   }
  ],
- "M30": [
-  {
-   "brand": "Pritom",
-   "name": "M30",
-   "model": "M30"
-  },
-  {
-   "brand": "Smart",
-   "name": "M30",
-   "model": "M30"
-  },
-  {
-   "brand": "ZOLON",
-   "name": "M30",
-   "model": "M30"
-  }
- ],
  "M30_EEA": [
   {
    "brand": "Pritom",
@@ -234479,6 +235217,13 @@
    "model": "HERO_70"
   }
  ],
+ "Reekoo_17_PRO_MAX": [
+  {
+   "brand": "Reekoo",
+   "name": "Reekoo 17 PRO MAX",
+   "model": "Reekoo_17_PRO_MAX"
+  }
+ ],
  "Reeva_Plus": [
   {
    "brand": "Reeva",
@@ -235750,11 +236495,6 @@
    "brand": "RugOne",
    "name": "Xever 7 Pro",
    "model": "Xever 7 Pro"
-  },
-  {
-   "brand": "RuggON",
-   "name": "Xever 7 Pro",
-   "model": "Xever 7 Pro"
   }
  ],
  "GR1001TF1": [
@@ -236782,6 +237522,13 @@
    "model": "MATE 10"
   }
  ],
+ "NOTE80_Pro_Plus": [
+  {
+   "brand": "SEGO",
+   "name": "NOTE80 Pro+",
+   "model": "NOTE80_Pro+"
+  }
+ ],
  "SEGO_Note_80_Ultra": [
   {
    "brand": "SEGO",
@@ -236794,6 +237541,13 @@
    "brand": "SEGO",
    "name": "Note_70",
    "model": "Note 70"
+  }
+ ],
+ "Note_80_Pro": [
+  {
+   "brand": "SEGO",
+   "name": "Note_80_Pro",
+   "model": "Note_80_Pro"
   }
  ],
  "Orbit_O1": [
@@ -239269,6 +240023,13 @@
    "model": "SH4651"
   }
  ],
+ "SH6670": [
+  {
+   "brand": "START",
+   "name": "SH6670",
+   "model": "SH6670"
+  }
+ ],
  "Start_S": [
   {
    "brand": "START",
@@ -240391,6 +241152,13 @@
    "model": "SC-5107"
   }
  ],
+ "SC_5110": [
+  {
+   "brand": "SUPERSONIC",
+   "name": "SC_5110",
+   "model": "SC-5110"
+  }
+ ],
  "SC_774KT": [
   {
    "brand": "SUPERSONIC",
@@ -240609,6 +241377,16 @@
    "brand": "SVITOO",
    "name": "P10_D1_EEA",
    "model": "P10_D"
+  },
+  {
+   "brand": "SVITOO",
+   "name": "P10_D1_ROW",
+   "model": "P10_D"
+  },
+  {
+   "brand": "SVITOO",
+   "name": "P10_D1_US",
+   "model": "P10_D"
   }
  ],
  "P10_D": [
@@ -240631,7 +241409,17 @@
  "P10_T1": [
   {
    "brand": "SVITOO",
+   "name": "P10_T1",
+   "model": "P10_T"
+  },
+  {
+   "brand": "SVITOO",
    "name": "P10_T1_EEA",
+   "model": "P10_T"
+  },
+  {
+   "brand": "SVITOO",
+   "name": "P10_T1_US",
    "model": "P10_T"
   }
  ],
@@ -267656,6 +268444,13 @@
    "model": "SP-6150"
   }
  ],
+ "SP_6500": [
+  {
+   "brand": "Siragon",
+   "name": "SP-6500",
+   "model": "SP-6500"
+  }
+ ],
  "SP-7050": [
   {
    "brand": "Siragon",
@@ -269507,6 +270302,13 @@
    "model": "SKY_Pro_III"
   }
  ],
+ "SKY_T10_ULTRA": [
+  {
+   "brand": "Sky Devices",
+   "name": "SKY_T10_ULTRA",
+   "model": "SKY T10 ULTRA"
+  }
+ ],
  "SKY_prestigeMax": [
   {
    "brand": "Sky Devices",
@@ -270618,6 +271420,13 @@
    "brand": "Softlogic",
    "name": "MaxAiPlus",
    "model": "Max-M8"
+  }
+ ],
+ "Max_Ai_Tab_Alpha": [
+  {
+   "brand": "Softlogic",
+   "name": "Max_Ai_Tab_Alpha",
+   "model": "E1006"
   }
  ],
  "S67": [
@@ -278619,6 +279428,13 @@
    "model": "INOVA"
   }
  ],
+ "MAX_16": [
+  {
+   "brand": "Symphony",
+   "name": "MAX 16",
+   "model": "MAX 16"
+  }
+ ],
  "MAX_20": [
   {
    "brand": "Symphony",
@@ -278736,6 +279552,13 @@
    "brand": "Symphony",
    "name": "Symphony G26",
    "model": "G26"
+  }
+ ],
+ "MAX_15": [
+  {
+   "brand": "Symphony",
+   "name": "Symphony MAX 15",
+   "model": "MAX 15"
   }
  ],
  "V138Lite": [
@@ -283222,18 +284045,6 @@
    "brand": "TCL",
    "name": "tbd",
    "model": "4188S"
-  }
- ],
- "L7": [
-  {
-   "brand": "TCST",
-   "name": "L7",
-   "model": "L7"
-  },
-  {
-   "brand": "We (BD)",
-   "name": "L7",
-   "model": "L7"
   }
  ],
  "A556C": [
@@ -289339,6 +290150,13 @@
    "model": "TLPADL03"
   }
  ],
+ "TLPADL04": [
+  {
+   "brand": "TECHLIFE",
+   "name": "TLPADL04",
+   "model": "TLPADL04"
+  }
+ ],
  "TLPADNEO": [
   {
    "brand": "TECHLIFE",
@@ -289365,6 +290183,13 @@
    "brand": "TECHLIFE",
    "name": "TLPADPLUS",
    "model": "TLPADPLUS"
+  }
+ ],
+ "TLPNSE01": [
+  {
+   "brand": "TECHLIFE",
+   "name": "TLPNSE01",
+   "model": "TLPNSE01"
   }
  ],
  "TLPADM04": [
@@ -290069,6 +290894,11 @@
   {
    "brand": "TOPELOTEK",
    "name": "K15A",
+   "model": "K15A"
+  },
+  {
+   "brand": "TOPELOTEK",
+   "name": "K15A_EEA",
    "model": "K15A"
   }
  ],
@@ -290943,6 +291773,13 @@
    "model": "TB8A"
   }
  ],
+ "LP868": [
+  {
+   "brand": "Taedlko",
+   "name": "LP868",
+   "model": "LP868"
+  }
+ ],
  "TAG-Pluto-TAB": [
   {
    "brand": "Tagtech",
@@ -291228,6 +292065,13 @@
    "brand": "Teachmint_X",
    "name": "Teachmint_XC",
    "model": "Teachmint_XC"
+  }
+ ],
+ "Teachmint_XT": [
+  {
+   "brand": "Teachmint_X",
+   "name": "Teachmint_XT",
+   "model": "Teachmint_XT"
   }
  ],
  "Teachmint_X_L": [
@@ -292820,6 +293664,13 @@
    "brand": "Teclast",
    "name": "P50T_E_ROW",
    "model": "P50T_E_ROW"
+  }
+ ],
+ "P50T_YC": [
+  {
+   "brand": "Teclast",
+   "name": "P50T_YC_EEA",
+   "model": "P50T_YC"
   }
  ],
  "P50T_Y": [
@@ -295806,6 +296657,13 @@
    "model": "TECNO KO2"
   }
  ],
+ "TECNO-KO2s": [
+  {
+   "brand": "Tecno",
+   "name": "TECNO POP 20C",
+   "model": "TECNO KO2s"
+  }
+ ],
  "TECNO-B1g": [
   {
    "brand": "Tecno",
@@ -297761,6 +298619,13 @@
    "brand": "Telia",
    "name": "Telia Nordic STB",
    "model": "Telia Nordic STB"
+  }
+ ],
+ "DV9865-KST": [
+  {
+   "brand": "Telia",
+   "name": "Telia Nordic STB",
+   "model": "Telia Play Box"
   }
  ],
  "TA810": [
@@ -301334,6 +302199,13 @@
    "model": "Armor 22"
   }
  ],
+ "GQ3115TF12": [
+  {
+   "brand": "Ulefone",
+   "name": "Armor 22 Pro",
+   "model": "Armor 22 Pro"
+  }
+ ],
  "Armor_23_Ultra": [
   {
    "brand": "Ulefone",
@@ -301346,6 +302218,13 @@
    "brand": "Ulefone",
    "name": "Armor 24",
    "model": "Armor 24"
+  }
+ ],
+ "GQ3116TF8": [
+  {
+   "brand": "Ulefone",
+   "name": "Armor 24 Pro",
+   "model": "Armor 24 Pro"
   }
  ],
  "GQ5007AF2": [
@@ -301487,6 +302366,13 @@
    "brand": "Ulefone",
    "name": "Armor 34 Pro",
    "model": "Armor 34 Pro"
+  }
+ ],
+ "GQ3132TF1": [
+  {
+   "brand": "Ulefone",
+   "name": "Armor 35 Pro",
+   "model": "Armor 35 Pro"
   }
  ],
  "GQ5022AF4_A17": [
@@ -301657,6 +302543,13 @@
   }
  ],
  "ArmorPadPro": [
+  {
+   "brand": "Ulefone",
+   "name": "Armor Pad Pro",
+   "model": "Armor Pad Pro"
+  }
+ ],
+ "GQ3109RH3": [
   {
    "brand": "Ulefone",
    "name": "Armor Pad Pro",
@@ -302953,18 +303846,6 @@
    "brand": "Umidigi",
    "name": "A7",
    "model": "A7"
-  }
- ],
- "A7_Pro": [
-  {
-   "brand": "Umidigi",
-   "name": "A7 Pro",
-   "model": "A7 Pro"
-  },
-  {
-   "brand": "Umidigi",
-   "name": "A7 Pro EEA",
-   "model": "A7 Pro"
   }
  ],
  "A7S": [
@@ -309182,11 +310063,32 @@
    "model": "Flex 3"
   }
  ],
+ "Future_5G": [
+  {
+   "brand": "Vgo Tel",
+   "name": "Future 5G",
+   "model": "Future 5G"
+  }
+ ],
+ "Future_5G_Lite": [
+  {
+   "brand": "Vgo Tel",
+   "name": "Future 5G Lite",
+   "model": "Future 5G Lite"
+  }
+ ],
  "NEW_10": [
   {
    "brand": "Vgo Tel",
    "name": "NEW 10",
    "model": "NEW 10"
+  }
+ ],
+ "NEW_10_Ultra": [
+  {
+   "brand": "Vgo Tel",
+   "name": "NEW 10 Ultra",
+   "model": "NEW 10 Ultra"
   }
  ],
  "NEW_15": [
@@ -318206,6 +319108,13 @@
    "model": "XANON X50"
   }
  ],
+ "XANON_X2_Ultra": [
+  {
+   "brand": "Walton",
+   "name": "XANON_X2_Ultra",
+   "model": "XANON X2 Ultra"
+  }
+ ],
  "XANON_X90": [
   {
    "brand": "Walton",
@@ -318589,6 +319498,16 @@
   {
    "brand": "Whitedeer",
    "name": "X7T_E",
+   "model": "X7T"
+  },
+  {
+   "brand": "Whitedeer",
+   "name": "X7T_G",
+   "model": "X7T"
+  },
+  {
+   "brand": "Whitedeer",
+   "name": "X7T_US",
    "model": "X7T"
   }
  ],
@@ -321000,6 +321919,13 @@
    "brand": "Wpawa",
    "name": "HT10_Ultra_A17",
    "model": "HT10_Ultra_A17"
+  }
+ ],
+ "HT20": [
+  {
+   "brand": "Wpawa",
+   "name": "HT20",
+   "model": "HT20"
   }
  ],
  "ACE": [
@@ -325781,6 +326707,13 @@
    "model": "ZDKMP-T30B"
   }
  ],
+ "Z610": [
+  {
+   "brand": "ZEED",
+   "name": "Z Ultra 5G",
+   "model": "Z610"
+  }
+ ],
  "ZP210P": [
   {
    "brand": "ZEED",
@@ -325802,11 +326735,39 @@
    "model": "Z-PAD ULTRA ZP210U"
   }
  ],
+ "Z510P": [
+  {
+   "brand": "ZEED",
+   "name": "Z-PRO PLUS 5G",
+   "model": "Z510P"
+  }
+ ],
+ "Z510": [
+  {
+   "brand": "ZEED",
+   "name": "ZEED Z PRO 5G",
+   "model": "Z510"
+  }
+ ],
  "Z210": [
   {
    "brand": "ZEED",
    "name": "ZEED Z-ONE",
    "model": "Z210"
+  }
+ ],
+ "Z710": [
+  {
+   "brand": "ZEED",
+   "name": "ZEED Z-PLAY 5G",
+   "model": "Z710"
+  }
+ ],
+ "Z510M": [
+  {
+   "brand": "ZEED",
+   "name": "ZEED_Z-PRO_MAX_5G",
+   "model": "Z510M"
   }
  ],
  "Z520": [
@@ -326111,6 +327072,13 @@
    "brand": "ZKDIGIMAX",
    "name": "ZKDIGIMAX_I3",
    "model": "ZKDIGIMAX_I3"
+  }
+ ],
+ "ZKTeco_I2": [
+  {
+   "brand": "ZKTeco",
+   "name": "ZKTeco_I2",
+   "model": "ZKTeco_I2"
   }
  ],
  "ZKTeco_I3": [
@@ -340282,6 +341250,23 @@
    "model": "G-mee Play Pro"
   }
  ],
+ "Play_Pro_2": [
+  {
+   "brand": "g-mee",
+   "name": "Play_Pro_2",
+   "model": "Play_Pro_2"
+  },
+  {
+   "brand": "g-mee",
+   "name": "Play_Pro_2_EEA",
+   "model": "Play_Pro_2"
+  },
+  {
+   "brand": "g-mee",
+   "name": "Play_Pro_2_USA",
+   "model": "Play_Pro_2"
+  }
+ ],
  "connect_2_US": [
   {
    "brand": "g-mee",
@@ -342014,6 +342999,13 @@
    "model": "iHunt Fit Runner"
   }
  ],
+ "iHunt_MAX": [
+  {
+   "brand": "iHunt",
+   "name": "iHunt Max",
+   "model": "iHunt MAX"
+  }
+ ],
  "iHuntS22ULTRA": [
   {
    "brand": "iHunt",
@@ -342387,6 +343379,13 @@
    "brand": "iMin",
    "name": "Lark 1",
    "model": "I24P01"
+  }
+ ],
+ "Lark1SoftPOS": [
+  {
+   "brand": "iMin",
+   "name": "Lark1SoftPOS",
+   "model": "I26P01"
   }
  ],
  "Penguin1Promini": [
@@ -343748,6 +344747,13 @@
    "model": "BLK-L09"
   }
  ],
+ "GAS-L09": [
+  {
+   "brand": "iotapk",
+   "name": "HONOR CHOICE T20",
+   "model": "GAS-L09"
+  }
+ ],
  "BLK-L03": [
   {
    "brand": "iotapk",
@@ -343936,6 +344942,13 @@
    "brand": "kynecta",
    "name": "kynecta_A10",
    "model": "kynecta_A10"
+  }
+ ],
+ "HPro": [
+  {
+   "brand": "leaderhub",
+   "name": "HPro",
+   "model": "Leaderhub"
   }
  ],
  "HM": [
@@ -344560,6 +345573,13 @@
    "model": "36018345"
   }
  ],
+ "onn13Pro": [
+  {
+   "brand": "onn.",
+   "name": "onn13Pro",
+   "model": "36018343"
+  }
+ ],
  "onn8Kids": [
   {
    "brand": "onn.",
@@ -344854,6 +345874,13 @@
   {
    "brand": "raemond",
    "name": "M70_EEA_A",
+   "model": "M70"
+  }
+ ],
+ "M70_EEA_B": [
+  {
+   "brand": "raemond",
+   "name": "M70_EEA_B",
    "model": "M70"
   }
  ],
