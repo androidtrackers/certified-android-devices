@@ -34275,6 +34275,13 @@
    "device": "I11_S_Pro"
   }
  ],
+ "I11_Turbo": [
+  {
+   "brand": "BMAX",
+   "name": "I11_Wifi",
+   "device": "I11_Turbo"
+  }
+ ],
  "I12_A_Power": [
   {
    "brand": "BMAX",
@@ -141793,6 +141800,20 @@
    "device": "songni"
   }
  ],
+ "KD21AN": [
+  {
+   "brand": "JMGO",
+   "name": "JMGO Iris Ultra",
+   "device": "shillong"
+  }
+ ],
+ "KD11AX": [
+  {
+   "brand": "JMGO",
+   "name": "JMGO Iris Ultra Max",
+   "device": "shillong"
+  }
+ ],
  "K931AO": [
   {
    "brand": "JMGO",
@@ -141918,6 +141939,13 @@
    "brand": "JOVI",
    "name": "JOVI V80",
    "device": "J2607"
+  }
+ ],
+ "J2612": [
+  {
+   "brand": "JOVI",
+   "name": "JOVI V80 FE",
+   "device": "J2612"
   }
  ],
  "J2505": [
@@ -231049,6 +231077,13 @@
    "device": "rk3399_Android11"
   }
  ],
+ "APPC-10Se": [
+  {
+   "brand": "ProDVX",
+   "name": "APPC_10Se",
+   "device": "APPC_10Se"
+  }
+ ],
  "SMIG_VI": [
   {
    "brand": "ProGLP",
@@ -234888,6 +234923,13 @@
    "brand": "REDMAGIC",
    "name": "红魔11 Air",
    "device": "NX799J"
+  }
+ ],
+ "NX819J": [
+  {
+   "brand": "REDMAGIC",
+   "name": "NX819J_A",
+   "device": "NX819J_A"
   }
  ],
  "NX809J": [
@@ -243101,6 +243143,13 @@
    "brand": "SMART Technologies",
    "name": "gxv4na",
    "device": "sherbet"
+  }
+ ],
+ "SVID268": [
+  {
+   "brand": "SMARTVISION",
+   "name": "SVID268",
+   "device": "SVID268"
   }
  ],
  "SK3402": [
@@ -279190,6 +279239,13 @@
    "brand": "Smarti",
    "name": "Smarti T2 plus",
    "device": "Smarti_T2_plus"
+  }
+ ],
+ "Smarti_A16": [
+  {
+   "brand": "Smarti",
+   "name": "Smarti_A16",
+   "device": "Smarti_A16"
   }
  ],
  "Smarti_Gen_1": [
@@ -349614,6 +349670,13 @@
    "device": "P615F04"
   }
  ],
+ "Z2601": [
+  {
+   "brand": "ZTE",
+   "name": "Z2601",
+   "device": "P963F66"
+  }
+ ],
  "Z3153V": [
   {
    "brand": "ZTE",
@@ -359211,6 +359274,13 @@
    "brand": "iQOO",
    "name": "iQOO 16",
    "device": "PD2606"
+  }
+ ],
+ "I2606": [
+  {
+   "brand": "iQOO",
+   "name": "iQOO 16s",
+   "device": "I2606"
   }
  ],
  "I2405": [

@@ -18971,6 +18971,11 @@
    "model": "I11_S_Pro"
   },
   {
+   "device": "I11_Turbo",
+   "name": "I11_Wifi",
+   "model": "I11_Turbo"
+  },
+  {
    "device": "I12_A_Power",
    "name": "I12_A_Power",
    "model": "I12_A_Power"
@@ -100294,6 +100299,16 @@
   },
   {
    "device": "shillong",
+   "name": "JMGO Iris Ultra",
+   "model": "KD21AN"
+  },
+  {
+   "device": "shillong",
+   "name": "JMGO Iris Ultra Max",
+   "model": "KD11AX"
+  },
+  {
+   "device": "shillong",
    "name": "JMGO N3 Ultimate",
    "model": "K931AO"
   },
@@ -100375,6 +100390,11 @@
    "device": "J2607",
    "name": "JOVI V80",
    "model": "J2607"
+  },
+  {
+   "device": "J2612",
+   "name": "JOVI V80 FE",
+   "model": "J2612"
   },
   {
    "device": "J2505",
@@ -173624,6 +173644,11 @@
    "device": "rk3399_Android11",
    "name": "APPC-10SLBe",
    "model": "APPC-10SLBe"
+  },
+  {
+   "device": "APPC_10Se",
+   "name": "APPC_10Se",
+   "model": "APPC-10Se"
   }
  ],
  "ProGLP": [
@@ -176867,6 +176892,11 @@
    "device": "NX799J",
    "name": "NX799J",
    "model": "NX799J"
+  },
+  {
+   "device": "NX819J_A",
+   "name": "NX819J_A",
+   "model": "NX819J"
   },
   {
    "device": "NX809J",
@@ -184032,6 +184062,13 @@
    "device": "sherbet",
    "name": "gxv4na",
    "model": "SMART Board GX (V4) Plus Series NA"
+  }
+ ],
+ "SMARTVISION": [
+  {
+   "device": "SVID268",
+   "name": "SVID268",
+   "model": "SVID268"
   }
  ],
  "SMART_KASSEL": [
@@ -211456,6 +211493,11 @@
    "device": "Smarti_T2_plus",
    "name": "Smarti T2 plus",
    "model": "Smarti T2 plus"
+  },
+  {
+   "device": "Smarti_A16",
+   "name": "Smarti_A16",
+   "model": "Smarti_A16"
   },
   {
    "device": "Smarti_Gen_1",
@@ -268921,6 +268963,11 @@
    "model": "Z2582"
   },
   {
+   "device": "P963F66",
+   "name": "Z2601",
+   "model": "Z2601"
+  },
+  {
    "device": "Z3153",
    "name": "Z3153V",
    "model": "Z3153V"
@@ -277184,6 +277231,11 @@
    "device": "PD2606",
    "name": "iQOO 16",
    "model": "V2606A"
+  },
+  {
+   "device": "I2606",
+   "name": "iQOO 16s",
+   "model": "I2606"
   },
   {
    "device": "I2405",

@@ -3659,6 +3659,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |BMAX|I11_S|I11_S|I11_S|
 |BMAX|I11_S_EEA|I11_S_EEA|I11_S|
 |BMAX|I11_S_Pro|I11_S_Pro|I11_S_Pro|
+|BMAX|I11_Wifi|I11_Turbo|I11_Turbo|
 |BMAX|I12_A_Power|I12_A_Power|I12_A_Power|
 |BMAX|I13_LTE|I13_LTE|I13_LTE|
 |BMAX|I14|I14|I14|
@@ -19437,6 +19438,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |JMGO|C61A|holan|C61A|
 |JMGO|C62A|holan|C62A|
 |JMGO|H93A|songni|H93A|
+|JMGO|JMGO Iris Ultra|shillong|KD21AN|
+|JMGO|JMGO Iris Ultra Max|shillong|KD11AX|
 |JMGO|JMGO N3 Ultimate|shillong|K931AO|
 |JMGO|K62A|holan|K62A|
 |JMGO|K80A|holan|K80A|
@@ -19453,6 +19456,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |JOVI|JOVI V50 Lite 5G|V2440B|V2440|
 |JOVI|JOVI V70 5G|J2507|J2507|
 |JOVI|JOVI V80|J2607|J2607|
+|JOVI|JOVI V80 FE|J2612|J2612|
 |JOVI|JOVI X300 FE|J2505|J2505|
 |JOVI|JOVI X300 Ultra|J2510|J2510|
 |JOVI|JOVI Y19s|V2419B|V2425|
@@ -33726,6 +33730,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Prixton|T7014Q_Plus|T7014Q_Plus|T7014Q_Plus|
 |Prixton|T9120_EEA|T9120|T9120|
 |ProDVX|APPC-10SLBe|rk3399_Android11|APPC-10SLBe|
+|ProDVX|APPC_10Se|APPC_10Se|APPC-10Se|
 |ProGLP|SMIG_VI|SMIG_VI|SMIG_VI|
 |ProGLP|SMIG_VII|SMIG_VII|SMIG_VII|
 |Prodigi Connect12|Prodigi Connect 12|connect|Prodigi Connect 12|
@@ -34347,6 +34352,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |REDLINE|Space_M10Pro|Space_M10Pro|Space_M10Pro|
 |REDMAGIC|NP06J|PQ85P01_A|NP06J|
 |REDMAGIC|NX799J|NX799J|NX799J|
+|REDMAGIC|NX819J_A|NX819J_A|NX819J|
 |REDMAGIC|REDMAGIC 11 Pro+|NX809J|NX809J|
 |REDMAGIC|红魔11 Air|NX799J|NX799J|
 |REDTONE|RTSP-A124ML|RTSP-A124ML|RTSP-A124ML|
@@ -35716,6 +35722,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |SMART Technologies|SMART Board MX Series (V5)|groundhog|SMART Board MX Series (V5)|
 |SMART Technologies|SMART Board® RX Series|groundhog|SMART Board Interactive Display|
 |SMART Technologies|gxv4na|sherbet|SMART Board GX (V4) Plus Series NA|
+|SMARTVISION|SVID268|SVID268|SVID268|
 |SMART_KASSEL|ARGENTINA|SK3402|SK3402|
 |SMART_KASSEL|SK-5503AR|SK-5503AR|SK-5503AR|
 |SMART_KASSEL|SK-5503ARX|SK-5503ARX|SK-5503ARX|
@@ -41134,6 +41141,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Smartfy|T702|T702|T702|
 |Smartfy|T702S|T702S|T702S|
 |Smarti|Smarti T2 plus|Smarti_T2_plus|Smarti T2 plus|
+|Smarti|Smarti_A16|Smarti_A16|Smarti_A16|
 |Smarti|Smarti_Gen_1|Smarti_Gen_1|Smarti_Gen_1|
 |Smarti|Smarti_Gen_2|Smarti_Gen_2|Smarti_Gen_2|
 |Smarti|Smarti_Gen_2_Plus|Smarti_Gen_2_Plus|Smarti_Gen_2_Plus|
@@ -52323,6 +52331,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |ZTE|Z2577|P615F02_A|Z2577|
 |ZTE|Z2581|P615F03|Z2581|
 |ZTE|Z2582|P615F04|Z2582|
+|ZTE|Z2601|P963F66|Z2601|
 |ZTE|Z3153V|Z3153|Z3153V|
 |ZTE|Z3351S|Z3351|Z3351S|
 |ZTE|Z3352CA|Z3352CA|Z3352CA|
@@ -53922,6 +53931,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |iQOO|iQOO 15R|I2508|I2508|
 |iQOO|iQOO 15T|PD2564|V2564A|
 |iQOO|iQOO 16|PD2606|V2606A|
+|iQOO|iQOO 16s|I2606|I2606|
 |iQOO|iQOO Neo 10|I2405|I2405|
 |iQOO|iQOO Neo 10|I2405|I2408|
 |iQOO|iQOO Neo10 Pro+|PD2463|V2463A|

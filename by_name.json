@@ -37123,6 +37123,13 @@
    "model": "I11_S_Pro"
   }
  ],
+ "I11_Wifi": [
+  {
+   "brand": "BMAX",
+   "device": "I11_Turbo",
+   "model": "I11_Turbo"
+  }
+ ],
  "I12_A_Power": [
   {
    "brand": "BMAX",
@@ -141892,6 +141899,20 @@
    "model": "H93A"
   }
  ],
+ "JMGO Iris Ultra": [
+  {
+   "brand": "JMGO",
+   "device": "shillong",
+   "model": "KD21AN"
+  }
+ ],
+ "JMGO Iris Ultra Max": [
+  {
+   "brand": "JMGO",
+   "device": "shillong",
+   "model": "KD11AX"
+  }
+ ],
  "JMGO N3 Ultimate": [
   {
    "brand": "JMGO",
@@ -142000,6 +142021,13 @@
    "brand": "JOVI",
    "device": "J2607",
    "model": "J2607"
+  }
+ ],
+ "JOVI V80 FE": [
+  {
+   "brand": "JOVI",
+   "device": "J2612",
+   "model": "J2612"
   }
  ],
  "JOVI X300 FE": [
@@ -227535,6 +227563,13 @@
    "model": "APPC-10SLBe"
   }
  ],
+ "APPC_10Se": [
+  {
+   "brand": "ProDVX",
+   "device": "APPC_10Se",
+   "model": "APPC-10Se"
+  }
+ ],
  "SMIG_VI": [
   {
    "brand": "ProGLP",
@@ -231164,6 +231199,13 @@
    "brand": "REDMAGIC",
    "device": "NX799J",
    "model": "NX799J"
+  }
+ ],
+ "NX819J_A": [
+  {
+   "brand": "REDMAGIC",
+   "device": "NX819J_A",
+   "model": "NX819J"
   }
  ],
  "REDMAGIC 11 Pro+": [
@@ -239669,6 +239711,13 @@
    "brand": "SMART Technologies",
    "device": "sherbet",
    "model": "SMART Board GX (V4) Plus Series NA"
+  }
+ ],
+ "SVID268": [
+  {
+   "brand": "SMARTVISION",
+   "device": "SVID268",
+   "model": "SVID268"
   }
  ],
  "SK-5503AR": [
@@ -270725,6 +270774,13 @@
    "brand": "Smarti",
    "device": "Smarti_T2_plus",
    "model": "Smarti T2 plus"
+  }
+ ],
+ "Smarti_A16": [
+  {
+   "brand": "Smarti",
+   "device": "Smarti_A16",
+   "model": "Smarti_A16"
   }
  ],
  "Smarti_Gen_1": [
@@ -335517,6 +335573,13 @@
    "model": "Z2582"
   }
  ],
+ "Z2601": [
+  {
+   "brand": "ZTE",
+   "device": "P963F66",
+   "model": "Z2601"
+  }
+ ],
  "Z3153V": [
   {
    "brand": "ZTE",
@@ -345564,6 +345627,13 @@
    "brand": "iQOO",
    "device": "PD2606",
    "model": "V2606A"
+  }
+ ],
+ "iQOO 16s": [
+  {
+   "brand": "iQOO",
+   "device": "I2606",
+   "model": "I2606"
   }
  ],
  "iQOO Neo 10": [
