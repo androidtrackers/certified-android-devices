@@ -26686,6 +26686,11 @@
    "model": "G40"
   },
   {
+   "device": "G1250",
+   "name": "G42",
+   "model": "G42"
+  },
+  {
    "device": "G0950",
    "name": "G43",
    "model": "G43"
@@ -93411,6 +93416,13 @@
    "device": "anchor",
    "name": "SupraPad i785Q",
    "model": "i785Q"
+  }
+ ],
+ "IWB(YC)": [
+  {
+   "device": "IWBYC26",
+   "name": "Interactive Whiteboard",
+   "model": "YC860IWB26C0001"
   }
  ],
  "IWRIST": [
@@ -215717,6 +215729,11 @@
    "model": "UDX_ProLite_series"
   },
   {
+   "device": "UDX_S2_Pro2",
+   "name": "UDX_S2_Pro2",
+   "model": "UDX_S2_Pro2_series"
+  },
+  {
    "device": "UDX_series",
    "name": "UDX_Series",
    "model": "UDX_series"
@@ -232135,6 +232152,16 @@
    "model": "P50T_YC"
   },
   {
+   "device": "P50T_YC",
+   "name": "P50T_YC_ROW",
+   "model": "P50T_YC"
+  },
+  {
+   "device": "P50T_YC",
+   "name": "P50T_YC_US",
+   "model": "P50T_YC"
+  },
+  {
    "device": "P50T_Y",
    "name": "P50T_Y_EEA",
    "model": "P50T"
@@ -236280,6 +236307,11 @@
    "device": "P9",
    "name": "P9",
    "model": "P9_arm64"
+  },
+  {
+   "device": "TPS360C",
+   "name": "TPS360C",
+   "model": "TPS360C"
   },
   {
    "device": "UX",
@@ -277268,6 +277300,11 @@
    "model": "V2618A"
   },
   {
+   "device": "DPD2653",
+   "name": "iQOO Pad Pro 8.8",
+   "model": "iPA2693"
+  },
+  {
    "device": "DPD2605",
    "name": "iQOO Pad Ultra",
    "model": "iPA2691"
@@ -277281,6 +277318,11 @@
    "device": "DPD2429",
    "name": "iQOO Pad5 Pro",
    "model": "iPA2575"
+  },
+  {
+   "device": "DPD2540",
+   "name": "iQOO Pad6 Pro",
+   "model": "iPA2673"
   },
   {
    "device": "I2502",
@@ -277316,6 +277358,11 @@
    "device": "I2512",
    "name": "iQOO Z11 5G",
    "model": "I2512"
+  },
+  {
+   "device": "I2514",
+   "name": "iQOO Z11 5G",
+   "model": "I2514"
   },
   {
    "device": "I2510",
@@ -277361,6 +277408,16 @@
    "device": "I2507",
    "name": "iQOO Z11x 5G",
    "model": "I2507"
+  },
+  {
+   "device": "I2507",
+   "name": "iQOO Z11xa 5G",
+   "model": "I2605"
+  },
+  {
+   "device": "I2604",
+   "name": "iQOO Z12 5G",
+   "model": "I2604"
   },
   {
    "device": "I2510",
@@ -279179,6 +279236,11 @@
   {
    "device": "M70_US_A",
    "name": "M70_US_A",
+   "model": "M70"
+  },
+  {
+   "device": "M70_US_B",
+   "name": "M70_US_B",
    "model": "M70"
   },
   {
@@ -281678,6 +281740,11 @@
    "model": "PA2535"
   },
   {
+   "device": "DPD2424",
+   "name": "Pad SE 2s",
+   "model": "PA2511"
+  },
+  {
    "device": "DPD2437",
    "name": "Pad5",
    "model": "PA2553"
@@ -281786,6 +281853,11 @@
    "device": "V2545",
    "name": "T5x 5G",
    "model": "V2545"
+  },
+  {
+   "device": "V2626",
+   "name": "T6 5G",
+   "model": "V2652"
   },
   {
    "device": "V2553",
@@ -281953,6 +282025,11 @@
    "model": "V2655"
   },
   {
+   "device": "V2626",
+   "name": "V80 Lite 5G",
+   "model": "V2673"
+  },
+  {
    "device": "PD2436",
    "name": "X Fold5",
    "model": "V2436A"
@@ -282061,6 +282138,11 @@
    "device": "PD2609",
    "name": "X500",
    "model": "V2609A"
+  },
+  {
+   "device": "V2619",
+   "name": "X500",
+   "model": "V2619"
   },
   {
    "device": "V2648",

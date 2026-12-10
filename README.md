@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-08
+Last sync is 2026-12-10
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -5166,6 +5166,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Blu|G36|G1230|G36|
 |Blu|G40|G0730WW|G40|
 |Blu|G40|G0790UU|G40|
+|Blu|G42|G1250|G42|
 |Blu|G43|G0950|G43|
 |Blu|G44|G0970|G44|
 |Blu|G44+|G0971|G44+|
@@ -18091,6 +18092,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |IView|Retailer Stores|730TPC|730TPC|
 |IView|SupraPad i700|g01i|i700|
 |IView|SupraPad i785Q|anchor|i785Q|
+|IWB(YC)|Interactive Whiteboard|IWBYC26|YC860IWB26C0001|
 |IWRIST|IWRIST_M11|IWRIST_M11|IWRIST_M11|
 |IWRIST|IWRIST_M7|IWRIST_M7|IWRIST_M7|
 |IWRIST|IWRIST_M8|IWRIST_M8|IWRIST_M8|
@@ -41973,6 +41975,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Spark|Spark_Plus_3|Spark_Plus_3|Spark Plus 3|
 |Specktron|CDX|CDX|CDX|
 |Specktron|UDX_ProLite_series|UDX_S2_series|UDX_ProLite_series|
+|Specktron|UDX_S2_Pro2|UDX_S2_Pro2|UDX_S2_Pro2_series|
 |Specktron|UDX_Series|UDX_series|UDX_series|
 |Specktron|UDX_series|UDX_Pro_series|UDX_Pro_series|
 |Spectra Geospatial|MobileMapper60_2|MM60_2|MobileMapper60_2|
@@ -45175,6 +45178,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Teclast|P50T_BC_ROW|P50T_BC_ROW|P50T|
 |Teclast|P50T_E_ROW|P50T_E|P50T_E_ROW|
 |Teclast|P50T_YC_EEA|P50T_YC|P50T_YC|
+|Teclast|P50T_YC_ROW|P50T_YC|P50T_YC|
+|Teclast|P50T_YC_US|P50T_YC|P50T_YC|
 |Teclast|P50T_Y_EEA|P50T_Y|P50T|
 |Teclast|P50T_Y_ROW|P50T_Y|P50T|
 |Teclast|P50T_Y_US|P50T_Y|P50T|
@@ -45990,6 +45995,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Telpo|M8|M8|M8 for arm64|
 |Telpo|MX|MX|MX|
 |Telpo|P9|P9|P9_arm64|
+|Telpo|TPS360C|TPS360C|TPS360C|
 |Telpo|UX|UX|UX|
 |Telus|HMB2213PW22TS|HMB2213PW22TS|HMB2213PW22TS|
 |Telus|Pik TV Media Box|HMB2213PW22TS|HMB2213PW22TS|
@@ -53938,9 +53944,11 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |iQOO|iQOO Neo11|PD2520|V2520A|
 |iQOO|iQOO Neo11 至尊版|PD2573|V2573A|
 |iQOO|iQOO Neo12|PD2618|V2618A|
+|iQOO|iQOO Pad Pro 8.8|DPD2653|iPA2693|
 |iQOO|iQOO Pad Ultra|DPD2605|iPA2691|
 |iQOO|iQOO Pad5|DPD2437|iPA2556|
 |iQOO|iQOO Pad5 Pro|DPD2429|iPA2575|
+|iQOO|iQOO Pad6 Pro|DPD2540|iPA2673|
 |iQOO|iQOO Z10 Lite|I2502|I2502|
 |iQOO|iQOO Z10 Lite 5G|I2409|I2409|
 |iQOO|iQOO Z10 Turbo|PD2452|V2452A|
@@ -53948,6 +53956,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |iQOO|iQOO Z10R 5G|I2505|I2505|
 |iQOO|iQOO Z11|PD2551|V2551A|
 |iQOO|iQOO Z11 5G|I2512|I2512|
+|iQOO|iQOO Z11 5G|I2514|I2514|
 |iQOO|iQOO Z11 Lite 44W 5G|I2510|I2510|
 |iQOO|iQOO Z11 Lite 44W 5G|I2510|I2515|
 |iQOO|iQOO Z11 Turbo|PD2536|V2536A|
@@ -53957,6 +53966,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |iQOO|iQOO Z11i m版 AI版|PD2559|V2559UA|
 |iQOO|iQOO Z11x|PD2532|V2532A|
 |iQOO|iQOO Z11x 5G|I2507|I2507|
+|iQOO|iQOO Z11xa 5G|I2507|I2605|
+|iQOO|iQOO Z12 5G|I2604|I2604|
 |iQOO|iQOO Z12 Lite 5G|I2510|I2516|
 |iQOO|iQOO Z9 Lite|I2306|I2306|
 |iQandT|G3|G3|G3|
@@ -54294,6 +54305,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |raemond|M70_EEA_B|M70_EEA_B|M70|
 |raemond|M70_ROW_A|M70_ROW_A|M70|
 |raemond|M70_US_A|M70_US_A|M70|
+|raemond|M70_US_B|M70_US_B|M70|
 |raemond|M90_EEA_B|M90_EEA_B|M90|
 |raemond|M90_MAX_EEA|M90_MAX_EEA|M90 MAX|
 |raemond|M90_MAX_EEA|M90_MAX_EEA|M90_MAX|
@@ -54778,6 +54790,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |vivo|G5z|PD2531|V2531A|
 |vivo|PA2535|DPD2345|PA2455|
 |vivo|PA2535|DPD2345|PA2535|
+|vivo|Pad SE 2s|DPD2424|PA2511|
 |vivo|Pad5|DPD2437|PA2553|
 |vivo|Pad6 Pro|DPD2540|PA2671|
 |vivo|S2|V2576|V2576|
@@ -54800,6 +54813,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |vivo|T5 Pro 5G|V2568|V2568|
 |vivo|T5e|V2606|V2628|
 |vivo|T5x 5G|V2545|V2545|
+|vivo|T6 5G|V2626|V2652|
 |vivo|T6 Lite 5G|V2553|V2667|
 |vivo|V60|V2511|V2511|
 |vivo|V60|V2511|V2512|
@@ -54833,6 +54847,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |vivo|V80 Lite 5G|V2576|V2675|
 |vivo|V80 Lite 5G|V2626|V2626|
 |vivo|V80 Lite 5G|V2626|V2655|
+|vivo|V80 Lite 5G|V2626|V2673|
 |vivo|X Fold5|PD2436|V2436A|
 |vivo|X Fold5|V2429|V2429|
 |vivo|X Fold6|PD2545|V2545A|
@@ -54855,6 +54870,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |vivo|X300 Ultra 卫星通信版|PD2547|V2547DA|
 |vivo|X300s|PD2548|V2548A|
 |vivo|X500|PD2609|V2609A|
+|vivo|X500|V2619|V2619|
 |vivo|X500 E|V2648|V2656|
 |vivo|X500 Pro|PD2608|V2608A|
 |vivo|X500 Pro|PD2608|V2608DA|

@@ -51462,6 +51462,13 @@
    "model": "G40"
   }
  ],
+ "G1250": [
+  {
+   "brand": "Blu",
+   "name": "G42",
+   "model": "G42"
+  }
+ ],
  "G0950": [
   {
    "brand": "Blu",
@@ -134885,6 +134892,13 @@
    "brand": "IView",
    "name": "SupraPad i785Q",
    "model": "i785Q"
+  }
+ ],
+ "IWBYC26": [
+  {
+   "brand": "IWB(YC)",
+   "name": "Interactive Whiteboard",
+   "model": "YC860IWB26C0001"
   }
  ],
  "IWRIST_M11": [
@@ -277339,6 +277353,13 @@
    "model": "UDX_ProLite_series"
   }
  ],
+ "UDX_S2_Pro2": [
+  {
+   "brand": "Specktron",
+   "name": "UDX_S2_Pro2",
+   "model": "UDX_S2_Pro2_series"
+  }
+ ],
  "UDX_series": [
   {
    "brand": "Specktron",
@@ -294499,6 +294520,16 @@
    "brand": "Teclast",
    "name": "P50T_YC_EEA",
    "model": "P50T_YC"
+  },
+  {
+   "brand": "Teclast",
+   "name": "P50T_YC_ROW",
+   "model": "P50T_YC"
+  },
+  {
+   "brand": "Teclast",
+   "name": "P50T_YC_US",
+   "model": "P50T_YC"
   }
  ],
  "P50T_Y": [
@@ -299674,6 +299705,13 @@
    "brand": "Telpo",
    "name": "M1T",
    "model": "Mobile POS"
+  }
+ ],
+ "TPS360C": [
+  {
+   "brand": "Telpo",
+   "name": "TPS360C",
+   "model": "TPS360C"
   }
  ],
  "UX": [
@@ -314239,6 +314277,11 @@
   },
   {
    "brand": "vivo",
+   "name": "T6 5G",
+   "model": "V2652"
+  },
+  {
+   "brand": "vivo",
    "name": "V80 Lite 5G",
    "model": "V2626"
   },
@@ -314246,6 +314289,11 @@
    "brand": "vivo",
    "name": "V80 Lite 5G",
    "model": "V2655"
+  },
+  {
+   "brand": "vivo",
+   "name": "V80 Lite 5G",
+   "model": "V2673"
   },
   {
    "brand": "vivo",
@@ -316284,6 +316332,11 @@
   {
    "brand": "Vivo",
    "name": "vivo Pad SE",
+   "model": "PA2511"
+  },
+  {
+   "brand": "vivo",
+   "name": "Pad SE 2s",
    "model": "PA2511"
   }
  ],
@@ -344904,6 +344957,13 @@
    "model": "V2618A"
   }
  ],
+ "DPD2653": [
+  {
+   "brand": "iQOO",
+   "name": "iQOO Pad Pro 8.8",
+   "model": "iPA2693"
+  }
+ ],
  "DPD2605": [
   {
    "brand": "iQOO",
@@ -344921,6 +344981,18 @@
    "brand": "vivo",
    "name": "Pad5",
    "model": "PA2553"
+  }
+ ],
+ "DPD2540": [
+  {
+   "brand": "iQOO",
+   "name": "iQOO Pad6 Pro",
+   "model": "iPA2673"
+  },
+  {
+   "brand": "vivo",
+   "name": "Pad6 Pro",
+   "model": "PA2671"
   }
  ],
  "I2502": [
@@ -344975,6 +345047,13 @@
    "brand": "iQOO",
    "name": "iQOO Z11 5G",
    "model": "I2512"
+  }
+ ],
+ "I2514": [
+  {
+   "brand": "iQOO",
+   "name": "iQOO Z11 5G",
+   "model": "I2514"
   }
  ],
  "PD2536": [
@@ -345065,6 +345144,18 @@
    "brand": "iQOO",
    "name": "iQOO Z11x 5G",
    "model": "I2507"
+  },
+  {
+   "brand": "iQOO",
+   "name": "iQOO Z11xa 5G",
+   "model": "I2605"
+  }
+ ],
+ "I2604": [
+  {
+   "brand": "iQOO",
+   "name": "iQOO Z12 5G",
+   "model": "I2604"
   }
  ],
  "I2306": [
@@ -346885,6 +346976,13 @@
   {
    "brand": "raemond",
    "name": "M70_US_A",
+   "model": "M70"
+  }
+ ],
+ "M70_US_B": [
+  {
+   "brand": "raemond",
+   "name": "M70_US_B",
    "model": "M70"
   }
  ],
@@ -349698,13 +349796,6 @@
    "model": "V2531A"
   }
  ],
- "DPD2540": [
-  {
-   "brand": "vivo",
-   "name": "Pad6 Pro",
-   "model": "PA2671"
-  }
- ],
  "V2576": [
   {
    "brand": "vivo",
@@ -350225,6 +350316,13 @@
    "brand": "vivo",
    "name": "X500",
    "model": "V2609A"
+  }
+ ],
+ "V2619": [
+  {
+   "brand": "vivo",
+   "name": "X500",
+   "model": "V2619"
   }
  ],
  "PD2608": [
