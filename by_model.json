@@ -43976,6 +43976,33 @@
    "device": "N0090"
   }
  ],
+ "C11": [
+  {
+   "brand": "Blu",
+   "name": "C11",
+   "device": "C0350"
+  },
+  {
+   "brand": "Oukitel",
+   "name": "C11",
+   "device": "C11"
+  },
+  {
+   "brand": "REBEOSOII",
+   "name": "C11",
+   "device": "C11"
+  },
+  {
+   "brand": "UGRIHACH",
+   "name": "C11",
+   "device": "C11"
+  },
+  {
+   "brand": "UGRIHACH",
+   "name": "C11_EEA",
+   "device": "C11"
+  }
+ ],
  "C4": [
   {
    "brand": "Blu",
@@ -45742,6 +45769,11 @@
    "brand": "Blu",
    "name": "M10L",
    "device": "M0190WW"
+  },
+  {
+   "brand": "Blu",
+   "name": "M10L",
+   "device": "M0230"
   }
  ],
  "M10L PLUS": [
@@ -70488,6 +70520,11 @@
    "brand": "Digit",
    "name": "Sonic_Pro",
    "device": "Sonic_pro"
+  },
+  {
+   "brand": "Digit",
+   "name": "Sonic_Pro_PK",
+   "device": "Sonic_pro"
   }
  ],
  "Tab2": [
@@ -88045,6 +88082,11 @@
  "F17": [
   {
    "brand": "Franko",
+   "name": "F17",
+   "device": "F17"
+  },
+  {
+   "brand": "General_luxe",
    "name": "F17",
    "device": "F17"
   }
@@ -214632,28 +214674,6 @@
    "device": "C10_Pro"
   }
  ],
- "C11": [
-  {
-   "brand": "Oukitel",
-   "name": "C11",
-   "device": "C11"
-  },
-  {
-   "brand": "REBEOSOII",
-   "name": "C11",
-   "device": "C11"
-  },
-  {
-   "brand": "UGRIHACH",
-   "name": "C11",
-   "device": "C11"
-  },
-  {
-   "brand": "UGRIHACH",
-   "name": "C11_EEA",
-   "device": "C11"
-  }
- ],
  "C11_Pro": [
   {
    "brand": "Oukitel",
@@ -218477,6 +218497,20 @@
    "brand": "POCO",
    "name": "POCO C85x 5G",
    "device": "somalia"
+  }
+ ],
+ "2606FPC72L": [
+  {
+   "brand": "POCO",
+   "name": "POCO C95 Pro",
+   "device": "leedsa"
+  }
+ ],
+ "2606FPC72Y": [
+  {
+   "brand": "POCO",
+   "name": "POCO C95 Pro",
+   "device": "leedsa"
   }
  ],
  "POCO F2 Pro": [
@@ -236841,6 +236875,20 @@
    "brand": "Redmi",
    "name": "REDMI 15C 5G",
    "device": "tornado"
+  }
+ ],
+ "2606FRN72L": [
+  {
+   "brand": "Redmi",
+   "name": "REDMI 17",
+   "device": "leedsa"
+  }
+ ],
+ "2606FRN72Y": [
+  {
+   "brand": "Redmi",
+   "name": "REDMI 17",
+   "device": "leedsa"
   }
  ],
  "26062RN92G": [
@@ -303750,6 +303798,13 @@
    "device": "S18Pro"
   }
  ],
+ "Tech_Pad_A13": [
+  {
+   "brand": "Techview",
+   "name": "Tech_Pad_A13",
+   "device": "Tech_Pad_A13"
+  }
+ ],
  "Tab_80_LTE": [
   {
    "brand": "Techview",
@@ -305667,6 +305722,28 @@
    "brand": "Teclast",
    "name": "T65_ROW",
    "device": "T65"
+  }
+ ],
+ "T65_Y": [
+  {
+   "brand": "Teclast",
+   "name": "T65_Y_EEA",
+   "device": "T65_Y"
+  },
+  {
+   "brand": "Teclast",
+   "name": "T65_Y_ROW",
+   "device": "T65_Y"
+  },
+  {
+   "brand": "Teclast",
+   "name": "T65_Y_RU",
+   "device": "T65_Y"
+  },
+  {
+   "brand": "Teclast",
+   "name": "T65_Y_US",
+   "device": "T65_Y"
   }
  ],
  "T70Max": [

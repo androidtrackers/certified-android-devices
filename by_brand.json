@@ -26126,6 +26126,11 @@
    "model": "C1"
   },
   {
+   "device": "C0350",
+   "name": "C11",
+   "model": "C11"
+  },
+  {
    "device": "C210",
    "name": "C2",
    "model": "C2"
@@ -27267,6 +27272,11 @@
   },
   {
    "device": "M0190WW",
+   "name": "M10L",
+   "model": "M10L"
+  },
+  {
+   "device": "M0230",
    "name": "M10L",
    "model": "M10L"
   },
@@ -45435,6 +45445,11 @@
    "model": "Digit Sonic Pro"
   },
   {
+   "device": "Sonic_pro",
+   "name": "Sonic_Pro_PK",
+   "model": "Digit Sonic Pro"
+  },
+  {
    "device": "Tab2",
    "name": "Tab2",
    "model": "Tab2"
@@ -62186,6 +62201,11 @@
   }
  ],
  "General_luxe": [
+  {
+   "device": "F17",
+   "name": "F17",
+   "model": "F17"
+  },
   {
    "device": "F35",
    "name": "F35",
@@ -162988,6 +163008,16 @@
    "model": "26020PC1AI"
   },
   {
+   "device": "leedsa",
+   "name": "POCO C95 Pro",
+   "model": "2606FPC72L"
+  },
+  {
+   "device": "leedsa",
+   "name": "POCO C95 Pro",
+   "model": "2606FPC72Y"
+  },
+  {
    "device": "lmi",
    "name": "POCO F2 Pro",
    "model": "POCO F2 Pro"
@@ -178531,6 +178561,16 @@
    "device": "tornado",
    "name": "REDMI 15C 5G",
    "model": "2508CRN2BI"
+  },
+  {
+   "device": "leedsa",
+   "name": "REDMI 17",
+   "model": "2606FRN72L"
+  },
+  {
+   "device": "leedsa",
+   "name": "REDMI 17",
+   "model": "2606FRN72Y"
   },
   {
    "device": "steppe",
@@ -231280,6 +231320,11 @@
    "model": "S18Pro"
   },
   {
+   "device": "Tech_Pad_A13",
+   "name": "Tech_Pad_A13",
+   "model": "Tech_Pad_A13"
+  },
+  {
    "device": "Tab_80_LTE",
    "name": "Techview_Tab_80_LTE",
    "model": "Tab_80_LTE"
@@ -232920,6 +232965,26 @@
    "device": "T65",
    "name": "T65_ROW",
    "model": "T65_ROW"
+  },
+  {
+   "device": "T65_Y",
+   "name": "T65_Y_EEA",
+   "model": "T65_Y"
+  },
+  {
+   "device": "T65_Y",
+   "name": "T65_Y_ROW",
+   "model": "T65_Y"
+  },
+  {
+   "device": "T65_Y",
+   "name": "T65_Y_RU",
+   "model": "T65_Y"
+  },
+  {
+   "device": "T65_Y",
+   "name": "T65_Y_US",
+   "model": "T65_Y"
   },
   {
    "device": "T70Max",

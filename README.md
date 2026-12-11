@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-10
+Last sync is 2026-12-11
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -5054,6 +5054,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Blu|BOLD_K12|K0230|BOLD K12|
 |Blu|BOLD_K22|K0250|BOLD K22|
 |Blu|C1|C190|C1|
+|Blu|C11|C0350|C11|
 |Blu|C2|C210|C2|
 |Blu|C4|C050|C4|
 |Blu|C4 2019|C070|C4 2019|
@@ -5283,6 +5284,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Blu|Life One X3|L0150WW|Life One X3|
 |Blu|M10L|M0178_ND|M10L|
 |Blu|M10L|M0190WW|M10L|
+|Blu|M10L|M0230|M10L|
 |Blu|M10L PLUS|M0223|M10L PLUS|
 |Blu|M10L PLUS|M0223_EX|M10L PLUS|
 |Blu|M10L PLUS|M0223_ND|M10L PLUS|
@@ -8763,6 +8765,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Digit|Sonic Lite|Sonic_Lite|Sonic Lite|
 |Digit|Sonic_One|Sonic_One|Sonic One|
 |Digit|Sonic_Pro|Sonic_pro|Digit Sonic Pro|
+|Digit|Sonic_Pro_PK|Sonic_pro|Digit Sonic Pro|
 |Digit|Tab2|Tab2|Tab2|
 |Digit|Titan_5G|Titan_5G|Titan 5G|
 |DigitEdge|Pad12_pro|Pad12_pro|Pad12_pro|
@@ -11959,6 +11962,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |GeneralSupreme|Smart TV|alimos|AI PONT|
 |GeneralSupreme|Smart TV|dangni|AI PONT|
 |GeneralSupreme|Smart TV|longshan|AI PONT|
+|General_luxe|F17|F17|F17|
 |General_luxe|F35|F35|F35|
 |General_luxe|General_Luxe_E16|gle16|General Luxe E16|
 |General_luxe|Shahin_III|Shahin_III|SHAHIN III|
@@ -31640,6 +31644,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |POCO|POCO C85|dew|25078PC3EG|
 |POCO|POCO C85 5G|tornado|2508CPC2BI|
 |POCO|POCO C85x 5G|somalia|26020PC1AI|
+|POCO|POCO C95 Pro|leedsa|2606FPC72L|
+|POCO|POCO C95 Pro|leedsa|2606FPC72Y|
 |POCO|POCO F2 Pro|lmi|POCO F2 Pro|
 |POCO|POCO F3|alioth|M2012K11AG|
 |POCO|POCO F3 GT|aresin|M2104K10I|
@@ -34661,6 +34667,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Redmi|POCO F5|marblein|23049PCD8I|
 |Redmi|REDMI 15A 5G|somalia|2602BRNA4I|
 |Redmi|REDMI 15C 5G|tornado|2508CRN2BI|
+|Redmi|REDMI 17|leedsa|2606FRN72L|
+|Redmi|REDMI 17|leedsa|2606FRN72Y|
 |Redmi|REDMI 17 5G|steppe|26062RN92G|
 |Redmi|REDMI 17 5G|steppe|26062RN92I|
 |Redmi|REDMI 17C 5G|tornado|2607FRNEAG|
@@ -45004,6 +45012,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Techview|S17Pro|S17Pro|S17Pro|
 |Techview|S17Pro_Sub|S17Pro_Sub|S17Pro_Sub|
 |Techview|S18Pro|S18Pro|S18Pro|
+|Techview|Tech_Pad_A13|Tech_Pad_A13|Tech_Pad_A13|
 |Techview|Techview_Tab_80_LTE|Tab_80_LTE|Tab_80_LTE|
 |Teclast|APEX_P10HD_PRO|APEX_P10HD_PRO|APEX_P10HD_PRO|
 |Teclast|ArtPadAir_EEA|ArtPadAir|ArtPadAir_EEA|
@@ -45332,6 +45341,10 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Teclast|T65_EEA|T65|T65_EEA|
 |Teclast|T65_L_ROW|T65_L|T65_L_ROW|
 |Teclast|T65_ROW|T65|T65_ROW|
+|Teclast|T65_Y_EEA|T65_Y|T65_Y|
+|Teclast|T65_Y_ROW|T65_Y|T65_Y|
+|Teclast|T65_Y_RU|T65_Y|T65_Y|
+|Teclast|T65_Y_US|T65_Y|T65_Y|
 |Teclast|T70Max_EEA|T70Max|T70Max|
 |Teclast|T70Max_ROW|T70Max|T70Max|
 |Teclast|T70Max_US|T70Max|T70Max|

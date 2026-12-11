@@ -47729,6 +47729,28 @@
    "model": "C1"
   }
  ],
+ "C11": [
+  {
+   "brand": "Blu",
+   "device": "C0350",
+   "model": "C11"
+  },
+  {
+   "brand": "Oukitel",
+   "device": "C11",
+   "model": "C11"
+  },
+  {
+   "brand": "REBEOSOII",
+   "device": "C11",
+   "model": "C11"
+  },
+  {
+   "brand": "UGRIHACH",
+   "device": "C11",
+   "model": "C11"
+  }
+ ],
  "C2": [
   {
    "brand": "Blu",
@@ -49458,6 +49480,11 @@
   {
    "brand": "Blu",
    "device": "M0190WW",
+   "model": "M10L"
+  },
+  {
+   "brand": "Blu",
+   "device": "M0230",
    "model": "M10L"
   }
  ],
@@ -74823,6 +74850,13 @@
    "model": "Digit Sonic Pro"
   }
  ],
+ "Sonic_Pro_PK": [
+  {
+   "brand": "Digit",
+   "device": "Sonic_pro",
+   "model": "Digit Sonic Pro"
+  }
+ ],
  "Tab2": [
   {
    "brand": "Digit",
@@ -92983,6 +93017,11 @@
  "F17": [
   {
    "brand": "Franko",
+   "device": "F17",
+   "model": "F17"
+  },
+  {
+   "brand": "General_luxe",
    "device": "F17",
    "model": "F17"
   }
@@ -210007,23 +210046,6 @@
    "model": "C10 Pro"
   }
  ],
- "C11": [
-  {
-   "brand": "Oukitel",
-   "device": "C11",
-   "model": "C11"
-  },
-  {
-   "brand": "REBEOSOII",
-   "device": "C11",
-   "model": "C11"
-  },
-  {
-   "brand": "UGRIHACH",
-   "device": "C11",
-   "model": "C11"
-  }
- ],
  "C11 Pro": [
   {
    "brand": "Oukitel",
@@ -214352,6 +214374,18 @@
    "brand": "POCO",
    "device": "somalia",
    "model": "26020PC1AI"
+  }
+ ],
+ "POCO C95 Pro": [
+  {
+   "brand": "POCO",
+   "device": "leedsa",
+   "model": "2606FPC72L"
+  },
+  {
+   "brand": "POCO",
+   "device": "leedsa",
+   "model": "2606FPC72Y"
   }
  ],
  "POCO F2 Pro": [
@@ -233320,6 +233354,18 @@
    "brand": "Redmi",
    "device": "tornado",
    "model": "2508CRN2BI"
+  }
+ ],
+ "REDMI 17": [
+  {
+   "brand": "Redmi",
+   "device": "leedsa",
+   "model": "2606FRN72L"
+  },
+  {
+   "brand": "Redmi",
+   "device": "leedsa",
+   "model": "2606FRN72Y"
   }
  ],
  "REDMI 17 5G": [
@@ -292755,6 +292801,13 @@
    "model": "S18Pro"
   }
  ],
+ "Tech_Pad_A13": [
+  {
+   "brand": "Techview",
+   "device": "Tech_Pad_A13",
+   "model": "Tech_Pad_A13"
+  }
+ ],
  "Techview_Tab_80_LTE": [
   {
    "brand": "Techview",
@@ -294856,6 +294909,34 @@
    "brand": "Teclast",
    "device": "T65",
    "model": "T65_ROW"
+  }
+ ],
+ "T65_Y_EEA": [
+  {
+   "brand": "Teclast",
+   "device": "T65_Y",
+   "model": "T65_Y"
+  }
+ ],
+ "T65_Y_ROW": [
+  {
+   "brand": "Teclast",
+   "device": "T65_Y",
+   "model": "T65_Y"
+  }
+ ],
+ "T65_Y_RU": [
+  {
+   "brand": "Teclast",
+   "device": "T65_Y",
+   "model": "T65_Y"
+  }
+ ],
+ "T65_Y_US": [
+  {
+   "brand": "Teclast",
+   "device": "T65_Y",
+   "model": "T65_Y"
   }
  ],
  "T70Max_EEA": [
