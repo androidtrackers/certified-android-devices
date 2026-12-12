@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-11
+Last sync is 2026-12-12
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -4570,6 +4570,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Blackshark|Pad7_WiFi|Pad7_WiFi|BSM4|
 |Blackshark|Pad_7_Pro_UE|Pad_7_Pro_UE|Pad_7_Pro_UE|
 |Blackshark|Pad_Air7|Pad_Air7|BSM4|
+|Blackshark|Pad_Lite|Pad_Lite|BSA3|
 |Blackshark|SHARK KSR-A0|kaiser|SHARK KSR-A0|
 |Blackshark|SHARK PRS-A0|penrose|SHARK PRS-A0|
 |Blackshark|SHARK PRS-H0|penrose|SHARK PRS-H0|
@@ -26830,6 +26831,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Morep|Morep Mavic Plus|Mavic_Plus|M610|
 |Morep|Morep Pocket|Morep_Pocket|M320|
 |Morep|Morep_V7G|V7G|V7|
+|Morep|Smart Kicka 6|Smart_Kicka_6|Smart Kicka 6|
 |Morep|Smart V1|Smart_V1|M521|
 |Morep|V6|V6|V6|
 |Morep|V6_Lite|V6_Lite|V6 Lite|
@@ -28439,6 +28441,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |NEOPAD|AD115|AD115|AD115|
 |NEOPAD|AD115_EEA|AD115_EEA|AD115_EEA|
 |NEOTAB|SP1068A|SP1068A|SP1068A|
+|NEO_VIBES|NEO_N6|NEO_N6|NEO N6|
 |NESO|N810 i7|N810_i7_1|N810 i7|
 |NETGREEN|H10|H10|H10|
 |NETGREEN|M11QF8|M11QF8|M11QF8|
@@ -30322,6 +30325,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Oppo|Find X 兰博基尼|PAHM00|PAHM00|
 |Oppo|Find X10|OP659BL1|PMW110|
 |Oppo|Find X10|OP6659L1|CPH2911|
+|Oppo|Find X10|OP6659L1|OPG09|
 |Oppo|Find X10 E|OP65D7L1|PNA110|
 |Oppo|Find X10 Pro Max|OP659FL1|PMX110|
 |Oppo|Find X10 Pro Max|OP665DL1|CPH2913|
@@ -31400,6 +31404,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |PAX (CN)|PAYTABLETM8|PAYTABLETM8|M8|
 |PAX (CN)|Pay Phone M50|PAYPHONEM50|M50|
 |PAX (CN)|Pay Phone M50 EEA|PAYPHONEM50|M50|
+|PAX (CN)|SK900|L161X|SK900|
 |PBS Kids|PBDV704DVDB|PBDV704DVDB|PBDV704DVDB|
 |PBS Kids|PBS700DVD|PBS700DVD|PBS700DVD|
 |PC Smart|PCSGOB10LTE-V2|PCSGOB10LTE-V2|PCSGOB10LTE-V2|
@@ -54710,9 +54715,14 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |snowa|Smart TV|bridgeport|AI PONT PLUS FF|
 |snowa|Smart TV|dangni|AI PONT|
 |solanamobile|Seeker|seeker|Seeker|
+|spectramobile|SPECTRA  J7|SPECTRA_J7|SPECTRA J7|
+|spectramobile|SPECTRA  J8|SPECTRA_J8|SPECTRA J8|
 |spectramobile|SPECTRA GO|SPECTRA_GO|SPECTRA GO|
 |spectramobile|SPECTRA PLAY|SPECTRA_PLAY|SPECTRA PLAY|
 |spectramobile|SPECTRA_A2|SPECTRA_A2|SPECTRA A2|
+|spectramobile|SPECTRA_A21|SPECTRA_A21|SPECTRA A2|
+|spectramobile|SPECTRA_GO1|SPECTRA_GO1|SPECTRA GO|
+|spectramobile|SPECTRA_PLAY1|SPECTRA_PLAY1|SPECTRA PLAY|
 |spectramobile|Spectra J1|Spectra_J1|Spectra J1|
 |spectramobile|Spectra J1 PRO|Spectra_J1P|Spectra J1 PRO|
 |spectramobile|Spectra J2 Pro|Spectra_J2_Pro|Spectra_J2_Pro|

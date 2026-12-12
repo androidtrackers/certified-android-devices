@@ -23696,6 +23696,11 @@
    "model": "BSM4"
   },
   {
+   "device": "Pad_Lite",
+   "name": "Pad_Lite",
+   "model": "BSA3"
+  },
+  {
    "device": "kaiser",
    "name": "SHARK KSR-A0",
    "model": "SHARK KSR-A0"
@@ -138286,6 +138291,11 @@
    "model": "V7"
   },
   {
+   "device": "Smart_Kicka_6",
+   "name": "Smart Kicka 6",
+   "model": "Smart Kicka 6"
+  },
+  {
    "device": "Smart_V1",
    "name": "Smart V1",
    "model": "M521"
@@ -146457,6 +146467,13 @@
    "device": "SP1068A",
    "name": "SP1068A",
    "model": "SP1068A"
+  }
+ ],
+ "NEO_VIBES": [
+  {
+   "device": "NEO_N6",
+   "name": "NEO_N6",
+   "model": "NEO N6"
   }
  ],
  "NESO": [
@@ -156276,6 +156293,11 @@
    "model": "CPH2911"
   },
   {
+   "device": "OP6659L1",
+   "name": "Find X10",
+   "model": "OPG09"
+  },
+  {
    "device": "OP65D7L1",
    "name": "Find X10 E",
    "model": "PNA110"
@@ -161724,6 +161746,11 @@
    "device": "PAYPHONEM50",
    "name": "Pay Phone M50 EEA",
    "model": "M50"
+  },
+  {
+   "device": "L161X",
+   "name": "SK900",
+   "model": "SK900"
   }
  ],
  "PBS Kids": [
@@ -281298,6 +281325,16 @@
  ],
  "spectramobile": [
   {
+   "device": "SPECTRA_J7",
+   "name": "SPECTRA  J7",
+   "model": "SPECTRA J7"
+  },
+  {
+   "device": "SPECTRA_J8",
+   "name": "SPECTRA  J8",
+   "model": "SPECTRA J8"
+  },
+  {
    "device": "SPECTRA_GO",
    "name": "SPECTRA GO",
    "model": "SPECTRA GO"
@@ -281311,6 +281348,21 @@
    "device": "SPECTRA_A2",
    "name": "SPECTRA_A2",
    "model": "SPECTRA A2"
+  },
+  {
+   "device": "SPECTRA_A21",
+   "name": "SPECTRA_A21",
+   "model": "SPECTRA A2"
+  },
+  {
+   "device": "SPECTRA_GO1",
+   "name": "SPECTRA_GO1",
+   "model": "SPECTRA GO"
+  },
+  {
+   "device": "SPECTRA_PLAY1",
+   "name": "SPECTRA_PLAY1",
+   "model": "SPECTRA PLAY"
   },
   {
    "device": "Spectra_J1",

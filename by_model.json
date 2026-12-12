@@ -40725,6 +40725,13 @@
    "device": "Pad_7_Pro_UE"
   }
  ],
+ "BSA3": [
+  {
+   "brand": "Blackshark",
+   "name": "Pad_Lite",
+   "device": "Pad_Lite"
+  }
+ ],
  "SHARK KSR-A0": [
   {
    "brand": "Blackshark",
@@ -188797,6 +188804,13 @@
    "device": "V7"
   }
  ],
+ "Smart Kicka 6": [
+  {
+   "brand": "Morep",
+   "name": "Smart Kicka 6",
+   "device": "Smart_Kicka_6"
+  }
+ ],
  "M521": [
   {
    "brand": "Morep",
@@ -198866,6 +198880,13 @@
    "brand": "NEOTAB",
    "name": "SP1068A",
    "device": "SP1068A"
+  }
+ ],
+ "NEO N6": [
+  {
+   "brand": "NEO_VIBES",
+   "name": "NEO_N6",
+   "device": "NEO_N6"
   }
  ],
  "N810 i7": [
@@ -210603,6 +210624,13 @@
    "device": "OP6659L1"
   }
  ],
+ "OPG09": [
+  {
+   "brand": "Oppo",
+   "name": "Find X10",
+   "device": "OP6659L1"
+  }
+ ],
  "PNA110": [
   {
    "brand": "Oppo",
@@ -217181,6 +217209,13 @@
    "brand": "PAX (CN)",
    "name": "L1620",
    "device": "L1620"
+  }
+ ],
+ "SK900": [
+  {
+   "brand": "PAX (CN)",
+   "name": "SK900",
+   "device": "L161X"
   }
  ],
  "PBDV704DVDB": [
@@ -363653,11 +363688,30 @@
    "device": "seeker"
   }
  ],
+ "SPECTRA J7": [
+  {
+   "brand": "spectramobile",
+   "name": "SPECTRA  J7",
+   "device": "SPECTRA_J7"
+  }
+ ],
+ "SPECTRA J8": [
+  {
+   "brand": "spectramobile",
+   "name": "SPECTRA  J8",
+   "device": "SPECTRA_J8"
+  }
+ ],
  "SPECTRA GO": [
   {
    "brand": "spectramobile",
    "name": "SPECTRA GO",
    "device": "SPECTRA_GO"
+  },
+  {
+   "brand": "spectramobile",
+   "name": "SPECTRA_GO1",
+   "device": "SPECTRA_GO1"
   }
  ],
  "SPECTRA PLAY": [
@@ -363665,6 +363719,11 @@
    "brand": "spectramobile",
    "name": "SPECTRA PLAY",
    "device": "SPECTRA_PLAY"
+  },
+  {
+   "brand": "spectramobile",
+   "name": "SPECTRA_PLAY1",
+   "device": "SPECTRA_PLAY1"
   }
  ],
  "SPECTRA A2": [
@@ -363672,6 +363731,11 @@
    "brand": "spectramobile",
    "name": "SPECTRA_A2",
    "device": "SPECTRA_A2"
+  },
+  {
+   "brand": "spectramobile",
+   "name": "SPECTRA_A21",
+   "device": "SPECTRA_A21"
   }
  ],
  "Spectra J1": [

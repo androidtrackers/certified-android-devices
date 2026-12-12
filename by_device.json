@@ -47095,6 +47095,13 @@
    "model": "BSM4"
   }
  ],
+ "Pad_Lite": [
+  {
+   "brand": "Blackshark",
+   "name": "Pad_Lite",
+   "model": "BSA3"
+  }
+ ],
  "kaiser": [
   {
    "brand": "Blackshark",
@@ -187321,6 +187328,13 @@
    "model": "V7"
   }
  ],
+ "Smart_Kicka_6": [
+  {
+   "brand": "Morep",
+   "name": "Smart Kicka 6",
+   "model": "Smart Kicka 6"
+  }
+ ],
  "Smart_V1": [
   {
    "brand": "Morep",
@@ -197082,6 +197096,13 @@
    "brand": "NEOTAB",
    "name": "SP1068A",
    "model": "SP1068A"
+  }
+ ],
+ "NEO_N6": [
+  {
+   "brand": "NEO_VIBES",
+   "name": "NEO_N6",
+   "model": "NEO N6"
   }
  ],
  "N810_i7_1": [
@@ -208024,6 +208045,11 @@
    "brand": "Oppo",
    "name": "Find X10",
    "model": "CPH2911"
+  },
+  {
+   "brand": "Oppo",
+   "name": "Find X10",
+   "model": "OPG09"
   }
  ],
  "OP65D7L1": [
@@ -214502,6 +214528,18 @@
    "brand": "PAX (CN)",
    "name": "Pay Phone M50 EEA",
    "model": "M50"
+  }
+ ],
+ "L161X": [
+  {
+   "brand": "PAX (CN)",
+   "name": "SK900",
+   "model": "SK900"
+  },
+  {
+   "brand": "ZOLON",
+   "name": "L161x",
+   "model": "L161X"
   }
  ],
  "PBDV704DVDB": [
@@ -328215,13 +328253,6 @@
    "model": "E0514"
   }
  ],
- "L161X": [
-  {
-   "brand": "ZOLON",
-   "name": "L161x",
-   "model": "L161X"
-  }
- ],
  "L16XX": [
   {
    "brand": "ZOLON",
@@ -349251,6 +349282,20 @@
    "model": "Seeker"
   }
  ],
+ "SPECTRA_J7": [
+  {
+   "brand": "spectramobile",
+   "name": "SPECTRA  J7",
+   "model": "SPECTRA J7"
+  }
+ ],
+ "SPECTRA_J8": [
+  {
+   "brand": "spectramobile",
+   "name": "SPECTRA  J8",
+   "model": "SPECTRA J8"
+  }
+ ],
  "SPECTRA_GO": [
   {
    "brand": "spectramobile",
@@ -349270,6 +349315,27 @@
    "brand": "spectramobile",
    "name": "SPECTRA_A2",
    "model": "SPECTRA A2"
+  }
+ ],
+ "SPECTRA_A21": [
+  {
+   "brand": "spectramobile",
+   "name": "SPECTRA_A21",
+   "model": "SPECTRA A2"
+  }
+ ],
+ "SPECTRA_GO1": [
+  {
+   "brand": "spectramobile",
+   "name": "SPECTRA_GO1",
+   "model": "SPECTRA GO"
+  }
+ ],
+ "SPECTRA_PLAY1": [
+  {
+   "brand": "spectramobile",
+   "name": "SPECTRA_PLAY1",
+   "model": "SPECTRA PLAY"
   }
  ],
  "Spectra_J1": [
