@@ -195032,6 +195032,20 @@
    "device": "M9118"
   }
  ],
+ "M9921": [
+  {
+   "brand": "Movitel",
+   "name": "M9921",
+   "device": "M9921"
+  }
+ ],
+ "M9922": [
+  {
+   "brand": "Movitel",
+   "name": "M9922",
+   "device": "M9922"
+  }
+ ],
  "Movitel_M9104": [
   {
    "brand": "Movitel",
@@ -207457,6 +207471,13 @@
    "device": "OP60F0L1"
   }
  ],
+ "PYP110": [
+  {
+   "brand": "OnePlus",
+   "name": "OnePlus Turbo 7 Pro",
+   "device": "OP68CFL1"
+  }
+ ],
  "OPWWE231": [
   {
    "brand": "OnePlus",
@@ -207670,6 +207691,13 @@
    "brand": "OneScreen",
    "name": "Wandr_W1",
    "device": "Wandr"
+  }
+ ],
+ "Onfon Nova7 plus": [
+  {
+   "brand": "Onfon",
+   "name": "Onfon_Nova7_ plus",
+   "device": "Onfon_Nova7_plus"
   }
  ],
  "AT101-1118": [
@@ -241383,6 +241411,13 @@
    "brand": "Ruio",
    "name": "Smart One",
    "device": "ZIP_PLUS"
+  }
+ ],
+ "Y5518": [
+  {
+   "brand": "Ruio",
+   "name": "Y5518",
+   "device": "Y5518"
   }
  ],
  "RT-1708": [
@@ -328626,6 +328661,13 @@
    "brand": "Vodacom",
    "name": "Sechocha_Ultra_2",
    "device": "Sechocha_Ultra_2"
+  }
+ ],
+ "Smart Kicka 7 Plus": [
+  {
+   "brand": "Vodacom",
+   "name": "Smart_Kicka7_Plus",
+   "device": "Smart_Kicka7_Plus"
   }
  ],
  "Vodafone 785": [

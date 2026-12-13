@@ -143313,6 +143313,16 @@
    "model": "M9118"
   },
   {
+   "device": "M9921",
+   "name": "M9921",
+   "model": "M9921"
+  },
+  {
+   "device": "M9922",
+   "name": "M9922",
+   "model": "M9922"
+  },
+  {
    "device": "Movitel_M9104",
    "name": "Movitel_M9104",
    "model": "Movitel_M9104"
@@ -153993,6 +154003,11 @@
    "model": "PLU110"
   },
   {
+   "device": "OP68CFL1",
+   "name": "OnePlus Turbo 7 Pro",
+   "model": "PYP110"
+  },
+  {
    "device": "OPWWE231",
    "name": "OnePlus Watch 2",
    "model": "OPWWE231"
@@ -154178,6 +154193,13 @@
    "device": "Wandr",
    "name": "Wandr_W1",
    "model": "OneScreen Wandr"
+  }
+ ],
+ "Onfon": [
+  {
+   "device": "Onfon_Nova7_plus",
+   "name": "Onfon_Nova7_ plus",
+   "model": "Onfon Nova7 plus"
   }
  ],
  "Onix": [
@@ -182469,6 +182491,11 @@
    "device": "ZIP_PLUS",
    "name": "Smart One",
    "model": "Smart One"
+  },
+  {
+   "device": "Y5518",
+   "name": "Y5518",
+   "model": "Y5518"
   },
   {
    "device": "Blitz",
@@ -252017,6 +252044,11 @@
    "device": "Sechocha_Ultra_2",
    "name": "Sechocha_Ultra_2",
    "model": "Sechocha Ultra 2"
+  },
+  {
+   "device": "Smart_Kicka7_Plus",
+   "name": "Smart_Kicka7_Plus",
+   "model": "Smart Kicka 7 Plus"
   }
  ],
  "Vodafone": [

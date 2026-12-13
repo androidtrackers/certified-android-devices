@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-12
+Last sync is 2026-12-13
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -27829,6 +27829,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Movitel|M9116|M9116|M9116|
 |Movitel|M9117|M9117|M9117|
 |Movitel|M9118|M9118|M9118|
+|Movitel|M9921|M9921|M9921|
+|Movitel|M9922|M9922|M9922|
 |Movitel|Movitel_M9104|Movitel_M9104|Movitel_M9104|
 |Movix|Movix|MVX01|Movix|
 |Movix|Movix Go|MVX02|Movix Go|
@@ -29869,6 +29871,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |OnePlus|OnePlus Pad Lite|OP6194L1|OPD2480|
 |OnePlus|OnePlus Pad Lite|OP6195L1|OPD2481|
 |OnePlus|OnePlus Turbo 6|OP60F0L1|PLU110|
+|OnePlus|OnePlus Turbo 7 Pro|OP68CFL1|PYP110|
 |OnePlus|OnePlus Watch 2|OPWWE231|OPWWE231|
 |OnePlus|OnePlus Watch 2R|OPWWE234|OPWWE234|
 |OnePlus|OnePlus Watch 3|OPWWE251|OPWWE251|
@@ -29906,6 +29909,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |OneScreen|OneScreen_Android_OPS_2|oversea_v|OneScreen_Android_OPS_2|
 |OneScreen|OneScreen_Core|OneScreen_Core|Core|
 |OneScreen|Wandr_W1|Wandr|OneScreen Wandr|
+|Onfon|Onfon_Nova7_ plus|Onfon_Nova7_plus|Onfon Nova7 plus|
 |Onix|AT101-1118|AT101-1118|AT101-1118|
 |Onkyo|DP-CMX1|Gravity_128|DP-CMX1|
 |Onkyo|DP-CTX1|DP-CTX1|DP-CTX1|
@@ -35429,6 +35433,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Ruio|S6901|S6901|S6901|
 |Ruio|Smart One|ZIP_PLUS|RS2613|
 |Ruio|Smart One|ZIP_PLUS|Smart One|
+|Ruio|Y5518|Y5518|Y5518|
 |Ruio|smart|Blitz|Blitz|
 |Rumie|RT-1708|RT-1708|RT-1708|
 |Runbo|F1Plus|F1Plus|F1Plus|
@@ -49031,6 +49036,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Vodacom|Kicka7|H6032_VDC|Kicka7|
 |Vodacom|Neon_Ultra_2|Neon_Ultra_2|Neon Ultra 2 TZ|
 |Vodacom|Sechocha_Ultra_2|Sechocha_Ultra_2|Sechocha Ultra 2|
+|Vodacom|Smart_Kicka7_Plus|Smart_Kicka7_Plus|Smart Kicka 7 Plus|
 |Vodafone|785|Vodafone_785|Vodafone 785|
 |Vodafone|895|VF-895N|VF-895N|
 |Vodafone|GigaTV Net|diw362|GigaTV|
