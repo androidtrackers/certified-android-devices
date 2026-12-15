@@ -74259,6 +74259,11 @@
    "model": "A19"
   },
   {
+   "device": "A2",
+   "name": "A2",
+   "model": "A2"
+  },
+  {
    "device": "A20",
    "name": "A20",
    "model": "A20"
@@ -92977,6 +92982,11 @@
    "device": "IRA_T808M_Wishtel",
    "name": "IRA_T808M_Wishtel",
    "model": "IRA_T808M_Wishtel"
+  },
+  {
+   "device": "IRA_T811M",
+   "name": "IRA_T811M",
+   "model": "IRA_T811M"
   },
   {
    "device": "IRA_W801",
@@ -116814,6 +116824,11 @@
    "device": "Logic_L67_PRO_MAX",
    "name": "Logic L67 PRO MAX",
    "model": "Logic L67 PRO MAX"
+  },
+  {
+   "device": "Logic_L68C",
+   "name": "Logic L68C",
+   "model": "Logic_L68C"
   },
   {
    "device": "Logic_L68M_Plus",
@@ -154003,6 +154018,11 @@
    "model": "PLU110"
   },
   {
+   "device": "OP68C5",
+   "name": "OnePlus Turbo 7",
+   "model": "PYN110"
+  },
+  {
    "device": "OP68CFL1",
    "name": "OnePlus Turbo 7 Pro",
    "model": "PYP110"
@@ -162343,6 +162363,11 @@
   {
    "device": "CP20UR",
    "name": "CP20UR",
+   "model": "CP20_PRO"
+  },
+  {
+   "device": "CP20_PRO",
+   "name": "CP20_PRO",
    "model": "CP20_PRO"
   },
   {
@@ -173028,6 +173053,11 @@
    "model": "M10"
   },
   {
+   "device": "M10_003US",
+   "name": "M10_003US",
+   "model": "M10"
+  },
+  {
    "device": "M10_A01_EEA",
    "name": "M10_A01_EEA",
    "model": "M10"
@@ -173361,6 +173391,11 @@
    "device": "M10_C13",
    "name": "M10_C13",
    "model": "M10_C13"
+  },
+  {
+   "device": "M10_C13_USA",
+   "name": "M10_C13_USA",
+   "model": "M10"
   },
   {
    "device": "M10_Lite",
@@ -245445,6 +245480,11 @@
    "device": "Veidoo_S30",
    "name": "Veidoo_S30",
    "model": "Veidoo S30"
+  },
+  {
+   "device": "Veidoo_S40_Pro",
+   "name": "Veidoo_S40_Pro",
+   "model": "Veidoo_S40_Pro"
   }
  ],
  "Veira": [
@@ -281957,6 +281997,11 @@
    "device": "PD2620",
    "name": "S60t",
    "model": "V2620A"
+  },
+  {
+   "device": "PD2626",
+   "name": "S70 旗舰版",
+   "model": "V2626A"
   },
   {
    "device": "V2511",

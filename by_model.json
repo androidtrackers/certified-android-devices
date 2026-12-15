@@ -5664,6 +5664,11 @@
    "device": "A2"
   },
   {
+   "brand": "Hiking",
+   "name": "A2",
+   "device": "A2"
+  },
+  {
    "brand": "ZTE",
    "name": "A2",
    "device": "A2"
@@ -6939,6 +6944,11 @@
   },
   {
    "brand": "Pritom",
+   "name": "M10_003US",
+   "device": "M10_003US"
+  },
+  {
+   "brand": "Pritom",
    "name": "M10_A01_EEA",
    "device": "M10_A01_EEA"
   },
@@ -7211,6 +7221,11 @@
    "brand": "Pritom",
    "name": "M10_C13",
    "device": "M10_C13"
+  },
+  {
+   "brand": "Pritom",
+   "name": "M10_C13_USA",
+   "device": "M10_C13_USA"
   },
   {
    "brand": "Pritom",
@@ -30311,6 +30326,11 @@
    "brand": "PEICHENG",
    "name": "CP20UR",
    "device": "CP20UR"
+  },
+  {
+   "brand": "PEICHENG",
+   "name": "CP20_PRO",
+   "device": "CP20_PRO"
   }
  ],
  "CP30": [
@@ -132492,6 +132512,13 @@
    "device": "IRA_T808M_Wishtel"
   }
  ],
+ "IRA_T811M": [
+  {
+   "brand": "IRA (explore more)",
+   "name": "IRA_T811M",
+   "device": "IRA_T811M"
+  }
+ ],
  "IRA_W801": [
   {
    "brand": "IRA (explore more)",
@@ -161828,6 +161855,13 @@
    "brand": "LOGIC",
    "name": "Logic L67 PRO MAX",
    "device": "Logic_L67_PRO_MAX"
+  }
+ ],
+ "Logic_L68C": [
+  {
+   "brand": "LOGIC",
+   "name": "Logic L68C",
+   "device": "Logic_L68C"
   }
  ],
  "Logic L68M Plus": [
@@ -207469,6 +207503,13 @@
    "brand": "OnePlus",
    "name": "OnePlus Turbo 6",
    "device": "OP60F0L1"
+  }
+ ],
+ "PYN110": [
+  {
+   "brand": "OnePlus",
+   "name": "OnePlus Turbo 7",
+   "device": "OP68C5"
   }
  ],
  "PYP110": [
@@ -320082,6 +320123,13 @@
    "device": "Veidoo_S30"
   }
  ],
+ "Veidoo_S40_Pro": [
+  {
+   "brand": "Veidoo",
+   "name": "Veidoo_S40_Pro",
+   "device": "Veidoo_S40_Pro"
+  }
+ ],
  "SXX01G": [
   {
    "brand": "Veld",
@@ -364511,6 +364559,13 @@
    "brand": "vivo",
    "name": "S60t",
    "device": "PD2620"
+  }
+ ],
+ "V2626A": [
+  {
+   "brand": "vivo",
+   "name": "S70 旗舰版",
+   "device": "PD2626"
   }
  ],
  "V2510": [

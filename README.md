@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-14
+Last sync is 2026-12-15
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -14303,6 +14303,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Hihi|HIHI-41KH-TAB-1-EEA|HIHI-41KH-TAB-1-EEA|HIHI-41KH-TAB-1-EEA|
 |Hihi|HIHI-50KH-TAB-01-EEA|HIHI-50KH-TAB-01-EEA|HIHI-50KH-TAB-1|
 |Hiking|A19|A19|A19|
+|Hiking|A2|A2|A2|
 |Hiking|A20|A20|A20|
 |Hiking|A21|A21|A21|
 |Hiking|A22|A22|A22|
@@ -18009,6 +18010,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |IRA (explore more)|IRA_T803M|VPTB8A|Vision Plus Tab 8A|
 |IRA (explore more)|IRA_T808M|IRA_T808M|IRA_T808M|
 |IRA (explore more)|IRA_T808M_Wishtel|IRA_T808M_Wishtel|IRA_T808M_Wishtel|
+|IRA (explore more)|IRA_T811M|IRA_T811M|IRA_T811M|
 |IRA (explore more)|IRA_W801|IRA_W801|IRA_W801|
 |IRA (explore more)|T1015|T1015|IRA_T1015|
 |IRA (explore more)|T1015|T1015|T1015|
@@ -22662,6 +22664,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |LOGIC|LOGIC_L55V|LOGIC_L55V|LOGIC_L55V|
 |LOGIC|LOGIC_T10MW|LOGIC_T10MW|T10MW|
 |LOGIC|Logic L67 PRO MAX|Logic_L67_PRO_MAX|Logic L67 PRO MAX|
+|LOGIC|Logic L68C|Logic_L68C|Logic_L68C|
 |LOGIC|Logic L68M Plus|Logic_L68M_Plus|Logic L68M Plus|
 |LOGIC|Logic_L-PAD_PRO|Logic_L-PAD_PRO|Logic L-PAD_PRO|
 |LOGIC|NEO_X1_PRO|NEO_X1_PRO|NEO_X1_PRO|
@@ -29871,6 +29874,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |OnePlus|OnePlus Pad Lite|OP6194L1|OPD2480|
 |OnePlus|OnePlus Pad Lite|OP6195L1|OPD2481|
 |OnePlus|OnePlus Turbo 6|OP60F0L1|PLU110|
+|OnePlus|OnePlus Turbo 7|OP68C5|PYN110|
 |OnePlus|OnePlus Turbo 7 Pro|OP68CFL1|PYP110|
 |OnePlus|OnePlus Watch 2|OPWWE231|OPWWE231|
 |OnePlus|OnePlus Watch 2R|OPWWE234|OPWWE234|
@@ -31520,6 +31524,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |PEICHENG|CP20TGOLD_EEA|CP20TGOLD|CP20_GOLD|
 |PEICHENG|CP20UA|CP20UA|CP20|
 |PEICHENG|CP20UR|CP20UR|CP20_PRO|
+|PEICHENG|CP20_PRO|CP20_PRO|CP20_PRO|
 |PEICHENG|CP31-4T|CP31-4T|CP31-4T|
 |PEICHENG|CP31M|CP31M|CP31M|
 |PEICHENG|CP31T|CP31T|CP31M|
@@ -33606,6 +33611,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Pritom|M10-EEA|M10-EEA|M10-EEA|
 |Pritom|M10_001EEA|M10_001EEA|M10|
 |Pritom|M10_001US|M10_001US|M10|
+|Pritom|M10_003US|M10_003US|M10|
 |Pritom|M10_A01_EEA|M10_A01_EEA|M10|
 |Pritom|M10_A02_EEA|M10_A02_EEA|TAB 10 MAX|
 |Pritom|M10_A02_Kids_USA|M10_A02_Kids_USA|M10|
@@ -33673,6 +33679,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Pritom|M10_C12_USA|M10_C12_USA|M10|
 |Pritom|M10_C13|M10_C13|M10|
 |Pritom|M10_C13|M10_C13|M10_C13|
+|Pritom|M10_C13_USA|M10_C13_USA|M10|
 |Pritom|M10_Lite|M10_Lite|M10_Lite|
 |Pritom|M10_Max|M10_Max|M10_Max|
 |Pritom|M10_Max_EEA|M10_Max_EEA|M10_Max_EEA|
@@ -47737,6 +47744,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Veidoo|Veidoo_S10_Pro|Veidoo_S10_Pro|Veidoo_S10_Pro|
 |Veidoo|Veidoo_S20_Pro|Veidoo_S20_Pro|Veidoo_S20_Pro|
 |Veidoo|Veidoo_S30|Veidoo_S30|Veidoo S30|
+|Veidoo|Veidoo_S40_Pro|Veidoo_S40_Pro|Veidoo_S40_Pro|
 |Veira|Smart TV|alimos|AI PONT|
 |Veira|Smart TV|dangni|AI PONT|
 |Veld|Veld Board|Veld_Board|SXX01G|
@@ -54833,6 +54841,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |vivo|S60|PD2571|V2571A|
 |vivo|S60 元气版|PD2572|V2572A|
 |vivo|S60t|PD2620|V2620A|
+|vivo|S70 旗舰版|PD2626|V2626A|
 |vivo|T4 Pro|V2511|V2510|
 |vivo|T4 Ultra|V2504|V2504|
 |vivo|T5|V2543|V2583|
