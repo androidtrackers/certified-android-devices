@@ -81241,6 +81241,11 @@
    "model": "A67U"
   },
   {
+   "device": "A67V",
+   "name": "A67V",
+   "model": "A67V"
+  },
+  {
    "device": "L62",
    "name": "L62",
    "model": "L62"
@@ -182548,6 +182553,11 @@
    "model": "Smart One"
   },
   {
+   "device": "ZIP_PLUS",
+   "name": "Smart One",
+   "model": "Zip Plus"
+  },
+  {
    "device": "Y5518",
    "name": "Y5518",
    "model": "Y5518"
@@ -231118,6 +231128,11 @@
  ],
  "Technopc": [
   {
+   "device": "Elite_130E",
+   "name": "Elite_130E",
+   "model": "Elite 130E"
+  },
+  {
    "device": "QUANTUM_ZIRCON_11Q801",
    "name": "QUANTUM_ZIRCON_11Q801_TR",
    "model": "QUANTUM ZIRCON 11Q801"
@@ -232329,6 +232344,11 @@
    "device": "P50T_YC",
    "name": "P50T_YC_EEA",
    "model": "P50T_YC"
+  },
+  {
+   "device": "P50T_YC",
+   "name": "P50T_YC_ROW",
+   "model": "P50T"
   },
   {
    "device": "P50T_YC",
@@ -238461,6 +238481,16 @@
    "device": "TREND_T4",
    "name": "TREND_T4",
    "model": "TREND_T4"
+  },
+  {
+   "device": "Trend_Lite_08",
+   "name": "Trend_Lite_08",
+   "model": "Trend Lite 08"
+  },
+  {
+   "device": "Trend_Lite_08_s",
+   "name": "Trend_Lite_08_s",
+   "model": "Trend Lite 08 s"
   }
  ],
  "Trend Solar": [
@@ -245535,6 +245565,11 @@
    "device": "Veidoo_S40_Pro",
    "name": "Veidoo_S40_Pro",
    "model": "Veidoo_S40_Pro"
+  },
+  {
+   "device": "Veidoo_S50_Pro",
+   "name": "Veidoo_S50_Pro",
+   "model": "Veidoo_S50_Pro"
   }
  ],
  "Veira": [
@@ -252097,6 +252132,11 @@
    "device": "V11",
    "name": "V11",
    "model": "VOCAL V11"
+  },
+  {
+   "device": "V0CoreN",
+   "name": "Vocal V0 Core",
+   "model": "VOCAL V0CoreN"
   },
   {
    "device": "V1_Core",
@@ -282074,6 +282114,11 @@
    "device": "PD2620",
    "name": "S60t",
    "model": "V2620A"
+  },
+  {
+   "device": "PD2637",
+   "name": "S70",
+   "model": "V2637A"
   },
   {
    "device": "PD2626",

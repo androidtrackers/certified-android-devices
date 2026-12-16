@@ -117044,6 +117044,13 @@
    "device": "FieldHub1_0"
   }
  ],
+ "A67V": [
+  {
+   "brand": "Hosan",
+   "name": "A67V",
+   "device": "A67V"
+  }
+ ],
  "L62": [
   {
    "brand": "Hosan",
@@ -241476,6 +241483,13 @@
    "device": "ZIP_PLUS"
   }
  ],
+ "Zip Plus": [
+  {
+   "brand": "Ruio",
+   "name": "Smart One",
+   "device": "ZIP_PLUS"
+  }
+ ],
  "Y5518": [
   {
    "brand": "Ruio",
@@ -303562,6 +303576,13 @@
    "device": "SC777-F"
   }
  ],
+ "Elite 130E": [
+  {
+   "brand": "Technopc",
+   "name": "Elite_130E",
+   "device": "Elite_130E"
+  }
+ ],
  "QUANTUM ZIRCON 11Q801": [
   {
    "brand": "Technopc",
@@ -304972,6 +304993,11 @@
    "brand": "Teclast",
    "name": "P50T_BC_ROW",
    "device": "P50T_BC_ROW"
+  },
+  {
+   "brand": "Teclast",
+   "name": "P50T_YC_ROW",
+   "device": "P50T_YC"
   },
   {
    "brand": "Teclast",
@@ -312534,6 +312560,20 @@
    "brand": "Trend Mobile",
    "name": "TREND_T4",
    "device": "TREND_T4"
+  }
+ ],
+ "Trend Lite 08": [
+  {
+   "brand": "Trend Mobile",
+   "name": "Trend_Lite_08",
+   "device": "Trend_Lite_08"
+  }
+ ],
+ "Trend Lite 08 s": [
+  {
+   "brand": "Trend Mobile",
+   "name": "Trend_Lite_08_s",
+   "device": "Trend_Lite_08_s"
   }
  ],
  "TS-X": [
@@ -320188,6 +320228,13 @@
    "brand": "Veidoo",
    "name": "Veidoo_S40_Pro",
    "device": "Veidoo_S40_Pro"
+  }
+ ],
+ "Veidoo_S50_Pro": [
+  {
+   "brand": "Veidoo",
+   "name": "Veidoo_S50_Pro",
+   "device": "Veidoo_S50_Pro"
   }
  ],
  "SXX01G": [
@@ -328720,6 +328767,13 @@
    "brand": "Vocal",
    "name": "V11",
    "device": "V11"
+  }
+ ],
+ "VOCAL V0CoreN": [
+  {
+   "brand": "Vocal",
+   "name": "Vocal V0 Core",
+   "device": "V0CoreN"
   }
  ],
  "Vocal V1 Core": [
@@ -364652,6 +364706,13 @@
    "brand": "vivo",
    "name": "S60t",
    "device": "PD2620"
+  }
+ ],
+ "V2637A": [
+  {
+   "brand": "vivo",
+   "name": "S70",
+   "device": "PD2637"
   }
  ],
  "V2626A": [

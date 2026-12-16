@@ -15689,6 +15689,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |HorusVision|FieldHub1_0_EEA|FieldHub1_0|FieldHub1_0|
 |HorusVision|FieldHub1_0_ROW|FieldHub1_0|FieldHub1_0|
 |Hosan|A67U|A67U|A67U|
+|Hosan|A67V|A67V|A67V|
 |Hosan|L62|L62|L62|
 |Hosan|L67|4G_Smart_Phone|L67|
 |Hosan|L67W|L67W|L67W|
@@ -35444,6 +35445,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Ruio|S6901|S6901|S6901|
 |Ruio|Smart One|ZIP_PLUS|RS2613|
 |Ruio|Smart One|ZIP_PLUS|Smart One|
+|Ruio|Smart One|ZIP_PLUS|Zip Plus|
 |Ruio|Y5518|Y5518|Y5518|
 |Ruio|smart|Blitz|Blitz|
 |Rumie|RT-1708|RT-1708|RT-1708|
@@ -44972,6 +44974,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Technicolor|Wind|uzw4030wnh|Wind|
 |Technocrat|SC777|SC777|SC777|
 |Technocrat|SC777-F|SC777-F|SC777-F|
+|Technopc|Elite_130E|Elite_130E|Elite 130E|
 |Technopc|QUANTUM_ZIRCON_11Q801_TR|QUANTUM_ZIRCON_11Q801|QUANTUM ZIRCON 11Q801|
 |Technopc|TM-T10SA|TM-T10SA|TM-T10SA|
 |Technopc|TM-T10SA-V2|TM-T10SA-V2|TM-T10SA-V2|
@@ -45213,6 +45216,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Teclast|P50T_BC_ROW|P50T_BC_ROW|P50T|
 |Teclast|P50T_E_ROW|P50T_E|P50T_E_ROW|
 |Teclast|P50T_YC_EEA|P50T_YC|P50T_YC|
+|Teclast|P50T_YC_ROW|P50T_YC|P50T|
 |Teclast|P50T_YC_ROW|P50T_YC|P50T_YC|
 |Teclast|P50T_YC_US|P50T_YC|P50T_YC|
 |Teclast|P50T_Y_EEA|P50T_Y|P50T|
@@ -46403,6 +46407,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Trend Mobile|Prime_100|Prime_100|Prime 100|
 |Trend Mobile|T5|T5|T5|
 |Trend Mobile|TREND_T4|TREND_T4|TREND_T4|
+|Trend Mobile|Trend_Lite_08|Trend_Lite_08|Trend Lite 08|
+|Trend Mobile|Trend_Lite_08_s|Trend_Lite_08_s|Trend Lite 08 s|
 |Trend Solar|TS-X|TRENDPHONE2_0|TS-X|
 |Trevi|KID-Tab-7-S03_EEA|KID-Tab-7-S03_EEA|KID-Tab-7-S03|
 |Trevi|KIDTAB_7_S04|KIDTAB_7_S04|KIDTAB_7_S04|
@@ -47755,6 +47761,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Veidoo|Veidoo_S20_Pro|Veidoo_S20_Pro|Veidoo_S20_Pro|
 |Veidoo|Veidoo_S30|Veidoo_S30|Veidoo S30|
 |Veidoo|Veidoo_S40_Pro|Veidoo_S40_Pro|Veidoo_S40_Pro|
+|Veidoo|Veidoo_S50_Pro|Veidoo_S50_Pro|Veidoo_S50_Pro|
 |Veira|Smart TV|alimos|AI PONT|
 |Veira|Smart TV|dangni|AI PONT|
 |Veld|Veld Board|Veld_Board|SXX01G|
@@ -49047,6 +49054,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Vocal|V01|V01|VOCAL V01|
 |Vocal|V0Core|V0Core|VOCAL V0Core|
 |Vocal|V11|V11|VOCAL V11|
+|Vocal|Vocal V0 Core|V0CoreN|VOCAL V0CoreN|
 |Vocal|Vocal V1 Core|V1_Core|Vocal V1 Core|
 |Vocal|Vocal V2 Pro|V2_Pro|Vocal V2 Pro|
 |Vocal|v0|v0|VOCAL V0|
@@ -54856,6 +54864,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |vivo|S60|PD2571|V2571A|
 |vivo|S60 元气版|PD2572|V2572A|
 |vivo|S60t|PD2620|V2620A|
+|vivo|S70|PD2637|V2637A|
 |vivo|S70 旗舰版|PD2626|V2626A|
 |vivo|T4 Pro|V2511|V2510|
 |vivo|T4 Ultra|V2504|V2504|
