@@ -38755,6 +38755,11 @@
    "model": "T70"
   },
   {
+   "brand": "Trimble Navigation",
+   "device": "thorpe",
+   "model": "T70"
+  },
+  {
    "brand": "Veidoo",
    "device": "T70",
    "model": "T70"
@@ -84200,6 +84205,13 @@
    "model": "X6Pro"
   }
  ],
+ "X6TPro_US": [
+  {
+   "brand": "Easymer",
+   "device": "X6TPro",
+   "model": "X6TPro"
+  }
+ ],
  "X6_EEA": [
   {
    "brand": "Easymer",
@@ -109276,6 +109288,13 @@
    "model": "T3L2"
   }
  ],
+ "TabT10": [
+  {
+   "brand": "HUIHUANG",
+   "device": "TabT10",
+   "model": "TabT10"
+  }
+ ],
  "TabT10_EEA": [
   {
    "brand": "HUIHUANG",
@@ -129283,6 +129302,20 @@
    "brand": "Hublot",
    "device": "halibut",
    "model": "Big Bang e"
+  }
+ ],
+ "Huion_Note_E_EEA": [
+  {
+   "brand": "Huion",
+   "device": "Huion_Note_E",
+   "model": "X50"
+  }
+ ],
+ "Huion_Note_E_ROW": [
+  {
+   "brand": "Huion",
+   "device": "Huion_Note_E",
+   "model": "X50"
   }
  ],
  "Huion_Note_E_US": [
@@ -242676,6 +242709,13 @@
    "model": "P10_R"
   }
  ],
+ "P10R_ROW": [
+  {
+   "brand": "SVITOO",
+   "device": "P10_R",
+   "model": "P10_R"
+  }
+ ],
  "P10_A": [
   {
    "brand": "SVITOO",
@@ -292970,6 +293010,34 @@
    "model": "ArtPad_ROW"
   }
  ],
+ "ArtPad_Y_EEA": [
+  {
+   "brand": "Teclast",
+   "device": "ArtPad_Y",
+   "model": "ArtPad_Y_EEA"
+  }
+ ],
+ "ArtPad_Y_ROW": [
+  {
+   "brand": "Teclast",
+   "device": "ArtPad_Y",
+   "model": "ArtPad_Y_ROW"
+  }
+ ],
+ "ArtPad_Y_RUS": [
+  {
+   "brand": "Teclast",
+   "device": "ArtPad_Y",
+   "model": "ArtPad_Y_RUS"
+  }
+ ],
+ "ArtPad_Y_US": [
+  {
+   "brand": "Teclast",
+   "device": "ArtPad_Y",
+   "model": "ArtPad_Y_US"
+  }
+ ],
  "M20_4G": [
   {
    "brand": "Teclast",
@@ -327677,6 +327745,13 @@
    "model": "EMEETING_3588"
   }
  ],
+ "EMEETING_EDU_V3": [
+  {
+   "brand": "YISHENGTC",
+   "device": "EMEETING_EDU_V3",
+   "model": "EMEETING_EDU_V3"
+  }
+ ],
  "OPS_3576": [
   {
    "brand": "YISHENGTC",
@@ -339594,6 +339669,16 @@
   },
   {
    "brand": "Zebra",
+   "device": "ET401PL",
+   "model": "ET401PL"
+  },
+  {
+   "brand": "Zebra",
+   "device": "ET401PW",
+   "model": "ET401PW"
+  },
+  {
+   "brand": "Zebra",
    "device": "ET401W0",
    "model": "ET401"
   },
@@ -342558,6 +342643,13 @@
    "brand": "carrozzeria",
    "device": "SDA_700TAB",
    "model": "SDA-700TAB"
+  }
+ ],
+ "CELEXON_INTERACTIVE_DISPLAY": [
+  {
+   "brand": "celexon",
+   "device": "Pamir",
+   "model": "Pamir"
   }
  ],
  "RZ2408": [
@@ -347770,6 +347862,13 @@
   }
  ],
  "ProwiseTouchscreenTen": [
+  {
+   "brand": "prowise",
+   "device": "Prowise",
+   "model": "Prowise"
+  }
+ ],
+ "ProwiseUltra": [
   {
    "brand": "prowise",
    "device": "Prowise",

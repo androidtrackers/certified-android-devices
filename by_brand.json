@@ -52018,6 +52018,11 @@
    "model": "X6Pro"
   },
   {
+   "device": "X6TPro",
+   "name": "X6TPro_US",
+   "model": "X6TPro"
+  },
+  {
    "device": "X6",
    "name": "X6_EEA",
    "model": "X6"
@@ -71920,6 +71925,11 @@
   },
   {
    "device": "TabT10",
+   "name": "TabT10",
+   "model": "TabT10"
+  },
+  {
+   "device": "TabT10",
    "name": "TabT10_EEA",
    "model": "TabT10"
   },
@@ -89918,6 +89928,16 @@
   }
  ],
  "Huion": [
+  {
+   "device": "Huion_Note_E",
+   "name": "Huion_Note_E_EEA",
+   "model": "X50"
+  },
+  {
+   "device": "Huion_Note_E",
+   "name": "Huion_Note_E_ROW",
+   "model": "X50"
+  },
   {
    "device": "Huion_Note_E",
    "name": "Huion_Note_E_US",
@@ -186490,6 +186510,11 @@
    "model": "P10_R"
   },
   {
+   "device": "P10_R",
+   "name": "P10R_ROW",
+   "model": "P10_R"
+  },
+  {
    "device": "P10_A",
    "name": "P10_A",
    "model": "P10_A"
@@ -231451,6 +231476,26 @@
    "model": "ArtPad_ROW"
   },
   {
+   "device": "ArtPad_Y",
+   "name": "ArtPad_Y_EEA",
+   "model": "ArtPad_Y_EEA"
+  },
+  {
+   "device": "ArtPad_Y",
+   "name": "ArtPad_Y_ROW",
+   "model": "ArtPad_Y_ROW"
+  },
+  {
+   "device": "ArtPad_Y",
+   "name": "ArtPad_Y_RUS",
+   "model": "ArtPad_Y_RUS"
+  },
+  {
+   "device": "ArtPad_Y",
+   "name": "ArtPad_Y_US",
+   "model": "ArtPad_Y_US"
+  },
+  {
    "device": "M20_4G",
    "name": "M20_4G",
    "model": "M20_4G"
@@ -238588,6 +238633,11 @@
    "device": "bcat",
    "name": "Ranger 5",
    "model": "RGR5"
+  },
+  {
+   "device": "thorpe",
+   "name": "T70",
+   "model": "T70"
   },
   {
    "device": "td520",
@@ -261028,6 +261078,11 @@
    "model": "EMEETING_3588"
   },
   {
+   "device": "EMEETING_EDU_V3",
+   "name": "EMEETING_EDU_V3",
+   "model": "EMEETING_EDU_V3"
+  },
+  {
    "device": "OPS_3576",
    "name": "OPS_3576",
    "model": "OPS_3576"
@@ -271999,6 +272054,16 @@
    "model": "ET401"
   },
   {
+   "device": "ET401PL",
+   "name": "ET401",
+   "model": "ET401PL"
+  },
+  {
+   "device": "ET401PW",
+   "name": "ET401",
+   "model": "ET401PW"
+  },
+  {
    "device": "ET401W0",
    "name": "ET401",
    "model": "ET401"
@@ -274568,6 +274633,13 @@
    "device": "SDA_700TAB",
    "name": "SDA-700TAB",
    "model": "SDA-700TAB"
+  }
+ ],
+ "celexon": [
+  {
+   "device": "Pamir",
+   "name": "CELEXON_INTERACTIVE_DISPLAY",
+   "model": "Pamir"
   }
  ],
  "changing": [
@@ -279181,6 +279253,11 @@
   {
    "device": "Prowise",
    "name": "ProwiseTouchscreenTen",
+   "model": "Prowise"
+  },
+  {
+   "device": "Prowise",
+   "name": "ProwiseUltra",
    "model": "Prowise"
   },
   {

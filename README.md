@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-15
+Last sync is 2026-12-16
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -10030,6 +10030,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Easymer|X6|X6|X6|
 |Easymer|X6Pro|X6Pro|X6Pro|
 |Easymer|X6Pro_EEA|X6Pro|X6Pro|
+|Easymer|X6TPro_US|X6TPro|X6TPro|
 |Easymer|X6_EEA|X6|X6|
 |Echo Mobiles|ECHO_HOLI|HOLI|ECHO_HOLI|
 |Echo Mobiles|FEELING|FEELING|FEELING|
@@ -13855,6 +13856,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |HUIHUANG|S90Pro_US|S90Pro|S90Pro|
 |HUIHUANG|T3L2|T3L2|T3L2|
 |HUIHUANG|T3L2_EEA|T3L2|T3L2|
+|HUIHUANG|TabT10|TabT10|TabT10|
 |HUIHUANG|TabT10_EEA|TabT10|TabT10|
 |HUIHUANG|X10S|X10S|X10S|
 |HUIHUANG|X10S|X10S|X11|
@@ -17421,6 +17423,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Huawei|麦芒5|HWMLA|MLA-AL10|
 |Hublot|Big Bang e Gen 3|turbot|BIG BANG e Gen 3|
 |Hublot|Hublot Big Bang e|halibut|Big Bang e|
+|Huion|Huion_Note_E_EEA|Huion_Note_E|X50|
+|Huion|Huion_Note_E_ROW|Huion_Note_E|X50|
 |Huion|Huion_Note_E_US|Huion_Note_E|X50|
 |Huion|KT1101|KT1101|Kamvas Slate 11|
 |Huion|KT1101_EEA|KT1101|Kamvas Slate 11|
@@ -36184,6 +36188,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |SVITOO|P108_T|P108_T|P108_T|
 |SVITOO|P108_T_EEA|P108_T|P108_T|
 |SVITOO|P10R_EEA|P10_R|P10_R|
+|SVITOO|P10R_ROW|P10_R|P10_R|
 |SVITOO|P10_A|P10_A|P10_A|
 |SVITOO|P10_A1|P10_A1|P10_A1|
 |SVITOO|P10_A1_EEA|P10_A1|P10_A1|
@@ -45037,6 +45042,10 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Teclast|ArtPadPro_EEA|ArtPadPro_EEA|ArtPadPro_EEA|
 |Teclast|ArtPadPro_ROW|ArtPadPro_ROW|ArtPadPro_ROW|
 |Teclast|ArtPad_ROW|ArtPad|ArtPad_ROW|
+|Teclast|ArtPad_Y_EEA|ArtPad_Y|ArtPad_Y_EEA|
+|Teclast|ArtPad_Y_ROW|ArtPad_Y|ArtPad_Y_ROW|
+|Teclast|ArtPad_Y_RUS|ArtPad_Y|ArtPad_Y_RUS|
+|Teclast|ArtPad_Y_US|ArtPad_Y|ArtPad_Y_US|
 |Teclast|M20_4G|M20_4G|M20_4G|
 |Teclast|M30_Pro_ROW|M30_Pro_ROW|M30_Pro_ROW|
 |Teclast|M40 Pro|M40_Pro_2022_EEA|M40 Pro|
@@ -46426,6 +46435,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Trimble Navigation|Nomad 5|pdog|Nomad 5|
 |Trimble Navigation|PeopleNet ConnectedTablet|MS5|MS5|
 |Trimble Navigation|Ranger 5|bcat|RGR5|
+|Trimble Navigation|T70|thorpe|T70|
 |Trimble Navigation|TD-520|td520|TD520|
 |Trimble Navigation|TDC100_WiFi|EE773X_WiFi|MobileMapper50_WiFi|
 |Trimble Navigation|TDC100_WiFi|EE773X_WiFi|TDC100_WiFi|
@@ -50766,6 +50776,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |YINOCHE|R8|R8|R8|
 |YISHENGTC|EMEETING_3576|EMEETING_3576|EMEETING_3576|
 |YISHENGTC|EMEETING_3588|EMEETING_3588|EMEETING_3588|
+|YISHENGTC|EMEETING_EDU_V3|EMEETING_EDU_V3|EMEETING_EDU_V3|
 |YISHENGTC|OPS_3576|OPS_3576|OPS_3576|
 |YOBANSE|T88|T88|T88|
 |YOBANSE|Y101|Y101|Y101|
@@ -52933,6 +52944,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Zebra|ET401|ET401L1|ET401|
 |Zebra|ET401|ET401LV0|ET401|
 |Zebra|ET401|ET401LV1|ET401|
+|Zebra|ET401|ET401PL|ET401PL|
+|Zebra|ET401|ET401PW|ET401PW|
 |Zebra|ET401|ET401W0|ET401|
 |Zebra|ET401|ET401W1|ET401|
 |Zebra|ET401|ET401WV0|ET401|
@@ -53428,6 +53441,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |carp(IN)|carp 2K Android TV|lasalle|carp 2K Android TV|
 |carp(IN)|carp 4K Android TV|kenton|carp 4K Android TV|
 |carrozzeria|SDA-700TAB|SDA_700TAB|SDA-700TAB|
+|celexon|CELEXON_INTERACTIVE_DISPLAY|Pamir|Pamir|
 |changing|F10S|F10S|F10S|
 |chocoZAP|RZ2408|RZ2408|RZ2408|
 |cosmos|Aries_8in|Aries_8in|Aries_8in|
@@ -54294,6 +54308,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |prowise|Prowise Touchscreen Ten|ifpd|prowise|
 |prowise|Prowise Touchscreen Ultra|ifpd|prowise|
 |prowise|ProwiseTouchscreenTen|Prowise|Prowise|
+|prowise|ProwiseUltra|Prowise|Prowise|
 |prowise|Prowise_TSxG4|Mercury|LGA311D2|
 |prowise|Prowise_TSxG4|Mercury|TSxG4|
 |qunyiCO|Y10|Y10|Y10|
