@@ -33342,6 +33342,13 @@
    "model": "Magic_1"
   }
  ],
+ "SN512A_RC": [
+  {
+   "brand": "Attila",
+   "device": "SN512A",
+   "model": "SN512A"
+  }
+ ],
  "WTATTRW2": [
   {
    "brand": "Attila",
@@ -74884,6 +74891,13 @@
    "model": "Digit Sonic Pro"
   }
  ],
+ "Sonic_Pro_TR": [
+  {
+   "brand": "Digit",
+   "device": "Sonic_Lite_S",
+   "model": "Digit Sonic Pro"
+  }
+ ],
  "Tab2": [
   {
    "brand": "Digit",
@@ -84208,6 +84222,13 @@
    "brand": "Easymer",
    "device": "X6Pro",
    "model": "X6Pro"
+  }
+ ],
+ "X6TPro_E": [
+  {
+   "brand": "Easymer",
+   "device": "X6TPro",
+   "model": "X6TPro"
   }
  ],
  "X6TPro_US": [
@@ -109301,6 +109322,13 @@
   }
  ],
  "TabT10_EEA": [
+  {
+   "brand": "HUIHUANG",
+   "device": "TabT10",
+   "model": "TabT10"
+  }
+ ],
+ "TabT10_US": [
   {
    "brand": "HUIHUANG",
    "device": "TabT10",
@@ -242817,6 +242845,13 @@
    "model": "P10_D"
   }
  ],
+ "P10_F_EEA": [
+  {
+   "brand": "SVITOO",
+   "device": "P10_F",
+   "model": "P10_F"
+  }
+ ],
  "P10_T1": [
   {
    "brand": "SVITOO",
@@ -292006,6 +292041,13 @@
    "model": "TVPLUS BOX"
   }
  ],
+ "ZT5232": [
+  {
+   "brand": "TVPLUS",
+   "device": "TC_B866V6N2",
+   "model": "ZT5232"
+  }
+ ],
  "HS65-5G": [
   {
    "brand": "TVS-E",
@@ -301323,6 +301365,13 @@
    "model": "TREND_T4"
   }
  ],
+ "Trend Prime 200": [
+  {
+   "brand": "Trend Mobile",
+   "device": "Trend_Prime_200",
+   "model": "Trend Prime 200"
+  }
+ ],
  "Trend_Lite_08": [
   {
    "brand": "Trend Mobile",
@@ -309458,6 +309507,13 @@
    "brand": "Veidoo",
    "device": "Veidoo_S50_Pro",
    "model": "Veidoo_S50_Pro"
+  }
+ ],
+ "Veidoo_S60_Pro": [
+  {
+   "brand": "Veidoo",
+   "device": "Veidoo_S60_Pro",
+   "model": "Veidoo_S60_Pro"
   }
  ],
  "Veld Board": [
@@ -327599,6 +327655,13 @@
    "brand": "Xtratech",
    "device": "X10MT87",
    "model": "X10MT87"
+  }
+ ],
+ "X11MK16": [
+  {
+   "brand": "Xtratech",
+   "device": "X11MK16",
+   "model": "X11MK16"
   }
  ],
  "X739Q": [

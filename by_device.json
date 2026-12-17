@@ -11497,6 +11497,11 @@
    "brand": "AT&T",
    "name": "AT&T Motivate® Pro 2 5G",
    "model": "SN512A"
+  },
+  {
+   "brand": "Attila",
+   "name": "SN512A_RC",
+   "model": "SN512A"
   }
  ],
  "SN509A": [
@@ -77283,6 +77288,13 @@
    "model": "Digit Sonic Pro"
   }
  ],
+ "Sonic_Lite_S": [
+  {
+   "brand": "Digit",
+   "name": "Sonic_Pro_TR",
+   "model": "Digit Sonic Pro"
+  }
+ ],
  "Tab2": [
   {
    "brand": "Digit",
@@ -85931,6 +85943,11 @@
   }
  ],
  "X6TPro": [
+  {
+   "brand": "Easymer",
+   "name": "X6TPro_E",
+   "model": "X6TPro"
+  },
   {
    "brand": "Easymer",
    "name": "X6TPro_US",
@@ -110381,6 +110398,11 @@
   {
    "brand": "HUIHUANG",
    "name": "TabT10_EEA",
+   "model": "TabT10"
+  },
+  {
+   "brand": "HUIHUANG",
+   "name": "TabT10_US",
    "model": "TabT10"
   }
  ],
@@ -242383,6 +242405,13 @@
    "model": "P10_D"
   }
  ],
+ "P10_F": [
+  {
+   "brand": "SVITOO",
+   "name": "P10_F_EEA",
+   "model": "P10_F"
+  }
+ ],
  "P10_T1": [
   {
    "brand": "SVITOO",
@@ -292629,6 +292658,13 @@
    "model": "HP5432"
   }
  ],
+ "TC_B866V6N2": [
+  {
+   "brand": "TVPLUS",
+   "name": "ZT5232",
+   "model": "ZT5232"
+  }
+ ],
  "tvse_hs65_5g": [
   {
    "brand": "TVS-E",
@@ -301887,6 +301923,13 @@
    "model": "TREND_T4"
   }
  ],
+ "Trend_Prime_200": [
+  {
+   "brand": "Trend Mobile",
+   "name": "Trend Prime 200",
+   "model": "Trend Prime 200"
+  }
+ ],
  "Trend_Lite_08": [
   {
    "brand": "Trend Mobile",
@@ -309383,6 +309426,13 @@
    "brand": "Veidoo",
    "name": "Veidoo_S50_Pro",
    "model": "Veidoo_S50_Pro"
+  }
+ ],
+ "Veidoo_S60_Pro": [
+  {
+   "brand": "Veidoo",
+   "name": "Veidoo_S60_Pro",
+   "model": "Veidoo_S60_Pro"
   }
  ],
  "Veld_Board": [
@@ -326764,6 +326814,13 @@
    "brand": "Xtratech",
    "name": "X10MT87",
    "model": "X10MT87"
+  }
+ ],
+ "X11MK16": [
+  {
+   "brand": "Xtratech",
+   "name": "X11MK16",
+   "model": "X11MK16"
   }
  ],
  "bnd8163_tb_n": [

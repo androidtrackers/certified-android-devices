@@ -16532,6 +16532,11 @@
    "model": "S25"
   },
   {
+   "device": "SN512A",
+   "name": "SN512A_RC",
+   "model": "SN512A"
+  },
+  {
    "device": "WTATTRW2",
    "name": "WTATTRW2",
    "model": "WTATTRW2"
@@ -45455,6 +45460,11 @@
    "model": "Digit Sonic Pro"
   },
   {
+   "device": "Sonic_Lite_S",
+   "name": "Sonic_Pro_TR",
+   "model": "Digit Sonic Pro"
+  },
+  {
    "device": "Tab2",
    "name": "Tab2",
    "model": "Tab2"
@@ -52016,6 +52026,11 @@
    "device": "X6Pro",
    "name": "X6Pro_EEA",
    "model": "X6Pro"
+  },
+  {
+   "device": "X6TPro",
+   "name": "X6TPro_E",
+   "model": "X6TPro"
   },
   {
    "device": "X6TPro",
@@ -71931,6 +71946,11 @@
   {
    "device": "TabT10",
    "name": "TabT10_EEA",
+   "model": "TabT10"
+  },
+  {
+   "device": "TabT10",
+   "name": "TabT10_US",
    "model": "TabT10"
   },
   {
@@ -186585,6 +186605,11 @@
    "model": "P10_D"
   },
   {
+   "device": "P10_F",
+   "name": "P10_F_EEA",
+   "model": "P10_F"
+  },
+  {
    "device": "P10_T1",
    "name": "P10_T1",
    "model": "P10_T"
@@ -230542,6 +230567,11 @@
    "device": "HP44H",
    "name": "TVPLUS BOX",
    "model": "TVPLUS BOX"
+  },
+  {
+   "device": "TC_B866V6N2",
+   "name": "ZT5232",
+   "model": "ZT5232"
   }
  ],
  "TVS-E": [
@@ -238483,6 +238513,11 @@
    "model": "TREND_T4"
   },
   {
+   "device": "Trend_Prime_200",
+   "name": "Trend Prime 200",
+   "model": "Trend Prime 200"
+  },
+  {
    "device": "Trend_Lite_08",
    "name": "Trend_Lite_08",
    "model": "Trend Lite 08"
@@ -245570,6 +245605,11 @@
    "device": "Veidoo_S50_Pro",
    "name": "Veidoo_S50_Pro",
    "model": "Veidoo_S50_Pro"
+  },
+  {
+   "device": "Veidoo_S60_Pro",
+   "name": "Veidoo_S60_Pro",
+   "model": "Veidoo_S60_Pro"
   }
  ],
  "Veira": [
@@ -260918,6 +260958,11 @@
    "device": "X10MT87",
    "name": "X10MT87",
    "model": "X10MT87"
+  },
+  {
+   "device": "X11MK16",
+   "name": "X11MK16",
+   "model": "X11MK16"
   },
   {
    "device": "bnd8163_tb_n",

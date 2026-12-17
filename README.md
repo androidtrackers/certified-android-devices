@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-16
+Last sync is 2026-12-17
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -3196,6 +3196,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Atria Convergence Technologies|ACT|B860H_V1|B860H|
 |Attila|Magic_1|Magic_1|Magic_1|
 |Attila|S25|S25|S25|
+|Attila|SN512A_RC|SN512A|SN512A|
 |Attila|WTATTRW2|WTATTRW2|WTATTRW2|
 |Auchan|AUCHAN|Q7T9INK|Q7T9INK|
 |Auchan|LI12210IN|LI12210IN|LI12210IN|
@@ -8767,6 +8768,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Digit|Sonic_One|Sonic_One|Sonic One|
 |Digit|Sonic_Pro|Sonic_pro|Digit Sonic Pro|
 |Digit|Sonic_Pro_PK|Sonic_pro|Digit Sonic Pro|
+|Digit|Sonic_Pro_TR|Sonic_Lite_S|Digit Sonic Pro|
 |Digit|Tab2|Tab2|Tab2|
 |Digit|Titan_5G|Titan_5G|Titan 5G|
 |DigitEdge|Pad12_pro|Pad12_pro|Pad12_pro|
@@ -10030,6 +10032,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Easymer|X6|X6|X6|
 |Easymer|X6Pro|X6Pro|X6Pro|
 |Easymer|X6Pro_EEA|X6Pro|X6Pro|
+|Easymer|X6TPro_E|X6TPro|X6TPro|
 |Easymer|X6TPro_US|X6TPro|X6TPro|
 |Easymer|X6_EEA|X6|X6|
 |Echo Mobiles|ECHO_HOLI|HOLI|ECHO_HOLI|
@@ -13858,6 +13861,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |HUIHUANG|T3L2_EEA|T3L2|T3L2|
 |HUIHUANG|TabT10|TabT10|TabT10|
 |HUIHUANG|TabT10_EEA|TabT10|TabT10|
+|HUIHUANG|TabT10_US|TabT10|TabT10|
 |HUIHUANG|X10S|X10S|X10S|
 |HUIHUANG|X10S|X10S|X11|
 |HUIHUANG|X11_US|X11|X11|
@@ -36203,6 +36207,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |SVITOO|P10_D_EEA|P10_D|P10_D|
 |SVITOO|P10_D_ROW|P10_D|P10_D|
 |SVITOO|P10_D_US|P10_D|P10_D|
+|SVITOO|P10_F_EEA|P10_F|P10_F|
 |SVITOO|P10_T1|P10_T1|P10_T|
 |SVITOO|P10_T1_EEA|P10_T1|P10_T|
 |SVITOO|P10_T1_US|P10_T1|P10_T|
@@ -44870,6 +44875,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |TVPLUS|TV PLUS 4K BOX|DV6069Y_TVPLUS|TV PLUS 4K BOX|
 |TVPLUS|TVPLUS|HP4CD-TVplus|HP5432|
 |TVPLUS|TVPLUS BOX|HP44H|TVPLUS BOX|
+|TVPLUS|ZT5232|TC_B866V6N2|ZT5232|
 |TVS-E|HS65-5G|tvse_hs65_5g|TVSE-HS65-5G|
 |TVT VIET NAM|TVT-T10|TVT-T10|TVT-T10|
 |TVT(A)|TVT-T108|TVT-T108|TVT-T108|
@@ -46407,6 +46413,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Trend Mobile|Prime_100|Prime_100|Prime 100|
 |Trend Mobile|T5|T5|T5|
 |Trend Mobile|TREND_T4|TREND_T4|TREND_T4|
+|Trend Mobile|Trend Prime 200|Trend_Prime_200|Trend Prime 200|
 |Trend Mobile|Trend_Lite_08|Trend_Lite_08|Trend Lite 08|
 |Trend Mobile|Trend_Lite_08_s|Trend_Lite_08_s|Trend Lite 08 s|
 |Trend Solar|TS-X|TRENDPHONE2_0|TS-X|
@@ -47762,6 +47769,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Veidoo|Veidoo_S30|Veidoo_S30|Veidoo S30|
 |Veidoo|Veidoo_S40_Pro|Veidoo_S40_Pro|Veidoo_S40_Pro|
 |Veidoo|Veidoo_S50_Pro|Veidoo_S50_Pro|Veidoo_S50_Pro|
+|Veidoo|Veidoo_S60_Pro|Veidoo_S60_Pro|Veidoo_S60_Pro|
 |Veira|Smart TV|alimos|AI PONT|
 |Veira|Smart TV|dangni|AI PONT|
 |Veld|Veld Board|Veld_Board|SXX01G|
@@ -50750,6 +50758,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Xtratech|South America|Ecuador|patrick|
 |Xtratech|X10MT16|X10MT16|X10MT16|
 |Xtratech|X10MT87|X10MT87|X10MT87|
+|Xtratech|X11MK16|X11MK16|X11MK16|
 |Xtratech|X739Q|bnd8163_tb_n|X739Q|
 |Xtratech|X8MT16|X8MT16|X8MT16|
 |Xtratech|X8MT87|X8MT87|X8MT87|
