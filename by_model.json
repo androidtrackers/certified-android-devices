@@ -6124,6 +6124,13 @@
    "device": "D136_EEA"
   }
  ],
+ "M162-EEA": [
+  {
+   "brand": "ANTIOXID",
+   "name": "M162-EEA",
+   "device": "M162-EEA"
+  }
+ ],
  "M903-EEA": [
   {
    "brand": "ANTIOXID",
@@ -6941,6 +6948,11 @@
    "brand": "Pritom",
    "name": "M10_001US",
    "device": "M10_001US"
+  },
+  {
+   "brand": "Pritom",
+   "name": "M10_003EEA",
+   "device": "M10_003EEA"
   },
   {
    "brand": "Pritom",
@@ -18410,6 +18422,13 @@
    "brand": "Alcor",
    "name": "Comet_O118LR",
    "device": "Comet_O118LR"
+  }
+ ],
+ "AI_789": [
+  {
+   "brand": "Aldo Mobile",
+   "name": "AI_789",
+   "device": "AI_789"
   }
  ],
  "S12": [
@@ -79167,6 +79186,11 @@
   },
   {
    "brand": "Easymer",
+   "name": "X6TPro_G",
+   "device": "X6TPro"
+  },
+  {
+   "brand": "Easymer",
    "name": "X6TPro_US",
    "device": "X6TPro"
   }
@@ -132439,6 +132463,13 @@
    "device": "IRA_BHARATAB_1021"
   }
  ],
+ "IRA T1021": [
+  {
+   "brand": "IRA (explore more)",
+   "name": "IRA-T1021",
+   "device": "IRA-T1021"
+  }
+ ],
  "IRA801": [
   {
    "brand": "IRA (explore more)",
@@ -132811,6 +132842,13 @@
    "device": "TM08F6W74"
   }
  ],
+ "TM08G1Q74": [
+  {
+   "brand": "IRIS_OHYAMA",
+   "name": "TM08G1Q74",
+   "device": "TM08G1Q74"
+  }
+ ],
  "TM101": [
   {
    "brand": "IRIS_OHYAMA",
@@ -132835,6 +132873,13 @@
    "brand": "IRIS_OHYAMA",
    "name": "TM103",
    "device": "TM103"
+  }
+ ],
+ "TM10G1Q74": [
+  {
+   "brand": "IRIS_OHYAMA",
+   "name": "TM10G1Q74",
+   "device": "TM10G1Q74"
   }
  ],
  "TM11F6W74": [
@@ -241473,6 +241518,13 @@
    "brand": "Ruio",
    "name": "S6709M",
    "device": "S6709M"
+  }
+ ],
+ "S6711R": [
+  {
+   "brand": "Ruio",
+   "name": "S6711R",
+   "device": "S6711R"
   }
  ],
  "S6712": [
@@ -364507,6 +364559,11 @@
   {
    "brand": "verifone",
    "name": "vg102",
+   "device": "VG102"
+  },
+  {
+   "brand": "verifone",
+   "name": "vg102_us",
    "device": "VG102"
   }
  ],

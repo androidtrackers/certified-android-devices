@@ -1885,6 +1885,11 @@
  ],
  "ANTIOXID": [
   {
+   "device": "M162-EEA",
+   "name": "M162-EEA",
+   "model": "M162-EEA"
+  },
+  {
    "device": "M903-EEA",
    "name": "M903-EEA",
    "model": "M903-EEA"
@@ -8116,6 +8121,11 @@
   }
  ],
  "Aldo Mobile": [
+  {
+   "device": "AI_789",
+   "name": "AI_789",
+   "model": "AI_789"
+  },
   {
    "device": "S12",
    "name": "S12",
@@ -52034,6 +52044,11 @@
   },
   {
    "device": "X6TPro",
+   "name": "X6TPro_G",
+   "model": "X6TPro"
+  },
+  {
+   "device": "X6TPro",
    "name": "X6TPro_US",
    "model": "X6TPro"
   },
@@ -92949,6 +92964,11 @@
    "model": "IRA_BHARATAB_1021"
   },
   {
+   "device": "IRA-T1021",
+   "name": "IRA-T1021",
+   "model": "IRA T1021"
+  },
+  {
    "device": "IRA801",
    "name": "IRA801",
    "model": "IRA801"
@@ -93238,6 +93258,11 @@
    "model": "TM08F6W74"
   },
   {
+   "device": "TM08G1Q74",
+   "name": "TM08G1Q74",
+   "model": "TM08G1Q74"
+  },
+  {
    "device": "Odin",
    "name": "TM101",
    "model": "TM101"
@@ -93256,6 +93281,11 @@
    "device": "TM103",
    "name": "TM103",
    "model": "TM103M4"
+  },
+  {
+   "device": "TM10G1Q74",
+   "name": "TM10G1Q74",
+   "model": "TM10G1Q74"
   },
   {
    "device": "TM11F6W74",
@@ -173098,6 +173128,11 @@
    "model": "M10"
   },
   {
+   "device": "M10_003EEA",
+   "name": "M10_003EEA",
+   "model": "M10"
+  },
+  {
    "device": "M10_003US",
    "name": "M10_003US",
    "model": "M10"
@@ -182551,6 +182586,11 @@
    "device": "S6709M",
    "name": "S6709M",
    "model": "S6709M"
+  },
+  {
+   "device": "S6711R",
+   "name": "S6711R",
+   "model": "S6711R"
   },
   {
    "device": "S6712",
@@ -282034,6 +282074,11 @@
   {
    "device": "VG102",
    "name": "vg102",
+   "model": "VG102"
+  },
+  {
+   "device": "VG102",
+   "name": "vg102_us",
    "model": "VG102"
   }
  ],

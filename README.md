@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-17
+Last sync is 2026-12-18
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -351,6 +351,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |ANTEMPE|D115_EEA|D115_EEA|D115_EEA|
 |ANTEMPER|D106_EEA|D106_EEA|D106_EEA|
 |ANTEMPER|D136_EEA|D136_EEA|D136_EEA|
+|ANTIOXID|M162-EEA|M162-EEA|M162-EEA|
 |ANTIOXID|M903-EEA|M903-EEA|M903-EEA|
 |ANXONIT|AnPad_U2|AnPad_U2|AnPad_U2|
 |AOC|A110_E|A110_E|A110_E|
@@ -1547,6 +1548,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Alcor|Alcor|Zest_Q108I|Zest_Q108I|
 |Alcor|Alcor|Zest_Q708I|Zest_Q708I|
 |Alcor|Comet_O118LR|Comet_O118LR|Comet_O118LR|
+|Aldo Mobile|AI_789|AI_789|AI_789|
 |Aldo Mobile|S12|S12|S12|
 |Aldo Mobile|T10S|T10S|T10S|
 |Aldo Mobile|T7Q-4G|T7Q-4G|T7Q-4G|
@@ -10033,6 +10035,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Easymer|X6Pro|X6Pro|X6Pro|
 |Easymer|X6Pro_EEA|X6Pro|X6Pro|
 |Easymer|X6TPro_E|X6TPro|X6TPro|
+|Easymer|X6TPro_G|X6TPro|X6TPro|
 |Easymer|X6TPro_US|X6TPro|X6TPro|
 |Easymer|X6_EEA|X6|X6|
 |Echo Mobiles|ECHO_HOLI|HOLI|ECHO_HOLI|
@@ -18003,6 +18006,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |IQU_GROUP|SMARTEasy_Q50|SMARTEasy_Q50|SMARTEasy_Q50|
 |IQU_GROUP|SMARTEasy_Q60|SMARTEasy_Q60|SMARTEasy_Q60|
 |IRA (explore more)|IRA explore more|IRA_BHARATAB_1021|IRA_BHARATAB_1021|
+|IRA (explore more)|IRA-T1021|IRA-T1021|IRA T1021|
 |IRA (explore more)|IRA801|IRA801|IRA801|
 |IRA (explore more)|IRABIO|IRABIO|IRABIO|
 |IRA (explore more)|IRADUO_PRO|IRA_DUO_PRO|IRA_DUO_PRO|
@@ -18060,10 +18064,12 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |IRIS_OHYAMA|TM083|TM083|TM083M4|
 |IRIS_OHYAMA|TM08E2W74|TM08E2W74|TM08E2W74|
 |IRIS_OHYAMA|TM08F6W74|TM08F6W74|TM08F6W74|
+|IRIS_OHYAMA|TM08G1Q74|TM08G1Q74|TM08G1Q74|
 |IRIS_OHYAMA|TM101|Odin|TM101|
 |IRIS_OHYAMA|TM101|Odin2|TM101|
 |IRIS_OHYAMA|TM102|TM102|TM102M4|
 |IRIS_OHYAMA|TM103|TM103|TM103M4|
+|IRIS_OHYAMA|TM10G1Q74|TM10G1Q74|TM10G1Q74|
 |IRIS_OHYAMA|TM11F6W74|TM11F6W74|TM11F6W74|
 |IRIS_OHYAMA|TM11F7W74|TM11F7W74|TM11F7W74|
 |IRIS_OHYAMA|TM12E2W74|TM12E2W74|TM12E2W74|
@@ -33620,6 +33626,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Pritom|M10-EEA|M10-EEA|M10-EEA|
 |Pritom|M10_001EEA|M10_001EEA|M10|
 |Pritom|M10_001US|M10_001US|M10|
+|Pritom|M10_003EEA|M10_003EEA|M10|
 |Pritom|M10_003US|M10_003US|M10|
 |Pritom|M10_A01_EEA|M10_A01_EEA|M10|
 |Pritom|M10_A02_EEA|M10_A02_EEA|TAB 10 MAX|
@@ -35445,6 +35452,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Ruio|S6605|S6712|S6605|
 |Ruio|S6705|S6705|S6705|
 |Ruio|S6709M|S6709M|S6709M|
+|Ruio|S6711R|S6711R|S6711R|
 |Ruio|S6712|S6712|S6712|
 |Ruio|S6901|S6901|S6901|
 |Ruio|Smart One|ZIP_PLUS|RS2613|
@@ -54849,6 +54857,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |verifone|IX90_CQA1103_EEA|IX90_CQA1103_EEA|IX90_CQA1103_EEA|
 |verifone|VG1|VG100|VG100|
 |verifone|vg102|VG102|VG102|
+|verifone|vg102_us|VG102|VG102|
 |videocon|Delite 11|V503630|V503630|
 |videocon|Krypton 22+|V505024|V505024|
 |videocon|Metal Pro 1|V505820|V505820|
