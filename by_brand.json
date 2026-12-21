@@ -36184,6 +36184,11 @@
    "model": "QTAB_PLUS_LTE"
   },
   {
+   "device": "QTAB_PLUS_LTEb",
+   "name": "QTAB_PLUS_LTEb",
+   "model": "QTAB_PLUS_LTEb"
+  },
+  {
    "device": "QTab10_LTE",
    "name": "QTab10.1_LTE",
    "model": "QTab10_LTE"
@@ -52051,6 +52056,16 @@
    "device": "X6TPro",
    "name": "X6TPro_US",
    "model": "X6TPro"
+  },
+  {
+   "device": "X6T",
+   "name": "X6T_E",
+   "model": "X6T"
+  },
+  {
+   "device": "X6T",
+   "name": "X6T_G",
+   "model": "X6T"
   },
   {
    "device": "X6",
@@ -158450,9 +158465,19 @@
    "model": "PYK110"
   },
   {
+   "device": "OP66D1L1",
+   "name": "Reno17 F 5G",
+   "model": "CPH3013"
+  },
+  {
    "device": "OP669FL1",
    "name": "Reno17 Pro",
    "model": "PND110"
+  },
+  {
+   "device": "OP66D1L1",
+   "name": "Reno17c 5G",
+   "model": "CPH3013"
   },
   {
    "device": "OP4B65L1",
@@ -186647,6 +186672,11 @@
   {
    "device": "P10_F",
    "name": "P10_F_EEA",
+   "model": "P10_F"
+  },
+  {
+   "device": "P10_F",
+   "name": "P10_F_ROW",
    "model": "P10_F"
   },
   {
@@ -243789,6 +243819,13 @@
    "device": "rk3588_t",
    "name": "VECT-IFPD",
    "model": "UIT"
+  }
+ ],
+ "VELVDIVA": [
+  {
+   "device": "M908-EEA",
+   "name": "M908-EEA",
+   "model": "M908-EEA"
   }
  ],
  "VENSTAR": [

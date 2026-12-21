@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-20
+Last sync is 2026-12-21
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -6976,6 +6976,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Compaq|QTAB8|QTAB8|QTAB8|
 |Compaq|QTAB_NOTE|QTAB_NOTE|QTAB_NOTE|
 |Compaq|QTAB_PLUS_LTE|QTAB_PLUS_LTE|QTAB_PLUS_LTE|
+|Compaq|QTAB_PLUS_LTEb|QTAB_PLUS_LTEb|QTAB_PLUS_LTEb|
 |Compaq|QTab10.1_LTE|QTab10_LTE|QTab10_LTE|
 |Compaq|QTab8|QTab8|QTab8|
 |Compaq|QTab8_LTE|QTab8_LTE|QTab8_LTE|
@@ -10037,6 +10038,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Easymer|X6TPro_E|X6TPro|X6TPro|
 |Easymer|X6TPro_G|X6TPro|X6TPro|
 |Easymer|X6TPro_US|X6TPro|X6TPro|
+|Easymer|X6T_E|X6T|X6T|
+|Easymer|X6T_G|X6T|X6T|
 |Easymer|X6_EEA|X6|X6|
 |Echo Mobiles|ECHO_HOLI|HOLI|ECHO_HOLI|
 |Echo Mobiles|FEELING|FEELING|FEELING|
@@ -30756,7 +30759,9 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Oppo|Reno16 Pro 5G|OP62FDL1|CPH2863|
 |Oppo|Reno16c 5G|OP62F3L1|CPH2859|
 |Oppo|Reno17|OP65AFL1|PYK110|
+|Oppo|Reno17 F 5G|OP66D1L1|CPH3013|
 |Oppo|Reno17 Pro|OP669FL1|PND110|
+|Oppo|Reno17c 5G|OP66D1L1|CPH3013|
 |Oppo|Reno2 Z|OP4B65L1|CPH1945|
 |Oppo|Reno2 Z|OP4B65L1|CPH1951|
 |Oppo|Reno2 Z 中国版|OP4A43|PCKM80|
@@ -36216,6 +36221,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |SVITOO|P10_D_ROW|P10_D|P10_D|
 |SVITOO|P10_D_US|P10_D|P10_D|
 |SVITOO|P10_F_EEA|P10_F|P10_F|
+|SVITOO|P10_F_ROW|P10_F|P10_F|
 |SVITOO|P10_T1|P10_T1|P10_T|
 |SVITOO|P10_T1_EEA|P10_T1|P10_T|
 |SVITOO|P10_T1_US|P10_T1|P10_T|
@@ -47427,6 +47433,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |VASOUN|TAB12_EEA|TAB12_EEA|L10|
 |VBox|XTi|DTP9539|XTi|
 |VECT|VECT-IFPD|rk3588_t|UIT|
+|VELVDIVA|M908-EEA|M908-EEA|M908-EEA|
 |VENSTAR|VENSTAR2050|VENSTAR2050|VENSTAR2050|
 |VERAIZON|V81|V81|V81|
 |VETOO|T4GB07|T4GB07|T4GB07|
