@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-21
+Last sync is 2026-12-22
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -3678,6 +3678,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |BMAX|I9_Plus_WLAN|I9_Plus_WLAN|I9_Plus|
 |BMAX|I9_Plus_WLAN_EEA|I9_Plus_WLAN_EEA|I9_Plus|
 |BMAX|I9_Plus_WiFi|I9_Plus_WiFi|I9_Plus_WiFi|
+|BMAX|I9_Plus_WiFi_EU|I9_Plus_WiFi|I9_Plus_WiFi|
 |BMAX|I9_Plus_WireFree|I9_Plus_WireFree|I9_Plus_WireFree|
 |BMAX|I9_Plus_WireFree_US|I9_Plus_WireFree_US|I9_Plus_WireFree|
 |BMAX|I9_Plus_Wlanonly|I9_Plus_Wlanonly|I9_Plus|
@@ -5769,6 +5770,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |CEPTER|CGWT16207P|CGWT16207P|CTITANULTRAX|
 |CEPTER|CTABERA101|CTABERA101|CTABERA101|
 |CEPTER|CTABERAV2|CTABERAV2|CTABERAV2|
+|CEPTER|CTABEVO146128|CTABEVO146128|CTABEVO146128|
 |CEPTER|CTABEVOP12|CTABEVOP12|CTABEVOP12|
 |CEPTER|CTABEVOS14|CTABEVOS14|CTABEVOS14|
 |CEPTER|CTABLOTUS11KB|CTABLOTUS11KB|CTABLOTUS11KB|
@@ -6986,6 +6988,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Compaq|Qtab 10.1 with keyboard|Qtab10|Qtab 10.1 with keyboard|
 |Compaq|Qtab10Plus|Qtab10Plus|Qtab10Plus|
 |Compaq|Qtab11|Qtab11|Qtab11|
+|Compaq|Qtab_87b|Qtab_87b|Qtab_87b|
 |Compaq|Qtab_Ultra|Qtab_Ultra|Qtab Ultra|
 |Compaq|South Africa|sepolia|COMPAQ GOOGLE TV|
 |Compaq|Venezuela|marina|COMPAQ SMART 4K TV|
@@ -10040,6 +10043,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Easymer|X6TPro_US|X6TPro|X6TPro|
 |Easymer|X6T_E|X6T|X6T|
 |Easymer|X6T_G|X6T|X6T|
+|Easymer|X6T_US|X6T|X6T|
 |Easymer|X6_EEA|X6|X6|
 |Echo Mobiles|ECHO_HOLI|HOLI|ECHO_HOLI|
 |Echo Mobiles|FEELING|FEELING|FEELING|
@@ -15692,6 +15696,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Horion|HORION|elliniko|4K SMART TV|
 |Horion|HORION|jagalchi|2K SMART TV|
 |Horion|Horion_K8M8A|K8M8A|K8M8A|
+|Horion|Horion_M8AUltra|M8AUltra|M8AUltra|
 |Horion|IFPD|65W72B|W72B|
 |Horion|K7A|K7A|K7A|
 |Horion|M6APro|M6APro|M6APro|
@@ -21222,6 +21227,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |LEGEND|J10PRO|J10PRO|J10PRO|
 |LEGEND|NEBULAE|NEBULAE|NEBULAE|
 |LEGEND|X701|LEGEND_X701|X701|
+|LENIX|LENIX 100|LENIX_Standard|GH6121|
 |LENIX|LENIX MAX|LENIX_MAX|H67A2|
 |LENIX|LENIX Pro|LENIX_100_Pro|H67M1|
 |LENIX|LENIX Pro|LENIX_Pro|LENIX Pro|
@@ -25223,6 +25229,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Majestic|TAB-746|TAB-746|TAB-746|
 |Majestic|TAB_711_4G|TAB_711_4G|TAB 711 4G|
 |Majestic|TAB_720_PLUS|TAB_720_PLUS|TAB 720 PLUS|
+|Majestic|TAB_724|TAB_724|TAB_724|
 |Majestic|TAB_811_4G|TAB_811_4G|TAB_811_4G|
 |Majestic|TAB_812_4G|TAB_812_4G|TAB_812_4G|
 |Majestic|TAB_814|TAB_814|TAB_814|
@@ -29202,6 +29209,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Nordalp|Nordalp-X21-Pro|Condor-Pro|NX21EE|
 |Nordalp|X6 Pro|raptor|X6 Pro|
 |Nordic|Funpad-10|Funpad-10|Funpad-10|
+|Nordic|Funpad_10_W|Funpad_10_W|Funpad_10_W|
 |NorthTech|NT-P70|NT-P70|NT-P70|
 |NorthTech|NT-S10|NT-S10|NT-S10|
 |Noryox|CommercialTerminal|CommercialTerminal|CommercialTerminal|
@@ -29510,6 +29518,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |ORCA|OR-50UX400S|samseong|AI PONT|
 |ORCA|ORCA 2K Android TV|lasalle|ORCA 2K Android TV|
 |ORCA|ORCA 4K Android TV|kenton|ORCA 4K Android TV|
+|ORCATAB|ORCATAB_WT1|ORCATAB_WT1|WT1|
 |ORCATAB|ORCATAB_WT1_WT1Pro|ORCATAB_WT1_WT1Pro|ORCATAB WT1_WT1 Pro|
 |ORCATAB|ORCATAB_WT1_WT1Pro|ORCATAB_WT1_WT1Pro|ORCATAB_WT1_WT1Pro|
 |ORCATAB|ORCATAB_WT3_Pro|ORCATAB_WT3_Pro|WT3 Pro|
@@ -30759,6 +30768,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Oppo|Reno16 Pro 5G|OP62FDL1|CPH2863|
 |Oppo|Reno16c 5G|OP62F3L1|CPH2859|
 |Oppo|Reno17|OP65AFL1|PYK110|
+|Oppo|Reno17 5G|OP6681L1|CPH2975|
 |Oppo|Reno17 F 5G|OP66D1L1|CPH3013|
 |Oppo|Reno17 Pro|OP669FL1|PND110|
 |Oppo|Reno17c 5G|OP66D1L1|CPH3013|
@@ -31539,6 +31549,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |PEICHENG|CP10SPro|CP10SPro|CP10_Pro|
 |PEICHENG|CP10S_Pro|CP10S_Pro|CP10S_Pro|
 |PEICHENG|CP10_ProK|CP10_ProK|CP10_Pro|
+|PEICHENG|CP20A_PRO|CP20A_PRO|CP20A_PRO|
 |PEICHENG|CP20SA|CP20SA|CP20|
 |PEICHENG|CP20TGOLD|CP20TGOLD|CP20_GOLD|
 |PEICHENG|CP20TGOLD_EEA|CP20TGOLD|CP20_GOLD|
@@ -36222,6 +36233,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |SVITOO|P10_D_US|P10_D|P10_D|
 |SVITOO|P10_F_EEA|P10_F|P10_F|
 |SVITOO|P10_F_ROW|P10_F|P10_F|
+|SVITOO|P10_F_USA|P10_F|P10_F|
 |SVITOO|P10_T1|P10_T1|P10_T|
 |SVITOO|P10_T1_EEA|P10_T1|P10_T|
 |SVITOO|P10_T1_US|P10_T1|P10_T|
@@ -48150,6 +48162,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Vgo Tel|i Smart|i_Smart|i_Smart|
 |ViMASS|VPhone_22|VPhone_22|VPhone 22|
 |ViMa-Tek|VM20|VM20|VM20|
+|Vialis|B866V2FIX|B866V6N1_Vialis|N9700|
 |Victurio|VI106|VI106|VI106|
 |Victurio|VI108|VI108|VI108|
 |Victurio|VI86|VI86|VI86|
@@ -53168,6 +53181,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Zinox|Zinox_Zirra_Pro_Tablet|Zinox_Zirra_Pro|Zinox_Zirra_Pro|
 |Zinox|Zpad-X8|Zpad-X8|Zpad-X8|
 |Zinox|Zpad-X8-PRO|Zpad-X8-PRO|Zpad-X8-PRO|
+|Zinwa|Q28_EEA|Q28|Q28|
 |Ziox|Astra Blaze|Astra_Blaze|Astra Blaze|
 |Ziox|Astra Curve 4G|Astra_Curve_4G|Astra Curve 4G|
 |Ziox|Astra Curve Pro|Astra_Curve_Pro|Astra Curve Pro|
@@ -54438,6 +54452,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |realme|RMX5366|RE6488|RMX5366|
 |realme|RMX5377|RE648B|RMX5377|
 |realme|RMX5388|RE60BA|RMX5388|
+|realme|RMX5399|RE67EF|RMX5399|
 |realme|RMX5555|RE6441L1|RMX5555|
 |realme|Smart TV|dangni|AI PONT|
 |realme|Smart TV|mateo|2K PA Smart TV|
@@ -54526,12 +54541,10 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |realme|realme 9i|RED8C1L1|RMX3492|
 |realme|realme 9i|RED8C1L1|RMX3493|
 |realme|realme 9i 5G|RE588DL1|RMX3612|
-|realme|realme C01|RE67EF|RMX5399|
 |realme|realme C100|RE646B|RMX5353|
 |realme|realme C100 5G|RE6478L1|RMX5258|
 |realme|realme C100d|RE6802|RMX5363|
 |realme|realme C100i|RE648B|RMX5377|
-|realme|realme C100i|RE67EF|RMX5399|
 |realme|realme C100x|RE6488|RMX5366|
 |realme|realme C11 2021|RMX3231|RMX3231|
 |realme|realme C15|RMX2180|RMX2180|

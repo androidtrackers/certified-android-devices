@@ -37267,6 +37267,13 @@
    "model": "I9_Plus_WiFi"
   }
  ],
+ "I9_Plus_WiFi_EU": [
+  {
+   "brand": "BMAX",
+   "device": "I9_Plus_WiFi",
+   "model": "I9_Plus_WiFi"
+  }
+ ],
  "I9_Plus_WireFree": [
   {
    "brand": "BMAX",
@@ -53529,6 +53536,13 @@
    "model": "CTABERAV2"
   }
  ],
+ "CTABEVO146128": [
+  {
+   "brand": "CEPTER",
+   "device": "CTABEVO146128",
+   "model": "CTABEVO146128"
+  }
+ ],
  "CTABEVOP12": [
   {
    "brand": "CEPTER",
@@ -62103,6 +62117,13 @@
    "brand": "Compaq",
    "device": "Qtab11",
    "model": "Qtab11"
+  }
+ ],
+ "Qtab_87b": [
+  {
+   "brand": "Compaq",
+   "device": "Qtab_87b",
+   "model": "Qtab_87b"
   }
  ],
  "Qtab_Ultra": [
@@ -84274,6 +84295,13 @@
   }
  ],
  "X6T_G": [
+  {
+   "brand": "Easymer",
+   "device": "X6T",
+   "model": "X6T"
+  }
+ ],
+ "X6T_US": [
   {
    "brand": "Easymer",
    "device": "X6T",
@@ -120811,6 +120839,13 @@
    "model": "K8M8A"
   }
  ],
+ "Horion_M8AUltra": [
+  {
+   "brand": "Horion",
+   "device": "M8AUltra",
+   "model": "M8AUltra"
+  }
+ ],
  "K7A": [
   {
    "brand": "Horion",
@@ -133808,6 +133843,11 @@
    "brand": "IZZI Telecom",
    "device": "B866V2FIX",
    "model": "B866V2FIX"
+  },
+  {
+   "brand": "Vialis",
+   "device": "B866V6N1_Vialis",
+   "model": "N9700"
   }
  ],
  "HP2714": [
@@ -152846,6 +152886,13 @@
    "brand": "Trifone",
    "device": "X701",
    "model": "X701"
+  }
+ ],
+ "LENIX 100": [
+  {
+   "brand": "LENIX",
+   "device": "LENIX_Standard",
+   "model": "GH6121"
   }
  ],
  "LENIX MAX": [
@@ -175795,6 +175842,13 @@
    "brand": "Majestic",
    "device": "TAB_720_PLUS",
    "model": "TAB 720 PLUS"
+  }
+ ],
+ "TAB_724": [
+  {
+   "brand": "Majestic",
+   "device": "TAB_724",
+   "model": "TAB_724"
   }
  ],
  "TAB_811_4G": [
@@ -199669,6 +199723,13 @@
    "model": "Funpad-10"
   }
  ],
+ "Funpad_10_W": [
+  {
+   "brand": "Nordic",
+   "device": "Funpad_10_W",
+   "model": "Funpad_10_W"
+  }
+ ],
  "NT-P70": [
   {
    "brand": "NorthTech",
@@ -201423,6 +201484,13 @@
    "brand": "ORCA",
    "device": "kenton",
    "model": "ORCA 4K Android TV"
+  }
+ ],
+ "ORCATAB_WT1": [
+  {
+   "brand": "ORCATAB",
+   "device": "ORCATAB_WT1",
+   "model": "WT1"
   }
  ],
  "ORCATAB_WT1_WT1Pro": [
@@ -208856,6 +208924,13 @@
    "model": "PYK110"
   }
  ],
+ "Reno17 5G": [
+  {
+   "brand": "Oppo",
+   "device": "OP6681L1",
+   "model": "CPH2975"
+  }
+ ],
  "Reno17 F 5G": [
   {
    "brand": "Oppo",
@@ -213827,6 +213902,13 @@
    "brand": "PEICHENG",
    "device": "CP10_ProK",
    "model": "CP10_Pro"
+  }
+ ],
+ "CP20A_PRO": [
+  {
+   "brand": "PEICHENG",
+   "device": "CP20A_PRO",
+   "model": "CP20A_PRO"
   }
  ],
  "CP20SA": [
@@ -242944,6 +243026,13 @@
   }
  ],
  "P10_F_ROW": [
+  {
+   "brand": "SVITOO",
+   "device": "P10_F",
+   "model": "P10_F"
+  }
+ ],
+ "P10_F_USA": [
   {
    "brand": "SVITOO",
    "device": "P10_F",
@@ -341065,6 +341154,13 @@
    "model": "Zpad-X8-PRO"
   }
  ],
+ "Q28_EEA": [
+  {
+   "brand": "Zinwa",
+   "device": "Q28",
+   "model": "Q28"
+  }
+ ],
  "Astra Blaze": [
   {
    "brand": "Ziox",
@@ -348702,6 +348798,13 @@
    "model": "RMX5388"
   }
  ],
+ "RMX5399": [
+  {
+   "brand": "realme",
+   "device": "RE67EF",
+   "model": "RMX5399"
+  }
+ ],
  "RMX5555": [
   {
    "brand": "realme",
@@ -349214,13 +349317,6 @@
    "model": "RMX3612"
   }
  ],
- "realme C01": [
-  {
-   "brand": "realme",
-   "device": "RE67EF",
-   "model": "RMX5399"
-  }
- ],
  "realme C100": [
   {
    "brand": "realme",
@@ -349247,11 +349343,6 @@
    "brand": "realme",
    "device": "RE648B",
    "model": "RMX5377"
-  },
-  {
-   "brand": "realme",
-   "device": "RE67EF",
-   "model": "RMX5399"
   }
  ],
  "realme C100x": [

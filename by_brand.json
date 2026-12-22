@@ -19066,6 +19066,11 @@
    "model": "I9_Plus_WiFi"
   },
   {
+   "device": "I9_Plus_WiFi",
+   "name": "I9_Plus_WiFi_EU",
+   "model": "I9_Plus_WiFi"
+  },
+  {
    "device": "I9_Plus_WireFree",
    "name": "I9_Plus_WireFree",
    "model": "I9_Plus_WireFree"
@@ -29827,6 +29832,11 @@
    "model": "CTABERAV2"
   },
   {
+   "device": "CTABEVO146128",
+   "name": "CTABEVO146128",
+   "model": "CTABEVO146128"
+  },
+  {
    "device": "CTABEVOP12",
    "name": "CTABEVOP12",
    "model": "CTABEVOP12"
@@ -36232,6 +36242,11 @@
    "device": "Qtab11",
    "name": "Qtab11",
    "model": "Qtab11"
+  },
+  {
+   "device": "Qtab_87b",
+   "name": "Qtab_87b",
+   "model": "Qtab_87b"
   },
   {
    "device": "Qtab_Ultra",
@@ -52065,6 +52080,11 @@
   {
    "device": "X6T",
    "name": "X6T_G",
+   "model": "X6T"
+  },
+  {
+   "device": "X6T",
+   "name": "X6T_US",
    "model": "X6T"
   },
   {
@@ -81252,6 +81272,11 @@
    "model": "K8M8A"
   },
   {
+   "device": "M8AUltra",
+   "name": "Horion_M8AUltra",
+   "model": "M8AUltra"
+  },
+  {
    "device": "65W72B",
    "name": "IFPD",
    "model": "W72B"
@@ -109574,6 +109599,11 @@
  ],
  "LENIX": [
   {
+   "device": "LENIX_Standard",
+   "name": "LENIX 100",
+   "model": "GH6121"
+  },
+  {
    "device": "LENIX_MAX",
    "name": "LENIX MAX",
    "model": "H67A2"
@@ -130007,6 +130037,11 @@
    "device": "TAB_720_PLUS",
    "name": "TAB_720_PLUS",
    "model": "TAB 720 PLUS"
+  },
+  {
+   "device": "TAB_724",
+   "name": "TAB_724",
+   "model": "TAB_724"
   },
   {
    "device": "TAB_811_4G",
@@ -150484,6 +150519,11 @@
    "device": "Funpad-10",
    "name": "Funpad-10",
    "model": "Funpad-10"
+  },
+  {
+   "device": "Funpad_10_W",
+   "name": "Funpad_10_W",
+   "model": "Funpad_10_W"
   }
  ],
  "NorthTech": [
@@ -152119,6 +152159,11 @@
   }
  ],
  "ORCATAB": [
+  {
+   "device": "ORCATAB_WT1",
+   "name": "ORCATAB_WT1",
+   "model": "WT1"
+  },
   {
    "device": "ORCATAB_WT1_WT1Pro",
    "name": "ORCATAB_WT1_WT1Pro",
@@ -158465,6 +158510,11 @@
    "model": "PYK110"
   },
   {
+   "device": "OP6681L1",
+   "name": "Reno17 5G",
+   "model": "CPH2975"
+  },
+  {
    "device": "OP66D1L1",
    "name": "Reno17 F 5G",
    "model": "CPH3013"
@@ -162439,6 +162489,11 @@
    "device": "CP10_ProK",
    "name": "CP10_ProK",
    "model": "CP10_Pro"
+  },
+  {
+   "device": "CP20A_PRO",
+   "name": "CP20A_PRO",
+   "model": "CP20A_PRO"
   },
   {
    "device": "CP20SA",
@@ -186677,6 +186732,11 @@
   {
    "device": "P10_F",
    "name": "P10_F_ROW",
+   "model": "P10_F"
+  },
+  {
+   "device": "P10_F",
+   "name": "P10_F_USA",
    "model": "P10_F"
   },
   {
@@ -247558,6 +247618,13 @@
    "model": "VM20"
   }
  ],
+ "Vialis": [
+  {
+   "device": "B866V6N1_Vialis",
+   "name": "B866V2FIX",
+   "model": "N9700"
+  }
+ ],
  "Victurio": [
   {
    "device": "VI106",
@@ -273198,6 +273265,13 @@
    "model": "Zpad-X8-PRO"
   }
  ],
+ "Zinwa": [
+  {
+   "device": "Q28",
+   "name": "Q28_EEA",
+   "model": "Q28"
+  }
+ ],
  "Ziox": [
   {
    "device": "Astra_Blaze",
@@ -279916,6 +279990,11 @@
    "model": "RMX5388"
   },
   {
+   "device": "RE67EF",
+   "name": "RMX5399",
+   "model": "RMX5399"
+  },
+  {
    "device": "RE6441L1",
    "name": "RMX5555",
    "model": "RMX5555"
@@ -280356,11 +280435,6 @@
    "model": "RMX3612"
   },
   {
-   "device": "RE67EF",
-   "name": "realme C01",
-   "model": "RMX5399"
-  },
-  {
    "device": "RE646B",
    "name": "realme C100",
    "model": "RMX5353"
@@ -280379,11 +280453,6 @@
    "device": "RE648B",
    "name": "realme C100i",
    "model": "RMX5377"
-  },
-  {
-   "device": "RE67EF",
-   "name": "realme C100i",
-   "model": "RMX5399"
   },
   {
    "device": "RE6488",
