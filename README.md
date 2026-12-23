@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-22
+Last sync is 2026-12-23
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -9531,6 +9531,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Dragontouch|Y88X__PLUS|Y88X__PLUS|Y88X__PLUS|
 |DreamMaker|DreamMaker|DPLAY|DPLAY|
 |DreamPos|LeoPos7_EEA|LeoPos7_EEA|DreamPos|
+|DreamSource|InteractiveFlatPanel|IF5075W76C|IF5075W76C|
 |Dreamax|DMX-ST7A|DMX-ST7A|DMX-ST7A|
 |Dreame|DREAME SMART 2KTV|beomil|DREAME SMART 2KTV|
 |Dreame|DREAME SMART 4KTV|anaheim|DREAME SMART 4KTV|
@@ -25243,6 +25244,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Majestic|TAB_918_PRO_4G|TAB_918_PRO_4G|TAB_918_PRO_4G|
 |Majestic|TAB_920_PLUS_4G|TAB_920_PLUS_4G|TAB_920_PLUS_4G|
 |Majestic|TAB_922_MAX|TAB_922_MAX|TAB 922 MAX|
+|Majestic|TAB_923_MAX|TAB_923_MAX|TAB_923_MAX|
 |Making Life Simple|Brace|iQM801|iQM801|
 |Making Life Simple|MLS Novel 3G|iQ181011N|iQ181011N|
 |Making Life Simple|MLS iQ1452aN|iQ1452aN|iQ1452aN|
@@ -30440,6 +30442,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Oppo|N5110|N5110|N5110|
 |Oppo|N5117|N5117|N5117|
 |Oppo|OPD2102A|OP5226L1|OPD2102A|
+|Oppo|OPD2603|OP692BL1|OPD2603|
 |Oppo|OPG02_jp_kdi|OP4F39L1|OPG02|
 |Oppo|OPPO A1 5G|OP561D|PHS110|
 |Oppo|OPPO A18|OP575DL1|CPH2591|
@@ -34771,6 +34774,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Redmi|REDMI Note 17 Pro 5G|iolite|2607DRA18T|
 |Redmi|REDMI Note 17 Pro Max 5G|brussels|2609FRA74G|
 |Redmi|REDMI Note 17 Pro Max 5G|brussels|2609FRA74I|
+|Redmi|REDMI Note 18|mist|M077CE|
+|Redmi|REDMI Note 18 Pro|zadar|M540BF|
 |Redmi|REDMI Pad 2|taiko|25040RP0AC|
 |Redmi|REDMI Pad 2 9.7|guitar|2603ARP14G|
 |Redmi|REDMI Pad 2 9.7 4G|erhu|2604ERP4DG|
@@ -46712,6 +46717,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |UTVbox|MGV2002_HK|MGV2002_HK|MGV2002_HK|
 |UWIN|Aquarius|Aquarius|Aquarius|
 |UWIN|Draco|Draco|Draco|
+|UXD(sz)|A5-O|A5-O|A5-O|
 |Ubiquiti|USS|grizzlies_telefi4wm|USS|
 |Ubiquiti|UVP|capri_ubq_telefi5|UVP|
 |Ubiquiti|UVP Executive|capri_ubq_telefi7|UVP Executive|
@@ -50317,6 +50323,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |XTRA|XT1|XT1|XT1|
 |XTRAGEN|XTCTR_201|RUGGED_TABLET|XTCTR_201|
 |XTRATECH_IGUANAPAD|X8MT16|X8MT16|X8MT16|
+|XTRIM PLAY|B866V2M-XTRIM|B866V2M-XTRIM|B866V2M-XTRIM|
 |XView|QUANTUM_Q10XPLUS|QUANTUM_Q10XPLUS|Quantum_Q10x+|
 |X_View|Protab10|Protab10|Protab10|
 |X_View|X_View_Q7|X_View_Q7|X_View_Q7|
@@ -54888,6 +54895,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |vivo|G5z|PD2531|V2531A|
 |vivo|PA2535|DPD2345|PA2455|
 |vivo|PA2535|DPD2345|PA2535|
+|vivo|Pad FE|VP2601|VP2601|
 |vivo|Pad SE 2s|DPD2424|PA2511|
 |vivo|Pad5|DPD2437|PA2553|
 |vivo|Pad6 Pro|DPD2540|PA2671|

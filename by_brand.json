@@ -49339,6 +49339,13 @@
    "model": "DreamPos"
   }
  ],
+ "DreamSource": [
+  {
+   "device": "IF5075W76C",
+   "name": "InteractiveFlatPanel",
+   "model": "IF5075W76C"
+  }
+ ],
  "Dreamax": [
   {
    "device": "DMX-ST7A",
@@ -130107,6 +130114,11 @@
    "device": "TAB_922_MAX",
    "name": "TAB_922_MAX",
    "model": "TAB 922 MAX"
+  },
+  {
+   "device": "TAB_923_MAX",
+   "name": "TAB_923_MAX",
+   "model": "TAB_923_MAX"
   }
  ],
  "Making Life Simple": [
@@ -156870,6 +156882,11 @@
    "model": "OPD2102A"
   },
   {
+   "device": "OP692BL1",
+   "name": "OPD2603",
+   "model": "OPD2603"
+  },
+  {
    "device": "OP4F39L1",
    "name": "OPG02_jp_kdi",
    "model": "OPG02"
@@ -179085,6 +179102,16 @@
    "device": "brussels",
    "name": "REDMI Note 17 Pro Max 5G",
    "model": "2609FRA74I"
+  },
+  {
+   "device": "mist",
+   "name": "REDMI Note 18",
+   "model": "M077CE"
+  },
+  {
+   "device": "zadar",
+   "name": "REDMI Note 18 Pro",
+   "model": "M540BF"
   },
   {
    "device": "taiko",
@@ -240120,6 +240147,13 @@
    "model": "Draco"
   }
  ],
+ "UXD(sz)": [
+  {
+   "device": "A5-O",
+   "name": "A5-O",
+   "model": "A5-O"
+  }
+ ],
  "Ubiquiti": [
   {
    "device": "grizzlies_telefi4wm",
@@ -258723,6 +258757,13 @@
    "device": "X8MT16",
    "name": "X8MT16",
    "model": "X8MT16"
+  }
+ ],
+ "XTRIM PLAY": [
+  {
+   "device": "B866V2M-XTRIM",
+   "name": "B866V2M-XTRIM",
+   "model": "B866V2M-XTRIM"
   }
  ],
  "XView": [
@@ -282240,6 +282281,11 @@
    "device": "DPD2345",
    "name": "PA2535",
    "model": "PA2535"
+  },
+  {
+   "device": "VP2601",
+   "name": "Pad FE",
+   "model": "VP2601"
   },
   {
    "device": "DPD2424",

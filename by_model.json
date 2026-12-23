@@ -75706,6 +75706,13 @@
    "device": "LeoPos7_EEA"
   }
  ],
+ "IF5075W76C": [
+  {
+   "brand": "DreamSource",
+   "name": "InteractiveFlatPanel",
+   "device": "IF5075W76C"
+  }
+ ],
  "DMX-ST7A": [
   {
    "brand": "Dreamax",
@@ -178659,6 +178666,13 @@
    "device": "TAB_922_MAX"
   }
  ],
+ "TAB_923_MAX": [
+  {
+   "brand": "Majestic",
+   "name": "TAB_923_MAX",
+   "device": "TAB_923_MAX"
+  }
+ ],
  "iQM801": [
   {
    "brand": "Making Life Simple",
@@ -211414,6 +211428,13 @@
    "device": "OP5226L1"
   }
  ],
+ "OPD2603": [
+  {
+   "brand": "Oppo",
+   "name": "OPD2603",
+   "device": "OP692BL1"
+  }
+ ],
  "OPG02": [
   {
    "brand": "Oppo",
@@ -237574,6 +237595,20 @@
    "brand": "Redmi",
    "name": "REDMI Note 17 Pro Max 5G",
    "device": "brussels"
+  }
+ ],
+ "M077CE": [
+  {
+   "brand": "Redmi",
+   "name": "REDMI Note 18",
+   "device": "mist"
+  }
+ ],
+ "M540BF": [
+  {
+   "brand": "Redmi",
+   "name": "REDMI Note 18 Pro",
+   "device": "zadar"
   }
  ],
  "25040RP0AC": [
@@ -314281,6 +314316,13 @@
    "device": "Draco"
   }
  ],
+ "A5-O": [
+  {
+   "brand": "UXD(sz)",
+   "name": "A5-O",
+   "device": "A5-O"
+  }
+ ],
  "USS": [
   {
    "brand": "Ubiquiti",
@@ -336421,6 +336463,13 @@
    "brand": "Xtratech",
    "name": "X8MT16",
    "device": "X8MT16"
+  }
+ ],
+ "B866V2M-XTRIM": [
+  {
+   "brand": "XTRIM PLAY",
+   "name": "B866V2M-XTRIM",
+   "device": "B866V2M-XTRIM"
   }
  ],
  "Quantum_Q10x+": [
@@ -364856,6 +364905,13 @@
    "brand": "vivo",
    "name": "PA2535",
    "device": "DPD2345"
+  }
+ ],
+ "VP2601": [
+  {
+   "brand": "vivo",
+   "name": "Pad FE",
+   "device": "VP2601"
   }
  ],
  "PA2553": [

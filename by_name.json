@@ -80568,6 +80568,13 @@
    "model": "DreamPos"
   }
  ],
+ "InteractiveFlatPanel": [
+  {
+   "brand": "DreamSource",
+   "device": "IF5075W76C",
+   "model": "IF5075W76C"
+  }
+ ],
  "DMX-ST7A": [
   {
    "brand": "Dreamax",
@@ -175942,6 +175949,13 @@
    "model": "TAB 922 MAX"
   }
  ],
+ "TAB_923_MAX": [
+  {
+   "brand": "Majestic",
+   "device": "TAB_923_MAX",
+   "model": "TAB_923_MAX"
+  }
+ ],
  "Brace": [
   {
    "brand": "Making Life Simple",
@@ -206808,6 +206822,13 @@
    "model": "OPD2102A"
   }
  ],
+ "OPD2603": [
+  {
+   "brand": "Oppo",
+   "device": "OP692BL1",
+   "model": "OPD2603"
+  }
+ ],
  "OPG02_jp_kdi": [
   {
    "brand": "Oppo",
@@ -234037,6 +234058,20 @@
    "brand": "Redmi",
    "device": "brussels",
    "model": "2609FRA74I"
+  }
+ ],
+ "REDMI Note 18": [
+  {
+   "brand": "Redmi",
+   "device": "mist",
+   "model": "M077CE"
+  }
+ ],
+ "REDMI Note 18 Pro": [
+  {
+   "brand": "Redmi",
+   "device": "zadar",
+   "model": "M540BF"
   }
  ],
  "REDMI Pad 2": [
@@ -303119,6 +303154,13 @@
    "model": "Draco"
   }
  ],
+ "A5-O": [
+  {
+   "brand": "UXD(sz)",
+   "device": "A5-O",
+   "model": "A5-O"
+  }
+ ],
  "USS": [
   {
    "brand": "Ubiquiti",
@@ -325236,6 +325278,13 @@
    "brand": "Xtratech",
    "device": "X8MT16",
    "model": "X8MT16"
+  }
+ ],
+ "B866V2M-XTRIM": [
+  {
+   "brand": "XTRIM PLAY",
+   "device": "B866V2M-XTRIM",
+   "model": "B866V2M-XTRIM"
   }
  ],
  "QUANTUM_Q10XPLUS": [
@@ -351436,6 +351485,13 @@
    "brand": "vivo",
    "device": "DPD2345",
    "model": "PA2535"
+  }
+ ],
+ "Pad FE": [
+  {
+   "brand": "vivo",
+   "device": "VP2601",
+   "model": "VP2601"
   }
  ],
  "Pad SE 2s": [
