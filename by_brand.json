@@ -945,6 +945,11 @@
    "device": "TP901",
    "name": "TP901",
    "model": "TP901"
+  },
+  {
+   "device": "X6B",
+   "name": "X6B_E",
+   "model": "X6B"
   }
  ],
  "AFRICELL": [
@@ -18418,6 +18423,11 @@
  ],
  "BIGWALNUT": [
   {
+   "device": "BIGWALNUT_B3",
+   "name": "BIGWALNUT_B3",
+   "model": "BIGWALNUT_B3"
+  },
+  {
    "device": "BIGWALNUT_B5",
    "name": "BIGWALNUT_B5",
    "model": "BIGWALNUT_B5"
@@ -29837,6 +29847,11 @@
    "model": "CTABEVO146128"
   },
   {
+   "device": "CTABEVO6128",
+   "name": "CTABEVO6128",
+   "model": "CTABEVO6128"
+  },
+  {
    "device": "CTABEVOP12",
    "name": "CTABEVOP12",
    "model": "CTABEVOP12"
@@ -35331,6 +35346,11 @@
    "model": "Impact_Lux_Display"
   },
   {
+   "device": "Clevertouch_Unify",
+   "name": "Interactive_Touchscreen_Display",
+   "model": "IFPD3576_Pro"
+  },
+  {
    "device": "rk3576_u",
    "name": "Pro-C",
    "model": "Pro_C_Display"
@@ -40779,6 +40799,11 @@
    "model": "E9-W"
   },
   {
+   "device": "E9_C",
+   "name": "E9_C",
+   "model": "E9_C"
+  },
+  {
    "device": "E9_E",
    "name": "E9_E",
    "model": "E9_E"
@@ -45475,6 +45500,11 @@
    "model": "Sonic Lite"
   },
   {
+   "device": "Sonic_Lite_S",
+   "name": "Sonic_Lite_EG",
+   "model": "Sonic Lite"
+  },
+  {
    "device": "Sonic_One",
    "name": "Sonic_One",
    "model": "Sonic One"
@@ -50020,6 +50050,21 @@
    "device": "K90",
    "name": "K90",
    "model": "K90"
+  },
+  {
+   "device": "R20",
+   "name": "R20_EEA",
+   "model": "R20"
+  },
+  {
+   "device": "R20",
+   "name": "R20_ROW",
+   "model": "R20"
+  },
+  {
+   "device": "R20",
+   "name": "R20_US",
+   "model": "R20"
   },
   {
    "device": "T60",
@@ -56189,6 +56234,11 @@
    "device": "C17_Lite",
    "name": "C17_Lite_EEA",
    "model": "C17 Lite"
+  },
+  {
+   "device": "C17",
+   "name": "C17_ROW",
+   "model": "C17"
   },
   {
    "device": "C17_X",
@@ -71916,6 +71966,11 @@
  ],
  "HUIHUANG": [
   {
+   "device": "C3017",
+   "name": "C3017_EEA",
+   "model": "C3017"
+  },
+  {
    "device": "C90",
    "name": "C90",
    "model": "C90"
@@ -74022,6 +74077,11 @@
    "device": "helio_65",
    "name": "helio_65",
    "model": "helio 65"
+  },
+  {
+   "device": "helio_VOLT_30",
+   "name": "helio_VOLT_30",
+   "model": "helio VOLT 30"
   }
  ],
  "HelloPro": [
@@ -79088,6 +79148,11 @@
    "device": "ALFA10MX",
    "name": "ALFA10MX",
    "model": "Alfa 11BT Lite"
+  },
+  {
+   "device": "ALFA10SP",
+   "name": "ALFA10SP",
+   "model": "ALFA10SP"
   },
   {
    "device": "ALFA10TB",
@@ -102958,6 +103023,16 @@
    "model": "101HZ1C"
   },
   {
+   "device": "1095EL1A",
+   "name": "1095EL1A",
+   "model": "1095EL1A"
+  },
+  {
+   "device": "1095EL1A",
+   "name": "1095EL1A_ROW",
+   "model": "1095EL1A"
+  },
+  {
    "device": "8HH1A",
    "name": "8HH1A",
    "model": "8HH1A"
@@ -116692,6 +116767,16 @@
    "device": "LI22",
    "name": "LI22",
    "model": "LI22"
+  },
+  {
+   "device": "LX18_Pro_Max",
+   "name": "LX18_Pro_Max",
+   "model": "LX18 Pro Max"
+  },
+  {
+   "device": "LX18_Pro_Max",
+   "name": "LX18_Pro_Max_BD",
+   "model": "LX18 Pro Max"
   }
  ],
  "LINSAY": [
@@ -124835,6 +124920,11 @@
    "model": "BRIGHT 20"
   },
   {
+   "device": "BRIGHT_20C",
+   "name": "BRIGHT_20C",
+   "model": "BRIGHT_20C"
+  },
+  {
    "device": "BRIGHT_3",
    "name": "BRIGHT_3",
    "model": "BRIGHT 3"
@@ -126862,6 +126952,13 @@
    "model": "Look3"
   }
  ],
+ "LoopDL": [
+  {
+   "device": "LoopPhone",
+   "name": "LoopPhone_EEA",
+   "model": "LoopPhone"
+  }
+ ],
  "Louis Vuitton": [
   {
    "device": "ling",
@@ -127168,6 +127265,16 @@
    "device": "M_HORSE_M",
    "name": "MHORSE M",
    "model": "M_HORSE_M"
+  },
+  {
+   "device": "M_18_ProMax",
+   "name": "M_18_ProMax",
+   "model": "M_18_ProMax"
+  },
+  {
+   "device": "M_18_ProMax",
+   "name": "M_18_ProMax_RU",
+   "model": "M_18_ProMax"
   },
   {
    "device": "M_HORSE_M26",
@@ -128551,6 +128658,11 @@
    "device": "TABM_P1095",
    "name": "TABM_P1095",
    "model": "TABM_P1095"
+  },
+  {
+   "device": "TABM_P86",
+   "name": "TABM_P86",
+   "model": "TABM_P86"
   },
   {
    "device": "TM4G_1006",
@@ -135642,6 +135754,11 @@
    "model": "MinttPoro"
   },
   {
+   "device": "Mintt_P10",
+   "name": "Mintt_P10",
+   "model": "Mintt_P10"
+  },
+  {
    "device": "Mintt_T11_SE",
    "name": "Mintt_T11_SE",
    "model": "Mintt T11 SE"
@@ -137773,6 +137890,16 @@
    "device": "GH6733_Pro",
    "name": "MTN",
    "model": "H6733 Pro"
+  },
+  {
+   "device": "H6033",
+   "name": "MTN Max 4G",
+   "model": "H6033"
+  },
+  {
+   "device": "GH67A1",
+   "name": "MTN Max Pro 5G",
+   "model": "H67A1"
   },
   {
    "device": "WM26",
@@ -147355,6 +147482,18 @@
    "model": "NW1"
   }
  ],
+ "NX(Dubai)": [
+  {
+   "device": "NX_NXE5001",
+   "name": "NXE5001",
+   "model": "GS6806"
+  },
+  {
+   "device": "NX_NXE5001",
+   "name": "NXE5001",
+   "model": "NXE5001"
+  }
+ ],
  "NYX Mobile": [
   {
    "device": "NYX_A1",
@@ -151636,6 +151775,11 @@
   {
    "device": "OK17ProMax4G",
    "name": "OK17ProMax4G",
+   "model": "OK17ProMax4G"
+  },
+  {
+   "device": "OK17ProMax4G",
+   "name": "OKS26Ultra-4G",
    "model": "OK17ProMax4G"
   }
  ],
@@ -163949,6 +164093,11 @@
    "model": "Infinity 8"
   },
   {
+   "device": "Maxtab-PLUS",
+   "name": "Maxtab-PLUS",
+   "model": "Maxtab_Plus"
+  },
+  {
    "device": "Proton_NitroX",
    "name": "NitroX",
    "model": "NitroX"
@@ -166390,6 +166539,13 @@
    "model": "SMY-17-M07R6"
   }
  ],
+ "PateplayLab": [
+  {
+   "device": "PatePhone01",
+   "name": "PatePhone_01_EEA",
+   "model": "PatePhone 01"
+  }
+ ],
  "Pavapro": [
   {
    "device": "Pavapro7bk",
@@ -167459,6 +167615,11 @@
    "device": "T7250",
    "name": "T7250",
    "model": "T7250"
+  },
+  {
+   "device": "T7280",
+   "name": "T7280",
+   "model": "T7280"
   },
   {
    "device": "T7305L",
@@ -172706,6 +172867,11 @@
    "model": "L1008"
   },
   {
+   "device": "L1009",
+   "name": "L1009",
+   "model": "L1009"
+  },
+  {
    "device": "L1108",
    "name": "L1108",
    "model": "P301_L1108"
@@ -176238,6 +176404,11 @@
    "device": "RAVOZ_A7_PRO",
    "name": "RAVOZ_A7_PRO",
    "model": "RAVOZ_A7_PRO"
+  },
+  {
+   "device": "C20",
+   "name": "RAVOZ_C20",
+   "model": "C20"
   },
   {
    "device": "RAVOZ_V2",
@@ -183367,6 +183538,11 @@
    "model": "Hot 100"
   },
   {
+   "device": "Hot_200G",
+   "name": "Hot_200G",
+   "model": "Hot 200"
+  },
+  {
    "device": "MATE_10",
    "name": "MATE_10",
    "model": "MATE 10"
@@ -183440,6 +183616,11 @@
    "device": "SEGO_NOTE_80",
    "name": "SEGO_NOTE_80",
    "model": "NOTE_80"
+  },
+  {
+   "device": "SEGO_Pixel",
+   "name": "SEGO_Pixel",
+   "model": "SEGO Pixel"
   },
   {
    "device": "S24",
@@ -184245,6 +184426,11 @@
    "device": "K13_EEA",
    "name": "K13_EEA",
    "model": "K13_EEA"
+  },
+  {
+   "device": "K13_U",
+   "name": "K13_U",
+   "model": "K13_U"
   },
   {
    "device": "K13_US",
@@ -230119,6 +230305,11 @@
    "model": "ZIDS_701"
   },
   {
+   "device": "ZIDS_701_EEA",
+   "name": "ZIDS_701_EEA",
+   "model": "ZIDS_701"
+  },
+  {
    "device": "ZIDS_701_US",
    "name": "ZIDS_701_US",
    "model": "ZIDS_701"
@@ -231639,6 +231830,11 @@
    "device": "Tech_Pad_A13",
    "name": "Tech_Pad_A13",
    "model": "Tech_Pad_A13"
+  },
+  {
+   "device": "Techview_S16PRO",
+   "name": "Techview_S16PRO",
+   "model": "S16PRO"
   },
   {
    "device": "Tab_80_LTE",
@@ -240568,6 +240764,11 @@
    "model": "Armor X17 Pro"
   },
   {
+   "device": "GQ3135TH2",
+   "name": "Armor X18",
+   "model": "Armor X18"
+  },
+  {
    "device": "Armor_X2",
    "name": "Armor X2",
    "model": "Armor_X2"
@@ -242736,6 +242937,11 @@
   }
  ],
  "Unihertz": [
+  {
+   "device": "A82",
+   "name": "AG-A82",
+   "model": "A82"
+  },
   {
    "device": "Atom",
    "name": "Atom",
@@ -273939,6 +274145,11 @@
    "model": "MAGNO R II"
   },
   {
+   "device": "MAGNO_S1",
+   "name": "MAGNO_S1",
+   "model": "MAGNO S"
+  },
+  {
    "device": "MAGNO_Z",
    "name": "MAGNO_Z",
    "model": "MAGNO Z"
@@ -275443,6 +275654,11 @@
    "device": "F11_V_US",
    "name": "F11_V_US",
    "model": "F11_V_US"
+  },
+  {
+   "device": "F12_C",
+   "name": "F12_C",
+   "model": "F12_C"
   },
   {
    "device": "F12_EEA",
@@ -279795,6 +280011,11 @@
    "device": "M90_MAX_US",
    "name": "M90_MAX_US",
    "model": "M90_MAX"
+  },
+  {
+   "device": "M90_US_B",
+   "name": "M90_US_B",
+   "model": "M90"
   },
   {
    "device": "S90_ROW_BND",
