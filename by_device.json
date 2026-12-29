@@ -7088,6 +7088,13 @@
    "model": "AT-M140"
   }
  ],
+ "thor3": [
+  {
+   "brand": "ALT.mive",
+   "name": "Style Folder 3",
+   "model": "AT-M160"
+  }
+ ],
  "AIEDLA": [
   {
    "brand": "ALTOP",
@@ -8541,6 +8548,11 @@
    "brand": "THEHAM",
    "name": "THEHAM",
    "model": "Smart UHD TV"
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Xiaomi 18 Pro",
+   "model": "2609BPN61G"
   },
   {
    "brand": "Xiaomi",
@@ -13182,6 +13194,13 @@
    "brand": "AZPEN",
    "name": "A780G1",
    "model": "A780G1"
+  }
+ ],
+ "A780G2": [
+  {
+   "brand": "AZPEN",
+   "name": "A780G2",
+   "model": "A780G"
   }
  ],
  "wing-ibt": [
@@ -20433,6 +20452,11 @@
    "brand": "Philips",
    "name": "PHILIPS",
    "model": "EcoTV Ultra"
+  },
+  {
+   "brand": "inclo",
+   "name": "INCLO",
+   "model": "INCLO SMART TV"
   }
  ],
  "Tr4995": [
@@ -49277,6 +49301,13 @@
    "model": "WAVE 3"
   }
  ],
+ "WAVE_5C": [
+  {
+   "brand": "Blackview",
+   "name": "WAVE 5C",
+   "model": "WAVE 5C"
+  }
+ ],
  "WAVE6C": [
   {
    "brand": "Blackview",
@@ -64564,6 +64595,13 @@
    "model": "Q6"
   }
  ],
+ "Q7_ROW": [
+  {
+   "brand": "Compaq",
+   "name": "Q7_ROW",
+   "model": "Q7"
+  }
+ ],
  "Compaq_QT10": [
   {
    "brand": "Compaq",
@@ -71056,12 +71094,29 @@
    "brand": "DARVEEN",
    "name": "RTC_M102",
    "model": "RTC_M102"
+  },
+  {
+   "brand": "DARVEEN",
+   "name": "RTC_M102_US",
+   "model": "RTC_M102"
+  }
+ ],
+ "RTC_M102_HD": [
+  {
+   "brand": "DARVEEN",
+   "name": "RTC_M102_ROW",
+   "model": "RTC_M102"
   }
  ],
  "RTC_M82": [
   {
    "brand": "DARVEEN",
    "name": "RTC_M82",
+   "model": "RTC_M82"
+  },
+  {
+   "brand": "DARVEEN",
+   "name": "RTC_M82_US",
    "model": "RTC_M82"
   }
  ],
@@ -81507,6 +81562,13 @@
   }
  ],
  "P5C": [
+  {
+   "brand": "Doogee",
+   "name": "U13",
+   "model": "U13"
+  }
+ ],
+ "P5C-2": [
   {
    "brand": "Doogee",
    "name": "U13",
@@ -177489,6 +177551,13 @@
    "model": "TAB_814"
   }
  ],
+ "TAB_824_PLUS": [
+  {
+   "brand": "Majestic",
+   "name": "TAB_824_PLUS",
+   "model": "TAB_824_PLUS"
+  }
+ ],
  "TAB_847_3G": [
   {
    "brand": "Majestic",
@@ -177843,6 +177912,13 @@
   {
    "brand": "MapleSystems",
    "name": "RT1310B",
+   "model": "RT1310B"
+  }
+ ],
+ "RT1310B_HD": [
+  {
+   "brand": "MapleSystems",
+   "name": "RT1310B_US",
    "model": "RT1310B"
   }
  ],
@@ -201757,6 +201833,13 @@
    "model": "A009P"
   }
  ],
+ "Mappy": [
+  {
+   "brand": "Nothing",
+   "name": "Nothing Phone (4c)",
+   "model": "A036"
+  }
+ ],
  "Galaxian": [
   {
    "brand": "Nothing",
@@ -203399,6 +203482,13 @@
    "brand": "ORBYS",
    "name": "F21",
    "model": "F21"
+  }
+ ],
+ "touch_serie_16": [
+  {
+   "brand": "ORBYS",
+   "name": "TS16",
+   "model": "TS16"
   }
  ],
  "Orca_Display_2": [
@@ -209590,6 +209680,13 @@
    "brand": "Oppo",
    "name": "Pad 5 Pro",
    "model": "OPD2512"
+  }
+ ],
+ "OP6932L1": [
+  {
+   "brand": "Oppo",
+   "name": "Pad 6",
+   "model": "OPD2620"
   }
  ],
  "OP692CL1": [
@@ -238930,6 +239027,13 @@
    "brand": "SEGO",
    "name": "Orbit O2",
    "model": "Orbit O2"
+  }
+ ],
+ "Orbit_O5": [
+  {
+   "brand": "SEGO",
+   "name": "Orbit O5",
+   "model": "Orbit O5"
   }
  ],
  "S24_Neo": [
@@ -301624,6 +301728,13 @@
    "model": "SK315"
   }
  ],
+ "SK321S": [
+  {
+   "brand": "Topwise",
+   "name": "SK321S",
+   "model": "SK321S"
+  }
+ ],
  "Torex8plus": [
   {
    "brand": "Torex",
@@ -307322,6 +307433,13 @@
    "model": "UNONU N63"
   }
  ],
+ "UL65": [
+  {
+   "brand": "Unonu",
+   "name": "UL65",
+   "model": "UL65"
+  }
+ ],
  "UN55L": [
   {
    "brand": "Unonu",
@@ -309594,6 +309712,20 @@
    "brand": "Vaxcare",
    "name": "VaxHub2",
    "model": "VaxHub2"
+  }
+ ],
+ "K11Pro": [
+  {
+   "brand": "Vcivik",
+   "name": "K11Pro",
+   "model": "K11Pro"
+  }
+ ],
+ "KT156MAX": [
+  {
+   "brand": "Vcivik",
+   "name": "KT156MAX",
+   "model": "KT156MAX"
   }
  ],
  "DV8519-Vectra": [
@@ -326670,6 +326802,16 @@
   }
  ],
  "madrid": [
+  {
+   "brand": "Xiaomi",
+   "name": "Xiaomi 18 Pro Max",
+   "model": "2611FPNFAG"
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Xiaomi 18 Pro Max",
+   "model": "2611FPNFAR"
+  },
   {
    "brand": "Xiaomi",
    "name": "Xiaomi 18 Pro Max",
@@ -350549,11 +350691,25 @@
    "model": "IX90_CQA1103_EEA"
   }
  ],
+ "vs102p": [
+  {
+   "brand": "verifone",
+   "name": "Softpos portable",
+   "model": "VS102-P"
+  }
+ ],
  "VG100": [
   {
    "brand": "verifone",
    "name": "VG1",
    "model": "VG100"
+  }
+ ],
+ "vs102m": [
+  {
+   "brand": "verifone",
+   "name": "Verifone Victa SoftPOS Mobile",
+   "model": "VS102-M"
   }
  ],
  "VG102": [
@@ -351660,6 +351816,13 @@
    "brand": "viwoods",
    "name": "T18A",
    "model": "T18A"
+  }
+ ],
+ "vtech_VKS_10": [
+  {
+   "brand": "vtech",
+   "name": "vtech VKS 10",
+   "model": "E940-3080-00"
   }
  ],
  "SEI730WP": [

@@ -1696,6 +1696,11 @@
    "device": "thor2",
    "name": "Style Folder 2",
    "model": "AT-M140"
+  },
+  {
+   "device": "thor3",
+   "name": "Style Folder 3",
+   "model": "AT-M160"
   }
  ],
  "ALTOP": [
@@ -3652,6 +3657,11 @@
    "device": "A780G1",
    "name": "A780G1",
    "model": "A780G1"
+  },
+  {
+   "device": "A780G2",
+   "name": "A780G2",
+   "model": "A780G"
   },
   {
    "device": "wing-ibt",
@@ -25295,6 +25305,11 @@
    "model": "WAVE 3"
   },
   {
+   "device": "WAVE_5C",
+   "name": "WAVE 5C",
+   "model": "WAVE 5C"
+  },
+  {
    "device": "WAVE6C",
    "name": "WAVE 6C",
    "model": "WAVE 6C"
@@ -36149,6 +36164,11 @@
    "model": "Q6"
   },
   {
+   "device": "Q7_ROW",
+   "name": "Q7_ROW",
+   "model": "Q7"
+  },
+  {
    "device": "Compaq_QT10",
    "name": "QT10",
    "model": "QT10"
@@ -40630,8 +40650,23 @@
    "model": "RTC_M102"
   },
   {
+   "device": "RTC_M102_HD",
+   "name": "RTC_M102_ROW",
+   "model": "RTC_M102"
+  },
+  {
+   "device": "RTC_M102",
+   "name": "RTC_M102_US",
+   "model": "RTC_M102"
+  },
+  {
    "device": "RTC_M82",
    "name": "RTC_M82",
+   "model": "RTC_M82"
+  },
+  {
+   "device": "RTC_M82",
+   "name": "RTC_M82_US",
    "model": "RTC_M82"
   }
  ],
@@ -48264,6 +48299,11 @@
   },
   {
    "device": "P5C",
+   "name": "U13",
+   "model": "U13"
+  },
+  {
+   "device": "P5C-2",
    "name": "U13",
    "model": "U13"
   },
@@ -130178,6 +130218,11 @@
    "model": "TAB_814"
   },
   {
+   "device": "TAB_824_PLUS",
+   "name": "TAB_824_PLUS",
+   "model": "TAB_824_PLUS"
+  },
+  {
    "device": "TAB_847_3G",
    "name": "TAB_847_3G",
    "model": "TAB_847_3G"
@@ -130467,6 +130512,11 @@
   {
    "device": "RT1310B",
    "name": "RT1310B",
+   "model": "RT1310B"
+  },
+  {
+   "device": "RT1310B_HD",
+   "name": "RT1310B_US",
    "model": "RT1310B"
   }
  ],
@@ -150770,6 +150820,11 @@
    "model": "A009P"
   },
   {
+   "device": "Mappy",
+   "name": "Nothing Phone (4c)",
+   "model": "A036"
+  },
+  {
    "device": "Galaxian",
    "name": "Phone (3a) Lite",
    "model": "A001T"
@@ -152280,6 +152335,11 @@
    "device": "F21",
    "name": "F21",
    "model": "F21"
+  },
+  {
+   "device": "touch_serie_16",
+   "name": "TS16",
+   "model": "TS16"
   }
  ],
  "ORCA": [
@@ -157589,6 +157649,11 @@
    "device": "OP6579L1",
    "name": "Pad 5 Pro",
    "model": "OPD2512"
+  },
+  {
+   "device": "OP6932L1",
+   "name": "Pad 6",
+   "model": "OPD2620"
   },
   {
    "device": "OP692CL1",
@@ -183581,6 +183646,11 @@
    "device": "Orbit_O2",
    "name": "Orbit O2",
    "model": "Orbit O2"
+  },
+  {
+   "device": "Orbit_O5",
+   "name": "Orbit O5",
+   "model": "Orbit O5"
   },
   {
    "device": "S24_Neo",
@@ -238126,6 +238196,11 @@
    "device": "SK315",
    "name": "SK315",
    "model": "SK315"
+  },
+  {
+   "device": "SK321S",
+   "name": "SK321S",
+   "model": "SK321S"
   }
  ],
  "Torex": [
@@ -243441,6 +243516,11 @@
    "model": "UNONU N63"
   },
   {
+   "device": "UL65",
+   "name": "UL65",
+   "model": "UL65"
+  },
+  {
    "device": "UN55L",
    "name": "UN55L",
    "model": "UN55L"
@@ -245699,6 +245779,18 @@
    "device": "VaxHub2",
    "name": "VaxHub2",
    "model": "VaxHub2"
+  }
+ ],
+ "Vcivik": [
+  {
+   "device": "K11Pro",
+   "name": "K11Pro",
+   "model": "K11Pro"
+  },
+  {
+   "device": "KT156MAX",
+   "name": "KT156MAX",
+   "model": "KT156MAX"
   }
  ],
  "Vectra": [
@@ -260741,7 +260833,22 @@
   {
    "device": "hongkong",
    "name": "Xiaomi 18 Pro",
+   "model": "2609BPN61G"
+  },
+  {
+   "device": "hongkong",
+   "name": "Xiaomi 18 Pro",
    "model": "M610BB"
+  },
+  {
+   "device": "madrid",
+   "name": "Xiaomi 18 Pro Max",
+   "model": "2611FPNFAG"
+  },
+  {
+   "device": "madrid",
+   "name": "Xiaomi 18 Pro Max",
+   "model": "2611FPNFAR"
   },
   {
    "device": "madrid",
@@ -278781,6 +278888,13 @@
    "model": "TL65611S01"
   }
  ],
+ "inclo": [
+  {
+   "device": "templeton",
+   "name": "INCLO",
+   "model": "INCLO SMART TV"
+  }
+ ],
  "indigi": [
   {
    "device": "G4i",
@@ -282435,9 +282549,19 @@
    "model": "IX90_CQA1103_EEA"
   },
   {
+   "device": "vs102p",
+   "name": "Softpos portable",
+   "model": "VS102-P"
+  },
+  {
    "device": "VG100",
    "name": "VG1",
    "model": "VG100"
+  },
+  {
+   "device": "vs102m",
+   "name": "Verifone Victa SoftPOS Mobile",
+   "model": "VS102-M"
   },
   {
    "device": "VG102",
@@ -283519,6 +283643,13 @@
    "device": "T18A",
    "name": "T18A",
    "model": "T18A"
+  }
+ ],
+ "vtech": [
+  {
+   "device": "vtech_VKS_10",
+   "name": "vtech VKS 10",
+   "model": "E940-3080-00"
   }
  ],
  "waiputv": [

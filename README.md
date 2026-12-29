@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-27
+Last sync is 2026-12-29
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -320,6 +320,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |ALT.mive|Kids Phone 2|odin2|AT-M150|
 |ALT.mive|Style Folder|thor|AT-M120|
 |ALT.mive|Style Folder 2|thor2|AT-M140|
+|ALT.mive|Style Folder 3|thor3|AT-M160|
 |ALTOP|ALTOP E board|AIEDLA|A SENSE|
 |AMCON|Smart TV|alimos|AMCON Google TV|
 |AMCON|Smart TV|dangni|AMCON Google TV|
@@ -678,6 +679,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |AZPEN|A780G|A780G|A780G|
 |AZPEN|A780G1|A780G1|A780G|
 |AZPEN|A780G1|A780G1|A780G1|
+|AZPEN|A780G2|A780G2|A780G|
 |AZPEN|A920|wing-ibt|A920|
 |AZPEN|C-603|C-603|C-603|
 |AZPEN|G680|Blaze_8|G680|
@@ -4889,6 +4891,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Blackview|WAVE 10C|WAVE_10C|WAVE 10C|
 |Blackview|WAVE 2C|WAVE_2C|WAVE 2C|
 |Blackview|WAVE 3|WAVE_3|WAVE 3|
+|Blackview|WAVE 5C|WAVE_5C|WAVE 5C|
 |Blackview|WAVE 6C|WAVE6C|WAVE 6C|
 |Blackview|WAVE 7C|WAVE_7C|WAVE 7C|
 |Blackview|WAVE 8|WAVE_8|WAVE 8|
@@ -6969,6 +6972,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Compaq|Q5|Q5|Q5|
 |Compaq|Q5 PRO|Q5_PRO|Q5_PRO|
 |Compaq|Q6|Q6|Q6|
+|Compaq|Q7_ROW|Q7_ROW|Q7|
 |Compaq|QT10|Compaq_QT10|QT10|
 |Compaq|QT10|QT10|QT10|
 |Compaq|QT11AVHE464M|Q_PAD|Q_PAD|
@@ -7846,7 +7850,10 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |DAMASCO|tk101_4|tk101_4|TAB-TK101-4|
 |DANDOON|A2|A2|A2|
 |DARVEEN|RTC_M102|RTC_M102|RTC_M102|
+|DARVEEN|RTC_M102_ROW|RTC_M102_HD|RTC_M102|
+|DARVEEN|RTC_M102_US|RTC_M102|RTC_M102|
 |DARVEEN|RTC_M82|RTC_M82|RTC_M82|
+|DARVEEN|RTC_M82_US|RTC_M82|RTC_M82|
 |DBM Maroc|ACCENT SURF 1000|SURF1000|SURF1000|
 |DBM Maroc|Accent Speed Y2|Speed-Y2|Speed-Y2|
 |DBM Maroc|Accent Speed Y3|Speed-Y3|Speed-Y3|
@@ -9320,6 +9327,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Doogee|U11 Pro Kid|T2UKid|U11 Kid Pro|
 |Doogee|U12|P7C|U12|
 |Doogee|U13|P5C|U13|
+|Doogee|U13|P5C-2|U13|
 |Doogee|U14|P6R|U14|
 |Doogee|U8|RK3|U8|
 |Doogee|U8 Kid|RK3KID|U8 Kid|
@@ -25256,6 +25264,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Majestic|TAB_811_4G|TAB_811_4G|TAB_811_4G|
 |Majestic|TAB_812_4G|TAB_812_4G|TAB_812_4G|
 |Majestic|TAB_814|TAB_814|TAB_814|
+|Majestic|TAB_824_PLUS|TAB_824_PLUS|TAB_824_PLUS|
 |Majestic|TAB_847_3G|TAB_847_3G|TAB_847_3G|
 |Majestic|TAB_911_3G|TAB_911_3G|TAB_911_3G|
 |Majestic|TAB_912_4G|TAB_912_4G|TAB_912_4G|
@@ -25312,6 +25321,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Mantra|mTerminal100|Start|Start|
 |MapleSystems|RT1308B|RT1308B|RT1308B|
 |MapleSystems|RT1310B|RT1310B|RT1310B|
+|MapleSystems|RT1310B_US|RT1310B_HD|RT1310B|
 |MarQ|DV6067H|DV6067H|DV6067H|
 |MarQ|MarQ|bangbae|MarQ 4K Android TV|
 |MarQ|MarQ|komagome|MarQ 2K Android TV|
@@ -29256,6 +29266,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Nothing|Nothing Phone (4a)|Frogger|A069|
 |Nothing|Nothing Phone (4a) Pro|FroggerPro|A069P|
 |Nothing|Nothing Phone (4b)|SuperContra|A009P|
+|Nothing|Nothing Phone (4c)|Mappy|A036|
 |Nothing|Phone (3a) Lite|Galaxian|A001T|
 |Nous|Fabulous|NS5005|NS5005|
 |Nous|NS5002|NS5002|NS5002|
@@ -29542,6 +29553,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |OPEN|OPEN_PRO|OPEN_PRO|OPEN_PRO|
 |ORBYS|F20|F20|F20|
 |ORBYS|F21|F21|F21|
+|ORBYS|TS16|touch_serie_16|TS16|
 |ORCA|Kuwait|tamachi|ORCA FHD Android TV|
 |ORCA|Kuwait|yeongdeungpo|ORCA UHD Android TV|
 |ORCA|O-0202|Orca_Display_2|O-0202|
@@ -30583,6 +30595,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Oppo|Pad 5|OP6573L1|OPD2503|
 |Oppo|Pad 5 Pro|OP6546L1|OPD2511|
 |Oppo|Pad 5 Pro|OP6579L1|OPD2512|
+|Oppo|Pad 6|OP6932L1|OPD2620|
 |Oppo|Pad 6 F Lite Edition|OP692CL1|OPD2615|
 |Oppo|Pad 6 F/Pad 6 F Matte Display Edition|OP692CL1|OPD2604|
 |Oppo|Pad 6 F/Pad 6 F Matte Display Edition|OP692CL1|OPD2605|
@@ -35637,6 +35650,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |SEGO|Orbit O1|Orbit_O1|Orbit O1|
 |SEGO|Orbit O2|Orbit_O2|O2|
 |SEGO|Orbit O2|Orbit_O2|Orbit O2|
+|SEGO|Orbit O5|Orbit_O5|Orbit O5|
 |SEGO|S24 Neo|S24_Neo|S24 Neo|
 |SEGO|S25|S25|S25|
 |SEGO|S25 Neo|S25_Neo|S25 Neo|
@@ -46342,6 +46356,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Topwise|SK210|SK210|SK210|
 |Topwise|SK210S|SK210S|SK210S|
 |Topwise|SK315|SK315|SK315|
+|Topwise|SK321S|SK321S|SK321S|
 |Torex|Rugged_tablets|Torex8plus|Torex8plus|
 |Tormaxx|TX_R-824|TX_R-824|TX_R-824|
 |Toshiba||WDPF-703TI|Hikari-iFrame/WDPF-703TI|
@@ -47363,6 +47378,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |UnoPhone|UNO_Premier55|Premier55|Premier55|
 |UnoPhone|UNO_Prime6|UNO_Prime6|Prime6|
 |Unonu|N63A|N63A|UNONU N63|
+|Unonu|UL65|UL65|UL65|
 |Unonu|UN55L|UN55L|UN55L|
 |Unonu|UNONU N65 LITE|UNONU_N65_LITE|UNONU N65 LITE|
 |Unonu|UNONU U4001|UNONU_U4001|U4001|
@@ -47787,6 +47803,8 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Vava|XP3|XP3|XP3|
 |Vaxcare|VAX114|VAX114|VAX114|
 |Vaxcare|VaxHub2|VaxHub2|VaxHub2|
+|Vcivik|K11Pro|K11Pro|K11Pro|
+|Vcivik|KT156MAX|KT156MAX|KT156MAX|
 |Vectra|Vectra 4K Box|DV8519-Vectra|Vectra 4K Box|
 |Vectron_Systems_AG|Vectron_K8|Vectron_K8|Vectron_K8|
 |Vega|D2120|D2140-Cosmos|D2120|
@@ -50715,7 +50733,10 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Xiaomi|Xiaomi 17T Pro|warhol|2602EPTC0R|
 |Xiaomi|Xiaomi 17T Pro|warhol|M025EC|
 |Xiaomi|Xiaomi 18 Fold|lhasa|2608BPX34C|
+|Xiaomi|Xiaomi 18 Pro|hongkong|2609BPN61G|
 |Xiaomi|Xiaomi 18 Pro|hongkong|M610BB|
+|Xiaomi|Xiaomi 18 Pro Max|madrid|2611FPNFAG|
+|Xiaomi|Xiaomi 18 Pro Max|madrid|2611FPNFAR|
 |Xiaomi|Xiaomi 18 Pro Max|madrid|M154FF|
 |Xiaomi|Xiaomi Civi|mona|2109119BC|
 |Xiaomi|Xiaomi Civi 1S|zijin|2109119BC|
@@ -54227,6 +54248,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |incar|E38_RU|E38|E38|
 |incar|OMR104GT25-L|R10_4G|R10_4G|
 |incar|TL65611S01|TL65611S01|TL65611S01|
+|inclo|INCLO|templeton|INCLO SMART TV|
 |indigi|G4i|G4i|G4i|
 |inefi|Android M11|Android_M11|Android M11|
 |inefi|Android_G17|Android_G17|Android_G17|
@@ -54925,7 +54947,9 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |vatenick|v7-EEA|v7-EEA|v7-EEA|
 |verifone|IX90_CQA1103|IX90_CQA1103|IX90_CQA1103|
 |verifone|IX90_CQA1103_EEA|IX90_CQA1103_EEA|IX90_CQA1103_EEA|
+|verifone|Softpos portable|vs102p|VS102-P|
 |verifone|VG1|VG100|VG100|
+|verifone|Verifone Victa SoftPOS Mobile|vs102m|VS102-M|
 |verifone|vg102|VG102|VG102|
 |verifone|vg102_us|VG102|VG102|
 |videocon|Delite 11|V503630|V503630|
@@ -55141,6 +55165,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |vivo|vivo V50 Lite 5G|V2440|V2440|
 |vivo|vivo V50 Lite 5G|V2440|V2450|
 |viwoods|T18A|T18A|T18A|
+|vtech|vtech VKS 10|vtech_VKS_10|E940-3080-00|
 |waiputv|Hybrid Stick|SEI730WP|Hybrid Stick|
 |waiputv|waipu tv stick|SEI700WP|waipu tv stick|
 |waiputv|waipu.tv Box|SEID00BWP|waipu.tv Box|

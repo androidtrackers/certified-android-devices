@@ -10575,6 +10575,13 @@
    "model": "AT-M140"
   }
  ],
+ "Style Folder 3": [
+  {
+   "brand": "ALT.mive",
+   "device": "thor3",
+   "model": "AT-M160"
+  }
+ ],
  "ALTOP E board": [
   {
    "brand": "ALTOP",
@@ -14532,6 +14539,13 @@
    "brand": "AZPEN",
    "device": "A780G1",
    "model": "A780G1"
+  }
+ ],
+ "A780G2": [
+  {
+   "brand": "AZPEN",
+   "device": "A780G2",
+   "model": "A780G"
   }
  ],
  "A920": [
@@ -46305,6 +46319,13 @@
    "model": "WAVE 3"
   }
  ],
+ "WAVE 5C": [
+  {
+   "brand": "Blackview",
+   "device": "WAVE_5C",
+   "model": "WAVE 5C"
+  }
+ ],
  "WAVE 6C": [
   {
    "brand": "Blackview",
@@ -61994,6 +62015,13 @@
    "model": "Q6"
   }
  ],
+ "Q7_ROW": [
+  {
+   "brand": "Compaq",
+   "device": "Q7_ROW",
+   "model": "Q7"
+  }
+ ],
  "QT10": [
   {
    "brand": "Compaq",
@@ -68574,7 +68602,28 @@
    "model": "RTC_M102"
   }
  ],
+ "RTC_M102_ROW": [
+  {
+   "brand": "DARVEEN",
+   "device": "RTC_M102_HD",
+   "model": "RTC_M102"
+  }
+ ],
+ "RTC_M102_US": [
+  {
+   "brand": "DARVEEN",
+   "device": "RTC_M102",
+   "model": "RTC_M102"
+  }
+ ],
  "RTC_M82": [
+  {
+   "brand": "DARVEEN",
+   "device": "RTC_M82",
+   "model": "RTC_M82"
+  }
+ ],
+ "RTC_M82_US": [
   {
    "brand": "DARVEEN",
    "device": "RTC_M82",
@@ -78936,6 +78985,11 @@
   {
    "brand": "Doogee",
    "device": "P5C",
+   "model": "U13"
+  },
+  {
+   "brand": "Doogee",
+   "device": "P5C-2",
    "model": "U13"
   },
   {
@@ -146517,6 +146571,11 @@
    "brand": "KTCtv",
    "device": "khardi",
    "model": "INCLO GOOGLE TV 4K"
+  },
+  {
+   "brand": "inclo",
+   "device": "templeton",
+   "model": "INCLO SMART TV"
   }
  ],
  "INNO-HIT": [
@@ -176033,6 +176092,13 @@
    "model": "TAB_814"
   }
  ],
+ "TAB_824_PLUS": [
+  {
+   "brand": "Majestic",
+   "device": "TAB_824_PLUS",
+   "model": "TAB_824_PLUS"
+  }
+ ],
  "TAB_847_3G": [
   {
    "brand": "Majestic",
@@ -176418,6 +176484,13 @@
   {
    "brand": "MapleSystems",
    "device": "RT1310B",
+   "model": "RT1310B"
+  }
+ ],
+ "RT1310B_US": [
+  {
+   "brand": "MapleSystems",
+   "device": "RT1310B_HD",
    "model": "RT1310B"
   }
  ],
@@ -200048,6 +200121,13 @@
    "model": "A009P"
   }
  ],
+ "Nothing Phone (4c)": [
+  {
+   "brand": "Nothing",
+   "device": "Mappy",
+   "model": "A036"
+  }
+ ],
  "Phone (3a) Lite": [
   {
    "brand": "Nothing",
@@ -201652,6 +201732,13 @@
    "brand": "ORBYS",
    "device": "F21",
    "model": "F21"
+  }
+ ],
+ "TS16": [
+  {
+   "brand": "ORBYS",
+   "device": "touch_serie_16",
+   "model": "TS16"
   }
  ],
  "Kuwait": [
@@ -207771,6 +207858,13 @@
    "brand": "Oppo",
    "device": "OP6579L1",
    "model": "OPD2512"
+  }
+ ],
+ "Pad 6": [
+  {
+   "brand": "Oppo",
+   "device": "OP6932L1",
+   "model": "OPD2620"
   }
  ],
  "Pad 6 F Lite Edition": [
@@ -239274,6 +239368,13 @@
    "brand": "SEGO",
    "device": "Orbit_O2",
    "model": "Orbit O2"
+  }
+ ],
+ "Orbit O5": [
+  {
+   "brand": "SEGO",
+   "device": "Orbit_O5",
+   "model": "Orbit O5"
   }
  ],
  "S24 Neo": [
@@ -301033,6 +301134,13 @@
    "model": "SK315"
   }
  ],
+ "SK321S": [
+  {
+   "brand": "Topwise",
+   "device": "SK321S",
+   "model": "SK321S"
+  }
+ ],
  "Rugged_tablets": [
   {
    "brand": "Torex",
@@ -307251,6 +307359,13 @@
    "model": "UNONU N63"
   }
  ],
+ "UL65": [
+  {
+   "brand": "Unonu",
+   "device": "UL65",
+   "model": "UL65"
+  }
+ ],
  "UN55L": [
   {
    "brand": "Unonu",
@@ -309716,6 +309831,20 @@
    "brand": "Vaxcare",
    "device": "VaxHub2",
    "model": "VaxHub2"
+  }
+ ],
+ "K11Pro": [
+  {
+   "brand": "Vcivik",
+   "device": "K11Pro",
+   "model": "K11Pro"
+  }
+ ],
+ "KT156MAX": [
+  {
+   "brand": "Vcivik",
+   "device": "KT156MAX",
+   "model": "KT156MAX"
   }
  ],
  "Vectra 4K Box": [
@@ -327515,10 +327644,25 @@
   {
    "brand": "Xiaomi",
    "device": "hongkong",
+   "model": "2609BPN61G"
+  },
+  {
+   "brand": "Xiaomi",
+   "device": "hongkong",
    "model": "M610BB"
   }
  ],
  "Xiaomi 18 Pro Max": [
+  {
+   "brand": "Xiaomi",
+   "device": "madrid",
+   "model": "2611FPNFAG"
+  },
+  {
+   "brand": "Xiaomi",
+   "device": "madrid",
+   "model": "2611FPNFAR"
+  },
   {
    "brand": "Xiaomi",
    "device": "madrid",
@@ -351704,11 +351848,25 @@
    "model": "IX90_CQA1103_EEA"
   }
  ],
+ "Softpos portable": [
+  {
+   "brand": "verifone",
+   "device": "vs102p",
+   "model": "VS102-P"
+  }
+ ],
  "VG1": [
   {
    "brand": "verifone",
    "device": "VG100",
    "model": "VG100"
+  }
+ ],
+ "Verifone Victa SoftPOS Mobile": [
+  {
+   "brand": "verifone",
+   "device": "vs102m",
+   "model": "VS102-M"
   }
  ],
  "vg102": [
@@ -352904,6 +353062,13 @@
    "brand": "viwoods",
    "device": "T18A",
    "model": "T18A"
+  }
+ ],
+ "vtech VKS 10": [
+  {
+   "brand": "vtech",
+   "device": "vtech_VKS_10",
+   "model": "E940-3080-00"
   }
  ],
  "Hybrid Stick": [
