@@ -38757,6 +38757,13 @@
    "model": "ORBIT_MAX"
   }
  ],
+ "ORBIT_MAX_TG07": [
+  {
+   "brand": "BMobile",
+   "device": "ORBIT_MAX",
+   "model": "ORBIT_MAX"
+  }
+ ],
  "ORION_A2_TG06": [
   {
    "brand": "BMobile",
@@ -55477,6 +55484,13 @@
    "brand": "COSTEL",
    "device": "M16",
    "model": "M16"
+  }
+ ],
+ "T50_Pro": [
+  {
+   "brand": "COTGOD",
+   "device": "T50_Pro",
+   "model": "T50"
   }
  ],
  "CP-MUD-M721": [
@@ -81783,6 +81797,13 @@
    "brand": "EGOTEK",
    "device": "Venus10",
    "model": "Venus10"
+  }
+ ],
+ "FC_75LED": [
+  {
+   "brand": "EIBOARD",
+   "device": "InteractiveScreen",
+   "model": "FC_75LED"
   }
  ],
  "EJ_IFPD": [
@@ -109387,6 +109408,20 @@
    "model": "C3017"
   }
  ],
+ "C3017_ROW": [
+  {
+   "brand": "HUIHUANG",
+   "device": "C3017",
+   "model": "C3017"
+  }
+ ],
+ "C3017_US": [
+  {
+   "brand": "HUIHUANG",
+   "device": "C3017",
+   "model": "C3017"
+  }
+ ],
  "C90_EEA": [
   {
    "brand": "HUIHUANG",
@@ -111866,6 +111901,13 @@
    "brand": "HannSpree",
    "device": "Ambi_Paper_Tablet",
    "model": "HSD0008"
+  }
+ ],
+ "HT5": [
+  {
+   "brand": "Hanshow",
+   "device": "HT5",
+   "model": "HT5"
   }
  ],
  "VisCart": [
@@ -133642,6 +133684,13 @@
    "model": "TM12F8W74"
   }
  ],
+ "TM12G1Q74": [
+  {
+   "brand": "IRIS_OHYAMA",
+   "device": "TM12G1Q74",
+   "model": "TM12G1Q74"
+  }
+ ],
  "TM153M6": [
   {
    "brand": "IRIS_OHYAMA",
@@ -144881,6 +144930,13 @@
    "brand": "KENSHI",
    "device": "1095EL1A",
    "model": "1095EL1A"
+  }
+ ],
+ "868EL1B": [
+  {
+   "brand": "KENSHI",
+   "device": "868EL1B",
+   "model": "868EL1B"
   }
  ],
  "8HH1A": [
@@ -160580,6 +160636,13 @@
    "brand": "LOGIC",
    "device": "LOGIC_L55V",
    "model": "LOGIC_L55V"
+  }
+ ],
+ "LOGIC_L_PAD_ULTRA_NEU": [
+  {
+   "brand": "LOGIC",
+   "device": "LOGIC_L_PAD_ULTRA",
+   "model": "LOGIC_L_PAD_ULTRA"
   }
  ],
  "LOGIC_T10MW": [
@@ -194750,6 +194813,13 @@
    "model": "N803S"
   }
  ],
+ "NET_X3": [
+  {
+   "brand": "NAUTA",
+   "device": "NET_X3",
+   "model": "NET_X3"
+  }
+ ],
  "NAV X1": [
   {
    "brand": "NAV Global",
@@ -207239,6 +207309,13 @@
    "brand": "Oppo",
    "device": "OP4F39L1",
    "model": "CPH2197"
+  }
+ ],
+ "OPPO A7c": [
+  {
+   "brand": "Oppo",
+   "device": "OP632F",
+   "model": "CPH3037"
   }
  ],
  "OPPO A95 5G": [
@@ -309332,6 +309409,13 @@
    "brand": "VS Visu",
    "device": "oversea_v",
    "model": "VS_S_P4"
+  }
+ ],
+ "VTGR-1001": [
+  {
+   "brand": "VSAP",
+   "device": "VTGR-1001",
+   "model": "VTGR-1001"
   }
  ],
  "VSP AndroidTV": [

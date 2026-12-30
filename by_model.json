@@ -31831,6 +31831,11 @@
    "device": "AT1016E"
   },
   {
+   "brand": "COTGOD",
+   "name": "T50_Pro",
+   "device": "T50_Pro"
+  },
+  {
    "brand": "Kenxinda",
    "name": "T50",
    "device": "T50"
@@ -35924,6 +35929,11 @@
    "brand": "BMobile",
    "name": "ORBIT_MAX",
    "device": "Bmobile_ORBIT_MAX"
+  },
+  {
+   "brand": "BMobile",
+   "name": "ORBIT_MAX_TG07",
+   "device": "ORBIT_MAX"
   }
  ],
  "ORION_A2_TG06": [
@@ -76948,6 +76958,13 @@
    "device": "Venus10"
   }
  ],
+ "FC_75LED": [
+  {
+   "brand": "EIBOARD",
+   "name": "FC_75LED",
+   "device": "InteractiveScreen"
+  }
+ ],
  "EB-Q_series": [
   {
    "brand": "EJBOARD",
@@ -105538,6 +105555,16 @@
    "brand": "HUIHUANG",
    "name": "C3017_EEA",
    "device": "C3017"
+  },
+  {
+   "brand": "HUIHUANG",
+   "name": "C3017_ROW",
+   "device": "C3017"
+  },
+  {
+   "brand": "HUIHUANG",
+   "name": "C3017_US",
+   "device": "C3017"
   }
  ],
  "E10_A": [
@@ -107752,6 +107779,13 @@
    "brand": "HannSpree",
    "name": "SN10HR4B",
    "device": "Ambi_Paper_Tablet"
+  }
+ ],
+ "HT5": [
+  {
+   "brand": "Hanshow",
+   "name": "HT5",
+   "device": "HT5"
   }
  ],
  "CT10-W0C3": [
@@ -133126,6 +133160,13 @@
    "device": "TM12F8W74"
   }
  ],
+ "TM12G1Q74": [
+  {
+   "brand": "IRIS_OHYAMA",
+   "name": "TM12G1Q74",
+   "device": "TM12G1Q74"
+  }
+ ],
  "TM153": [
   {
    "brand": "IRIS_OHYAMA",
@@ -145228,6 +145269,13 @@
    "brand": "KENSHI",
    "name": "1095EL1A_ROW",
    "device": "1095EL1A"
+  }
+ ],
+ "868EL1B": [
+  {
+   "brand": "KENSHI",
+   "name": "868EL1B",
+   "device": "868EL1B"
   }
  ],
  "8HH1A": [
@@ -162175,6 +162223,13 @@
    "brand": "LOGIC",
    "name": "LOGIC_L55V",
    "device": "LOGIC_L55V"
+  }
+ ],
+ "LOGIC_L_PAD_ULTRA": [
+  {
+   "brand": "LOGIC",
+   "name": "LOGIC_L_PAD_ULTRA_NEU",
+   "device": "LOGIC_L_PAD_ULTRA"
   }
  ],
  "T10MW": [
@@ -198429,6 +198484,13 @@
    "device": "N803S"
   }
  ],
+ "NET_X3": [
+  {
+   "brand": "NAUTA",
+   "name": "NET_X3",
+   "device": "NET_X3"
+  }
+ ],
  "NAV X1": [
   {
    "brand": "NAV Global",
@@ -211817,6 +211879,13 @@
    "brand": "Oppo",
    "name": "OPPO A6i 5G",
    "device": "OP5DF5L1"
+  }
+ ],
+ "CPH3037": [
+  {
+   "brand": "Oppo",
+   "name": "OPPO A7c",
+   "device": "OP632F"
   }
  ],
  "PELM00": [
@@ -320083,6 +320152,13 @@
    "brand": "VS Visu",
    "name": "VS_S_P4",
    "device": "oversea_v"
+  }
+ ],
+ "VTGR-1001": [
+  {
+   "brand": "VSAP",
+   "name": "VTGR-1001",
+   "device": "VTGR-1001"
   }
  ],
  "V.35": [

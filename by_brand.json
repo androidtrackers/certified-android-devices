@@ -20219,6 +20219,11 @@
    "model": "ORBIT_MAX"
   },
   {
+   "device": "ORBIT_MAX",
+   "name": "ORBIT_MAX_TG07",
+   "model": "ORBIT_MAX"
+  },
+  {
    "device": "Bmobile_ORION_A2_TG06",
    "name": "ORION_A2_TG06",
    "model": "ORION_A2_TG06"
@@ -31365,6 +31370,13 @@
    "device": "M16",
    "name": "M16",
    "model": "M16"
+  }
+ ],
+ "COTGOD": [
+  {
+   "device": "T50_Pro",
+   "name": "T50_Pro",
+   "model": "T50"
   }
  ],
  "CP Plus": [
@@ -50302,6 +50314,13 @@
    "device": "Venus10",
    "name": "Venus10",
    "model": "Venus10"
+  }
+ ],
+ "EIBOARD": [
+  {
+   "device": "InteractiveScreen",
+   "name": "FC_75LED",
+   "model": "FC_75LED"
   }
  ],
  "EJBOARD": [
@@ -72011,6 +72030,16 @@
    "model": "C3017"
   },
   {
+   "device": "C3017",
+   "name": "C3017_ROW",
+   "model": "C3017"
+  },
+  {
+   "device": "C3017",
+   "name": "C3017_US",
+   "model": "C3017"
+  },
+  {
    "device": "C90",
    "name": "C90",
    "model": "C90"
@@ -73880,6 +73909,11 @@
   }
  ],
  "Hanshow": [
+  {
+   "device": "HT5",
+   "name": "HT5",
+   "model": "HT5"
+  },
   {
    "device": "Clip-on_Smart_Trolley",
    "name": "VisCart",
@@ -93465,6 +93499,11 @@
    "model": "TM12F8W74"
   },
   {
+   "device": "TM12G1Q74",
+   "name": "TM12G1Q74",
+   "model": "TM12G1Q74"
+  },
+  {
    "device": "TM153M6",
    "name": "TM153M6",
    "model": "TM153"
@@ -103071,6 +103110,11 @@
    "device": "1095EL1A",
    "name": "1095EL1A_ROW",
    "model": "1095EL1A"
+  },
+  {
+   "device": "868EL1B",
+   "name": "868EL1B",
+   "model": "868EL1B"
   },
   {
    "device": "8HH1A",
@@ -117066,6 +117110,11 @@
    "device": "LOGIC_L55V",
    "name": "LOGIC_L55V",
    "model": "LOGIC_L55V"
+  },
+  {
+   "device": "LOGIC_L_PAD_ULTRA",
+   "name": "LOGIC_L_PAD_ULTRA_NEU",
+   "model": "LOGIC_L_PAD_ULTRA"
   },
   {
    "device": "LOGIC_T10MW",
@@ -146110,6 +146159,13 @@
    "model": "N803S"
   }
  ],
+ "NAUTA": [
+  {
+   "device": "NET_X3",
+   "name": "NET_X3",
+   "model": "NET_X3"
+  }
+ ],
  "NAV Global": [
   {
    "device": "NAV_X1",
@@ -157184,6 +157240,11 @@
    "device": "OP4F39L1",
    "name": "OPPO A74 5G",
    "model": "CPH2197"
+  },
+  {
+   "device": "OP632F",
+   "name": "OPPO A7c",
+   "model": "CPH3037"
   },
   {
    "device": "OP4EB7",
@@ -245243,6 +245304,13 @@
    "device": "oversea_v",
    "name": "VS_S_P4",
    "model": "VS_S_P4"
+  }
+ ],
+ "VSAP": [
+  {
+   "device": "VTGR-1001",
+   "name": "VTGR-1001",
+   "model": "VTGR-1001"
   }
  ],
  "VSN": [
