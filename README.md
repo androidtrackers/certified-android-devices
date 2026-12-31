@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-30
+Last sync is 2026-12-31
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -5809,6 +5809,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |CG Mobile|OMEGA 8|CG_Omega_8|Omega 8|
 |CG Mobile|Omega6|OMEGA6|CG_OMEGA6|
 |CGV (France)|Ultimate T8|Ultimate_T8|CGV_Ultimate T8|
+|CHAINWAY|C5E|C5E|C5E|
 |CHAINWAY|C5_EEA|C5|C5|
 |CHAINWAY|C5_GL|C5|C5|
 |CHAINWAY|C60|C60|C60|
@@ -8216,6 +8217,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |DNA|DNA Hubi 2.0|m393gena|DNA Hubi 2.0|
 |DNA|DNA Hubi Soundbox|m393vsb_dna|DNA Hubi Soundbox|
 |DNA|DNA TV-hubi|dctiw384|DNA Android TV|
+|DNA|H618_Pro|H618_Pro|H618_Pro|
 |DNS:NET|DNSNETB866VW|DNSNETB866VW|DNSNETB866VW|
 |DO Mobile|DO_Mate2|Mate2|Mate2|
 |DO Mobile|Mate1|Mate1|DO_S1|
@@ -10247,6 +10249,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Emporia|TAB1A|TAB1A|TAB1A|
 |Emporia|emporiaSMART.4|S4|S4|
 |Emporia|emporiaSMART.7lite|E7LT|E7LT|
+|Emsym|JEM-AW33-23|JEM-AW33-23|JEM-AW33-23|
 |Emtec|F400|f400|f400|
 |Emtec|Gaming Android Gem Box|F500|Gem Box F500|
 |Emtec|PBSKD7001|PBSKD7001|PBSKD7001|
@@ -12046,6 +12049,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Gevo|V30|V30|V30|
 |Gfast|MD_97_S464A|MD_97_S464A|MD_97_S464A|
 |Gfast|T-104KC|T-104KC|T-104KC|
+|Gfast|T_104|T_104|T_104|
 |Gfast|T_106|T_106|T_106|
 |Ghia|A7LED2|A7LED2|A7LED2|
 |Ghia|A7_3G|A7_3G|A7_3G|
@@ -19979,6 +19983,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |KENSHI|8HH1B|8HH1B|8HH1B|
 |KENSHI|8HZ1A|8HZ1A|8HZ1A|
 |KENSHI|8HZ1B|8HZ1B|8HZ1B|
+|KENSHI|8HZ2B|8HZ2B|8HZ2B|
 |KENSHI|Armor C1 Max|Armor_C1_Max|Armor C1 Max|
 |KENSHI|Armor C1s|Armor_C1s|Armor C1s|
 |KENSHI|Armor H1s|Armor_H1s|Armor H1s|
@@ -29256,6 +29261,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Nomu|V58|V58|V58|
 |NoonEast|Smart TV|longshan|AI PONT|
 |Nordalp|Nordalp-X21-Pro|Condor-Pro|NX21EE|
+|Nordalp|RT8 Pro|phoenix|RT8 Pro|
 |Nordalp|X6 Pro|raptor|X6 Pro|
 |Nordic|Funpad-10|Funpad-10|Funpad-10|
 |Nordic|Funpad_10_W|Funpad_10_W|Funpad_10_W|
@@ -30251,6 +30257,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Oppo|A79kt|A79kt|OPPO A79kt|
 |Oppo|A79t|A79|OPPO A79t|
 |Oppo|A79t|A79t|OPPO A79t|
+|Oppo|A7c|OP632F|CPH3037|
 |Oppo|A7n|PCDT00|PCDT00|
 |Oppo|A7x 中国版|PBBM00|PBBM00|
 |Oppo|A7x 中国版|PBBT00|PBBT00|
@@ -30512,7 +30519,6 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Oppo|OPPO A60 5G/ A3 5G|OP5EA7L1|CPH2683|
 |Oppo|OPPO A6i 5G|OP5DF5L1|PKW120|
 |Oppo|OPPO A74 5G|OP4F39L1|CPH2197|
-|Oppo|OPPO A7c|OP632F|CPH3037|
 |Oppo|OPPO A95 5G|OP4EB7|PELM00|
 |Oppo|OPPO F21 Pro 5G|OP532FL1|CPH2341|
 |Oppo|OPPO F27 Pro+ 5G|OP5B19L1|CPH2643|
@@ -30531,6 +30537,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Oppo|OPPO Pad 5|OP6542L1|OPD2506|
 |Oppo|OPPO Pad 6|OP6929L1|OPD2601|
 |Oppo|OPPO Pad Air|OP5225|OPD2102|
+|Oppo|OPPO Pad Air6c 4G SIM卡版|OP692BL1|OPD2611|
 |Oppo|OPPO Pad Neo|OP5DA3L1|OPD2302|
 |Oppo|OPPO Pad Neo|OP5DA3L1|OPD2303|
 |Oppo|OPPO Reno10 5G|OP5655|PHW110|
@@ -41178,6 +41185,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Smart|Coral 4|Coral_4|Coral 4|
 |Smart|FW503KH|FW503KH|FW503KH|
 |Smart|Grand|Grand|Grand|
+|Smart|KX_T|LH_P26038945|LH_P26038945|
 |Smart|M20|M20|M20|
 |Smart|M30|M30|M30|
 |Smart|M50|M50|M50|
@@ -47426,6 +47434,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Urovo|DT50 Pro|DT50_Pro|DT50|
 |Urovo|DT610|DT610|DT610|
 |Urovo|DT630|DT630|DT630|
+|Urovo|DT630 Lite|DT630_Lite|DT630_Lite|
 |Urovo|DT66|DT66|DT66|
 |Urovo|K388 Pro|K388_Pro|K388_Pro|
 |Urovo|P8100|P8100|P8100|
@@ -47872,6 +47881,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Veidoo|Veidoo_S30|Veidoo_S30|Veidoo S30|
 |Veidoo|Veidoo_S40_Pro|Veidoo_S40_Pro|Veidoo_S40_Pro|
 |Veidoo|Veidoo_S50_Pro|Veidoo_S50_Pro|Veidoo_S50_Pro|
+|Veidoo|Veidoo_S60|Veidoo_S60|Veidoo_S60|
 |Veidoo|Veidoo_S60_Pro|Veidoo_S60_Pro|Veidoo_S60_Pro|
 |Veira|Smart TV|alimos|AI PONT|
 |Veira|Smart TV|dangni|AI PONT|
@@ -49746,6 +49756,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Westinghouse|WDTLQA102|WDTLQA102|WDTLQA102|
 |Westinghouse|WH10S9863232|WH10S9863232|WH10S9863232|
 |Wexler|WLT710M|WLT710M|WLT710M|
+|Wexler|embedded_0156|700055435|700055435|
 |Whisbird|S888|S888|S888|
 |Whitedeer|G13|G13|G13|
 |Whitedeer|G13A|G13A|G13A|
@@ -54480,6 +54491,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |raemond|M70_EEA_A|M70_EEA_A|M70|
 |raemond|M70_EEA_B|M70_EEA_B|M70|
 |raemond|M70_ROW_A|M70_ROW_A|M70|
+|raemond|M70_ROW_B|M70_ROW_B|M70|
 |raemond|M70_US_A|M70_US_A|M70|
 |raemond|M70_US_B|M70_US_B|M70|
 |raemond|M90_EEA_B|M90_EEA_B|M90|
@@ -54489,6 +54501,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |raemond|M90_MAX_ROW|M90_MAX_ROW|M90_MAX|
 |raemond|M90_MAX_US|M90_MAX_US|M90 MAX|
 |raemond|M90_MAX_US|M90_MAX_US|M90_MAX|
+|raemond|M90_ROW_B|M90_ROW_B|M90|
 |raemond|M90_US_B|M90_US_B|M90|
 |raemond|S90_ROW_BND|S90_ROW_BND|S90|
 |raemond|T30_ROW|T30_ROW|T30|

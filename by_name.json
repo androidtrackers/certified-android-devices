@@ -53767,6 +53767,13 @@
    "model": "CGV_Ultimate T8"
   }
  ],
+ "C5E": [
+  {
+   "brand": "CHAINWAY",
+   "device": "C5E",
+   "model": "C5E"
+  }
+ ],
  "C5_EEA": [
   {
    "brand": "CHAINWAY",
@@ -71137,6 +71144,13 @@
    "model": "DNA Android TV"
   }
  ],
+ "H618_Pro": [
+  {
+   "brand": "DNA",
+   "device": "H618_Pro",
+   "model": "H618_Pro"
+  }
+ ],
  "DNSNETB866VW": [
   {
    "brand": "DNS:NET",
@@ -85725,6 +85739,13 @@
    "model": "E7LT"
   }
  ],
+ "JEM-AW33-23": [
+  {
+   "brand": "Emsym",
+   "device": "JEM-AW33-23",
+   "model": "JEM-AW33-23"
+  }
+ ],
  "F400": [
   {
    "brand": "Emtec",
@@ -97787,6 +97808,13 @@
    "brand": "Gfast",
    "device": "T-104KC",
    "model": "T-104KC"
+  }
+ ],
+ "T_104": [
+  {
+   "brand": "Gfast",
+   "device": "T_104",
+   "model": "T_104"
   }
  ],
  "T_106": [
@@ -144965,6 +144993,13 @@
    "brand": "KENSHI",
    "device": "8HZ1B",
    "model": "8HZ1B"
+  }
+ ],
+ "8HZ2B": [
+  {
+   "brand": "KENSHI",
+   "device": "8HZ2B",
+   "model": "8HZ2B"
   }
  ],
  "Armor C1 Max": [
@@ -200053,6 +200088,13 @@
    "model": "NX21EE"
   }
  ],
+ "RT8 Pro": [
+  {
+   "brand": "Nordalp",
+   "device": "phoenix",
+   "model": "RT8 Pro"
+  }
+ ],
  "X6 Pro": [
   {
    "brand": "Nordalp",
@@ -205692,6 +205734,13 @@
    "model": "OPPO A79t"
   }
  ],
+ "A7c": [
+  {
+   "brand": "Oppo",
+   "device": "OP632F",
+   "model": "CPH3037"
+  }
+ ],
  "A7n": [
   {
    "brand": "Oppo",
@@ -207311,13 +207360,6 @@
    "model": "CPH2197"
   }
  ],
- "OPPO A7c": [
-  {
-   "brand": "Oppo",
-   "device": "OP632F",
-   "model": "CPH3037"
-  }
- ],
  "OPPO A95 5G": [
   {
    "brand": "Oppo",
@@ -207436,6 +207478,13 @@
    "brand": "Oppo",
    "device": "OP5225",
    "model": "OPD2102"
+  }
+ ],
+ "OPPO Pad Air6c 4G SIM卡版": [
+  {
+   "brand": "Oppo",
+   "device": "OP692BL1",
+   "model": "OPD2611"
   }
  ],
  "OPPO Pad Neo": [
@@ -271117,6 +271166,13 @@
    "model": "FW503KH"
   }
  ],
+ "KX_T": [
+  {
+   "brand": "Smart",
+   "device": "LH_P26038945",
+   "model": "LH_P26038945"
+  }
+ ],
  "Max": [
   {
    "brand": "Smart",
@@ -307689,6 +307745,13 @@
    "model": "DT630"
   }
  ],
+ "DT630 Lite": [
+  {
+   "brand": "Urovo",
+   "device": "DT630_Lite",
+   "model": "DT630_Lite"
+  }
+ ],
  "DT66": [
   {
    "brand": "Urovo",
@@ -310234,6 +310297,13 @@
    "brand": "Veidoo",
    "device": "Veidoo_S50_Pro",
    "model": "Veidoo_S50_Pro"
+  }
+ ],
+ "Veidoo_S60": [
+  {
+   "brand": "Veidoo",
+   "device": "Veidoo_S60",
+   "model": "Veidoo_S60"
   }
  ],
  "Veidoo_S60_Pro": [
@@ -322026,6 +322096,13 @@
    "brand": "Wexler",
    "device": "WLT710M",
    "model": "WLT710M"
+  }
+ ],
+ "embedded_0156": [
+  {
+   "brand": "Wexler",
+   "device": "700055435",
+   "model": "700055435"
   }
  ],
  "S888": [
@@ -349025,6 +349102,13 @@
    "model": "M70"
   }
  ],
+ "M70_ROW_B": [
+  {
+   "brand": "raemond",
+   "device": "M70_ROW_B",
+   "model": "M70"
+  }
+ ],
  "M70_US_A": [
   {
    "brand": "raemond",
@@ -349080,6 +349164,13 @@
    "brand": "raemond",
    "device": "M90_MAX_US",
    "model": "M90_MAX"
+  }
+ ],
+ "M90_ROW_B": [
+  {
+   "brand": "raemond",
+   "device": "M90_ROW_B",
+   "model": "M90"
   }
  ],
  "M90_US_B": [

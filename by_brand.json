@@ -30037,6 +30037,11 @@
  ],
  "CHAINWAY": [
   {
+   "device": "C5E",
+   "name": "C5E",
+   "model": "C5E"
+  },
+  {
    "device": "C5",
    "name": "C5_EEA",
    "model": "C5"
@@ -42538,6 +42543,11 @@
    "device": "dctiw384",
    "name": "DNA TV-hubi",
    "model": "DNA Android TV"
+  },
+  {
+   "device": "H618_Pro",
+   "name": "H618_Pro",
+   "model": "H618_Pro"
   }
  ],
  "DNS:NET": [
@@ -53173,6 +53183,13 @@
    "model": "E7LT"
   }
  ],
+ "Emsym": [
+  {
+   "device": "JEM-AW33-23",
+   "name": "JEM-AW33-23",
+   "model": "JEM-AW33-23"
+  }
+ ],
  "Emtec": [
   {
    "device": "f400",
@@ -62654,6 +62671,11 @@
    "device": "T-104KC",
    "name": "T-104KC",
    "model": "T-104KC"
+  },
+  {
+   "device": "T_104",
+   "name": "T_104",
+   "model": "T_104"
   },
   {
    "device": "T_106",
@@ -103135,6 +103157,11 @@
    "device": "8HZ1B",
    "name": "8HZ1B",
    "model": "8HZ1B"
+  },
+  {
+   "device": "8HZ2B",
+   "name": "8HZ2B",
+   "model": "8HZ2B"
   },
   {
    "device": "Armor_C1_Max",
@@ -150766,6 +150793,11 @@
    "model": "NX21EE"
   },
   {
+   "device": "phoenix",
+   "name": "RT8 Pro",
+   "model": "RT8 Pro"
+  },
+  {
    "device": "raptor",
    "name": "X6 Pro",
    "model": "X6 Pro"
@@ -155937,6 +155969,11 @@
    "model": "OPPO A79t"
   },
   {
+   "device": "OP632F",
+   "name": "A7c",
+   "model": "CPH3037"
+  },
+  {
    "device": "PCDT00",
    "name": "A7n",
    "model": "PCDT00"
@@ -157242,11 +157279,6 @@
    "model": "CPH2197"
   },
   {
-   "device": "OP632F",
-   "name": "OPPO A7c",
-   "model": "CPH3037"
-  },
-  {
    "device": "OP4EB7",
    "name": "OPPO A95 5G",
    "model": "PELM00"
@@ -157335,6 +157367,11 @@
    "device": "OP5225",
    "name": "OPPO Pad Air",
    "model": "OPD2102"
+  },
+  {
+   "device": "OP692BL1",
+   "name": "OPPO Pad Air6c 4G SIM卡版",
+   "model": "OPD2611"
   },
   {
    "device": "OP5DA3L1",
@@ -211664,6 +211701,11 @@
    "model": "Grand"
   },
   {
+   "device": "LH_P26038945",
+   "name": "KX_T",
+   "model": "LH_P26038945"
+  },
+  {
    "device": "M20",
    "name": "M20",
    "model": "M20"
@@ -243770,6 +243812,11 @@
    "model": "DT630"
   },
   {
+   "device": "DT630_Lite",
+   "name": "DT630 Lite",
+   "model": "DT630_Lite"
+  },
+  {
    "device": "DT66",
    "name": "DT66",
    "model": "DT66"
@@ -246142,6 +246189,11 @@
    "device": "Veidoo_S50_Pro",
    "name": "Veidoo_S50_Pro",
    "model": "Veidoo_S50_Pro"
+  },
+  {
+   "device": "Veidoo_S60",
+   "name": "Veidoo_S60",
+   "model": "Veidoo_S60"
   },
   {
    "device": "Veidoo_S60_Pro",
@@ -255756,6 +255808,11 @@
    "device": "WLT710M",
    "name": "WLT710M",
    "model": "WLT710M"
+  },
+  {
+   "device": "700055435",
+   "name": "embedded_0156",
+   "model": "700055435"
   }
  ],
  "Whisbird": [
@@ -280150,6 +280207,11 @@
    "model": "M70"
   },
   {
+   "device": "M70_ROW_B",
+   "name": "M70_ROW_B",
+   "model": "M70"
+  },
+  {
    "device": "M70_US_A",
    "name": "M70_US_A",
    "model": "M70"
@@ -280193,6 +280255,11 @@
    "device": "M90_MAX_US",
    "name": "M90_MAX_US",
    "model": "M90_MAX"
+  },
+  {
+   "device": "M90_ROW_B",
+   "name": "M90_ROW_B",
+   "model": "M90"
   },
   {
    "device": "M90_US_B",

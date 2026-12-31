@@ -49840,6 +49840,13 @@
    "device": "Ultimate_T8"
   }
  ],
+ "C5E": [
+  {
+   "brand": "CHAINWAY",
+   "name": "C5E",
+   "device": "C5E"
+  }
+ ],
  "C60": [
   {
    "brand": "CHAINWAY",
@@ -66732,6 +66739,13 @@
    "device": "m393vsb_dna"
   }
  ],
+ "H618_Pro": [
+  {
+   "brand": "DNA",
+   "name": "H618_Pro",
+   "device": "H618_Pro"
+  }
+ ],
  "DNSNETB866VW": [
   {
    "brand": "DNS:NET",
@@ -66867,6 +66881,11 @@
    "brand": "raemond",
    "name": "M90_EEA_B",
    "device": "M90_EEA_B"
+  },
+  {
+   "brand": "raemond",
+   "name": "M90_ROW_B",
+   "device": "M90_ROW_B"
   },
   {
    "brand": "raemond",
@@ -80545,6 +80564,13 @@
    "device": "E7LT"
   }
  ],
+ "JEM-AW33-23": [
+  {
+   "brand": "Emsym",
+   "name": "JEM-AW33-23",
+   "device": "JEM-AW33-23"
+  }
+ ],
  "f400": [
   {
    "brand": "Emtec",
@@ -82081,6 +82107,11 @@
    "brand": "raemond",
    "name": "M70_ROW_A",
    "device": "M70_ROW_A"
+  },
+  {
+   "brand": "raemond",
+   "name": "M70_ROW_B",
+   "device": "M70_ROW_B"
   },
   {
    "brand": "raemond",
@@ -92874,6 +92905,13 @@
    "brand": "Gfast",
    "name": "T-104KC",
    "device": "T-104KC"
+  }
+ ],
+ "T_104": [
+  {
+   "brand": "Gfast",
+   "name": "T_104",
+   "device": "T_104"
   }
  ],
  "T_106": [
@@ -145304,6 +145342,13 @@
    "brand": "KENSHI",
    "name": "8HZ1B",
    "device": "8HZ1B"
+  }
+ ],
+ "8HZ2B": [
+  {
+   "brand": "KENSHI",
+   "name": "8HZ2B",
+   "device": "8HZ2B"
   }
  ],
  "Armor C1 Max": [
@@ -203833,6 +203878,13 @@
    "device": "Condor-Pro"
   }
  ],
+ "RT8 Pro": [
+  {
+   "brand": "Nordalp",
+   "name": "RT8 Pro",
+   "device": "phoenix"
+  }
+ ],
  "X6 Pro": [
   {
    "brand": "Nordalp",
@@ -210110,6 +210162,13 @@
    "device": "A79t"
   }
  ],
+ "CPH3037": [
+  {
+   "brand": "Oppo",
+   "name": "A7c",
+   "device": "OP632F"
+  }
+ ],
  "PCDT00": [
   {
    "brand": "Oppo",
@@ -211881,13 +211940,6 @@
    "device": "OP5DF5L1"
   }
  ],
- "CPH3037": [
-  {
-   "brand": "Oppo",
-   "name": "OPPO A7c",
-   "device": "OP632F"
-  }
- ],
  "PELM00": [
   {
    "brand": "Oppo",
@@ -212005,6 +212057,13 @@
    "brand": "Oppo",
    "name": "OPPO Pad Air",
    "device": "OP5225"
+  }
+ ],
+ "OPD2611": [
+  {
+   "brand": "Oppo",
+   "name": "OPPO Pad Air6c 4G SIM卡版",
+   "device": "OP692BL1"
   }
  ],
  "OPD2302": [
@@ -279520,6 +279579,13 @@
    "device": "FW503KH"
   }
  ],
+ "LH_P26038945": [
+  {
+   "brand": "Smart",
+   "name": "KX_T",
+   "device": "LH_P26038945"
+  }
+ ],
  "Max": [
   {
    "brand": "Smart",
@@ -318549,6 +318615,13 @@
    "device": "DT630"
   }
  ],
+ "DT630_Lite": [
+  {
+   "brand": "Urovo",
+   "name": "DT630 Lite",
+   "device": "DT630_Lite"
+  }
+ ],
  "DT66": [
   {
    "brand": "Urovo",
@@ -320939,6 +321012,13 @@
    "brand": "Veidoo",
    "name": "Veidoo_S50_Pro",
    "device": "Veidoo_S50_Pro"
+  }
+ ],
+ "Veidoo_S60": [
+  {
+   "brand": "Veidoo",
+   "name": "Veidoo_S60",
+   "device": "Veidoo_S60"
   }
  ],
  "Veidoo_S60_Pro": [
@@ -333050,6 +333130,13 @@
    "brand": "Wexler",
    "name": "WLT710M",
    "device": "WLT710M"
+  }
+ ],
+ "700055435": [
+  {
+   "brand": "Wexler",
+   "name": "embedded_0156",
+   "device": "700055435"
   }
  ],
  "S888": [
