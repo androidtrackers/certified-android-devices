@@ -1,5 +1,5 @@
 # Google Play Certified Android devices
-Last sync is 2026-12-31
+Last sync is 2027-01-01
 
 https://support.google.com/googleplay/answer/1727131?hl=en
 
@@ -24415,6 +24415,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Logic Mobility|L57|Logic_L57|Logic L57|
 |Logic Mobility|L5G|L5G|L5G|
 |Logic Mobility|L63A|L63A|LOGIC L63|
+|Logic Mobility|L65A|L65A|L65A|
 |Logic Mobility|L66|L66|L66|
 |Logic Mobility|L66 LITE|L66_LITE|L66 LITE|
 |Logic Mobility|L66 PRO|L66_PRO|LOGIC L66 PRO|
@@ -25929,6 +25930,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |Meizu|Mblu 21|MEIZU_mblu|Mblu 21|
 |Meizu|Mblu 22|MEIZU_Mblu22|Mblu 22|
 |Meizu|Mblu 22 Pro|MEIZU_Mblu22Pro|Mblu 22 Pro|
+|Meizu|Mblu 23 Pro|meizu_Mblu23Pro|Mblu 23 Pro|
 |Meizu|Meizu 6T|Meizu6T|Meizu 6T|
 |Meizu|Meizu S6|MeizuS6|M712C|
 |Meizu|Meizu S6|MeizuS6|Meizu S6|
@@ -50129,6 +50131,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |WirelessGate|wg_tablet_01|wg_tablet_01|wg_tablet_01|
 |Wise-Tech|NOTE17PROMAX|NOTE17PROMAX|NOTE17PROMAX|
 |Wise-Tech|NOTE26|NOTE26|NOTE26|
+|Wise-Tech|NOTE_17_PRO_MAX|NOTE_17_PRO_MAX|NOTE_17_PRO_MAX|
 |Wise-Tech|P19|P19|P19|
 |Wise-Tech|P33|P33|P33|
 |Wise-Tech|P33Lite|P33Lite|P33Lite|
@@ -51035,6 +51038,7 @@ https://support.google.com/googleplay/answer/1727131?hl=en
 |YesTeL|X8_EEA|X8_EEA|X8|
 |YesTeL|X9_EEA|X9_EEA|X9_EEA|
 |YesTeL|X9_US|X9_US|X9_US|
+|YesTeL|Y8|Y8|Y8|
 |YesTeL|Y9|Y9|Y9|
 |Yettel|MediaBox|MediaBox_B866V2|MediaBox|
 |Yettel|STB BG|STB_BG_B866V2H01|STB BG|

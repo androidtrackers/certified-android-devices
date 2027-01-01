@@ -75054,6 +75054,11 @@
    "brand": "TOPELOTEK",
    "name": "Y8",
    "device": "Y8"
+  },
+  {
+   "brand": "YesTeL",
+   "name": "Y8",
+   "device": "Y8"
   }
  ],
  "Y8C": [
@@ -173411,6 +173416,13 @@
    "device": "LOGIC_L63"
   }
  ],
+ "L65A": [
+  {
+   "brand": "Logic Mobility",
+   "name": "L65A",
+   "device": "L65A"
+  }
+ ],
  "L66": [
   {
    "brand": "Logic Mobility",
@@ -183107,6 +183119,13 @@
    "brand": "Meizu",
    "name": "Mblu 22 Pro",
    "device": "MEIZU_Mblu22Pro"
+  }
+ ],
+ "Mblu 23 Pro": [
+  {
+   "brand": "Meizu",
+   "name": "Mblu 23 Pro",
+   "device": "meizu_Mblu23Pro"
   }
  ],
  "Meizu 6T": [
@@ -335330,6 +335349,13 @@
    "brand": "Wise-Tech",
    "name": "NOTE26",
    "device": "NOTE26"
+  }
+ ],
+ "NOTE_17_PRO_MAX": [
+  {
+   "brand": "Wise-Tech",
+   "name": "NOTE_17_PRO_MAX",
+   "device": "NOTE_17_PRO_MAX"
   }
  ],
  "P33": [

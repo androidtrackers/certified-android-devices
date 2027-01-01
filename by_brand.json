@@ -125761,6 +125761,11 @@
    "model": "LOGIC L63"
   },
   {
+   "device": "L65A",
+   "name": "L65A",
+   "model": "L65A"
+  },
+  {
    "device": "L66",
    "name": "L66",
    "model": "L66"
@@ -133641,6 +133646,11 @@
    "device": "MEIZU_Mblu22Pro",
    "name": "Mblu 22 Pro",
    "model": "Mblu 22 Pro"
+  },
+  {
+   "device": "meizu_Mblu23Pro",
+   "name": "Mblu 23 Pro",
+   "model": "Mblu 23 Pro"
   },
   {
    "device": "Meizu6T",
@@ -257719,6 +257729,11 @@
    "model": "NOTE26"
   },
   {
+   "device": "NOTE_17_PRO_MAX",
+   "name": "NOTE_17_PRO_MAX",
+   "model": "NOTE_17_PRO_MAX"
+  },
+  {
    "device": "P19",
    "name": "P19",
    "model": "P19"
@@ -262441,6 +262456,11 @@
    "device": "X9_US",
    "name": "X9_US",
    "model": "X9_US"
+  },
+  {
+   "device": "Y8",
+   "name": "Y8",
+   "model": "Y8"
   },
   {
    "device": "Y9",
